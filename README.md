@@ -6,6 +6,16 @@ released.
 
 **Independent work, not affiliated with or endorsed by the Allen Institute for AI (Ai2).**
 
+## At a glance
+
+- **What it checks:** three things in the outputs of AI research agents: whether each quote is word for word in its source, whether the numbers in a write-up appear in the run's own output, and whether a reproduction actually decides anything.
+- **Why it matters:** research agents write fluent reports full of citations and numbers. Checking them by hand does not scale, and a model reviewer can share the blind spots of the model it reviews. These checks give the same answer every time and show what they looked at.
+- **Who it is for:** people using or building AI research agents, especially Ai2's Asta tools, Theorizer, AutoDiscovery and CodeScientist.
+- **Tested on:** data that Ai2 and its collaborators released openly. In Theorizer's released export, 195 of 14,343 cited evidence links point to no evidence record.
+- **Try it:** `pip install "git+https://github.com/Anuja-Khatri/consilience-ai2"`, then the commands in the table below.
+
+Part of [The Consilience](https://theconsilience.io), a verification layer for AI-for-science. All public repos: [github.com/Anuja-Khatri](https://github.com/Anuja-Khatri).
+
 ## What this is
 
 Ai2 has released an unusually open set of tools and data for AI-assisted science: the
