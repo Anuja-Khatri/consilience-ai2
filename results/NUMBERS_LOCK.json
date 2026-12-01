@@ -5,7 +5,7 @@
     "reproduce",
     "review"
   ],
-  "n_metrics": 602,
+  "n_metrics": 582,
   "note": "Docs render from this snapshot. A new snapshot requires re-checking every doc that cited the previous one (make lock, then make ci).",
-  "registry_metrics_sha256": "b4b89be3453d5fd265b59fe9626b4e01655cff7b6619fcc7f3c4fa2a94b0c0e6"
+  "registry_metrics_sha256": "59ecb832376e1000199b3126e41f6dbf957d0dfb3cf708fa2f2ed086227ea40c"
 }

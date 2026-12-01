@@ -200,3 +200,18 @@ Rules v1.0 are frozen from here. The next commit holds the preregistration.
 - The open item is the ask to the CodeScientist authors: internal review notes for runs
   outside Table 4, so that a blind test can be run.
 - `codescientist-reviewer` is merged into `main` and pushed.
+
+## 1 Dec 2026: changes asked for by Anu after the first write-up
+
+- **The accepted and rejected comparison is removed.** Anu decided that comparing the
+  flags with the human verdicts of Table 4 is the wrong test for this verifier, which
+  checks reports against their own files and was never meant to predict a human
+  rejection. The per-verdict metrics are removed from `results/review.json`, and the
+  comparison is gone from REPORT.md, SUMMARY_FOR_TOM.md, the README and the R1 details.
+  This departs from Section 5 of PREREGISTRATION.md, which listed that comparison under
+  R1. The preregistration is left as committed, and this entry records the departure.
+  The ask for internal review notes, which existed only to enable that comparison, is
+  dropped as well. Table 4 is still used to count what is in the folders and to find the
+  paper's own example (discovery 12). No rule changed, and no R2 number changed.
+- **The write-ups are shorter and plainer.** REPORT.md, SUMMARY_FOR_TOM.md and the README
+  section now say who is doing this and what was found, without method detail.

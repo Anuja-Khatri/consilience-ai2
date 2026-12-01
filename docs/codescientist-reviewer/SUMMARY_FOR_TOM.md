@@ -1,43 +1,35 @@
-# A program that reads CodeScientist's code before believing its reports
+# A small test on CodeScientist's released experiments
 
-Anu Khatri, 1 Dec 2026. Built with Claude Code under my direction.
+Anu Khatri, 1 Dec 2026.
 
-**What it is.** Your CodeScientist paper (Jansen et al., Ai2, ACL 2025 Findings) found
-that a generated report can say what the code does not do. It concluded that automating
-the code-reading review matters most. I built that reviewer as a deterministic program
-with no language model inside. It checks each report against its own code, results
-files, logs and structured plan. Each experiment gets a flag with receipts, "no flag
-found", or "undecidable". A flag is a reason for a human look.
+I am building The Consilience, a scientific AI verifier and cross-field discovery
+research platform. As a test, I ran my verifier on the experiments your team released
+with CodeScientist (Jansen et al., Ai2, Findings of ACL 2025). It compares each written
+report with that run's own results files, code and logs. These are the results I found,
+and I think some of them may be useful to you.
 
-**The main result.**
+**What I found.**
 
-- On the paper's own example (Table 4, discovery 12), it flags that the agents' actions
-  never depend on the knowledge graph. In both conditions the action is `random.choice`.
-  This is a development result: the rules were written while looking at Table 4.
-- Then I froze the rules and committed a preregistration before opening any raw run.
-  On the 93 raw runs of the full50 archive outside Table 4 (frozen
-  rules, unseen data, descriptive), 28 of
-  77 readable reports state a number that does not
-  reconcile with the run's results files. 11 of
-  93 runs name a component the run never shows
-  invoked. 10 of
-  80 have a setup that does not reconcile.
-- Every flag ships a receipt: the report line, the results key or log line, and the
-  rule id. Of the unreconciled numbers, 61.6% have no
-  mechanical explanation such as rounding or an undeclared statistic, and some flags are
-  parser limits. The report lists both plainly.
+- On the paper's own example (Table 4, discovery 12), the verifier flags that both
+  agents choose actions at random, so the graph never affects them (development).
+- I locked the rules before looking at the raw runs. On the 93 full50
+  runs outside Table 4 (frozen rules, unseen data, descriptive):
+  28 of 77
+  readable reports state a number I could not find in that run's results;
+  11 of 93 runs
+  name a planned part the run never shows being used;
+  10 of 80 have
+  a stated setup that does not match the files.
+- Each flag has a receipt with the report line and the file it was compared against.
+  A flag only means a person may want to look. Some flags are my verifier's own
+  mistakes, and the report lists them.
 
-**Re-run it with one command** (after `consilience-ai2 fetch codescientist
-codescientist-example-experiments codescientist-full50`):
-
-```bash
-consilience-ai2 review codescientist <experiment_dir>
-```
-
-Code, receipts and the full report: github.com/Anuja-Khatri/consilience-ai2, in
+**Re-run:** `consilience-ai2 review codescientist <experiment_dir>`. The write-up and
+receipts are in github.com/Anuja-Khatri/consilience-ai2, under
 `docs/codescientist-reviewer/`.
 
-**The one ask.** Only the 19 Table 4 discoveries have human verdicts, and my rules were
-written on them. So I cannot yet test blind whether a flag predicts a human rejection.
-Are there internal review notes for CodeScientist runs outside Table 4? With them I would
-preregister and run that blind test, and send you the result either way.
+I may have misread parts of your data, and I would be very glad of any correction or
+feedback. Thank you for releasing all of it. This test was only possible because you
+did.
+
+(The code was written with Claude Code under my direction.)
