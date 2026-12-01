@@ -1,8 +1,7 @@
 """Rules v1.0 of the CodeScientist reviewer (``codescientist-review-1.0``).
 
 Every rule is deterministic Python: no language model, no network. The rule text below
-is the frozen definition; ``docs/codescientist-reviewer/PREREGISTRATION.md`` repeats it
-and says what each outcome means.
+is the frozen definition, and each receipt repeats the text of every rule that fired.
 
 Verdict grammar (kill-only). Each experiment gets exactly one of:
 

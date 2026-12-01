@@ -12,7 +12,7 @@
   and the data flow into the agent's actions. C3 reconciles sample sizes, named
   baselines, train/evaluation overlap and hard-coded results (R4, reused). Kill-only
   verdicts (`flag`, `no flag found`, `undecidable`), with a receipt for every flag.
-  Planted-defect tests, a preregistration committed before the raw-run pass, receipts
+  Planted-defect tests, rules frozen by commit before the raw-run pass, receipts
   and results in [docs/codescientist-reviewer/](docs/codescientist-reviewer/REPORT.md).
   `audit run` and its published results are unchanged.
 

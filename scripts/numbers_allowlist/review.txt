@@ -1,5 +1,5 @@
 # CodeScientist reviewer: numbers quoted from released CodeScientist reports and results
-# files in docs/codescientist-reviewer/ (dev-log, REPORT), not results of this project.
+# files in docs/codescientist-reviewer/REPORT.md, not results of this project.
 # simplegoalexplorer report: "a mean score of 0.127 (SD=0.143)"
 0.127
 0.143

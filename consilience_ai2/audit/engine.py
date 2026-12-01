@@ -1,7 +1,7 @@
 """Run every check over a ``Run`` and build ``validity_audit.json`` (version 1).
 
 The file is a core ``Report`` (``version``, ``tool``, ``tool_version``, ``inputs``,
-``findings``, ``summary``) with the needs-ledger section B.2 fields beside it:
+``findings``, ``summary``) with the per-run audit fields beside it:
 ``run``, ``n_nodes``, ``n_with_pvalue`` and ``nodes``; each node has ``id``,
 ``llm_validity_check`` (the reviewer's pass flag and the SHA-256 of its text, never
 judged), ``checks``, ``q_value`` and ``verdict``; rules v0.2 adds ``verdict_level``

@@ -7,5 +7,5 @@
   ],
   "n_metrics": 582,
   "note": "Docs render from this snapshot. A new snapshot requires re-checking every doc that cited the previous one (make lock, then make ci).",
-  "registry_metrics_sha256": "59ecb832376e1000199b3126e41f6dbf957d0dfb3cf708fa2f2ed086227ea40c"
+  "registry_metrics_sha256": "71a605d7cfd46898e270cccb607df0f684e82592c1e41a9903cfefd676d39c55"
 }

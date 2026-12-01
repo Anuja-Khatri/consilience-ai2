@@ -18,7 +18,7 @@
     "review": {
       "file": "results/review.json",
       "n_metrics": 62,
-      "sha256": "c03958707a61865091ddb048b5e308044b5cc73a7f510fa640f132f23debe904"
+      "sha256": "04ae9add89f0696d22b5403938645cbab8503f6fe453612b8f19a8593a990c69"
     }
   },
   "metrics": [
@@ -8868,7 +8868,7 @@
       "dev_or_heldout": "descriptive",
       "metric_id": "review.r2.c1.contradicted",
       "n": 1458,
-      "prereg": "docs/codescientist-reviewer/PREREGISTRATION.md@43d8cf6",
+      "prereg": "rules frozen at commit 43d8cf6",
       "source": "fetch:codescientist-full50 + fetch:codescientist (data/)",
       "unit": "numbers",
       "value": 0
@@ -8883,7 +8883,7 @@
       "dev_or_heldout": "descriptive",
       "metric_id": "review.r2.c1.derivable",
       "n": 1458,
-      "prereg": "docs/codescientist-reviewer/PREREGISTRATION.md@43d8cf6",
+      "prereg": "rules frozen at commit 43d8cf6",
       "source": "fetch:codescientist-full50 + fetch:codescientist (data/)",
       "unit": "numbers",
       "value": 70
@@ -8898,7 +8898,7 @@
       "dev_or_heldout": "descriptive",
       "metric_id": "review.r2.c1.exact",
       "n": 1458,
-      "prereg": "docs/codescientist-reviewer/PREREGISTRATION.md@43d8cf6",
+      "prereg": "rules frozen at commit 43d8cf6",
       "source": "fetch:codescientist-full50 + fetch:codescientist (data/)",
       "unit": "numbers",
       "value": 938
@@ -8913,7 +8913,7 @@
       "dev_or_heldout": "descriptive",
       "metric_id": "review.r2.c1.excluded",
       "n": null,
-      "prereg": "docs/codescientist-reviewer/PREREGISTRATION.md@43d8cf6",
+      "prereg": "rules frozen at commit 43d8cf6",
       "source": "fetch:codescientist-full50 + fetch:codescientist (data/)",
       "unit": "numbers",
       "value": 483
@@ -8928,7 +8928,7 @@
       "dev_or_heldout": "descriptive",
       "metric_id": "review.r2.c1.not_found",
       "n": 1458,
-      "prereg": "docs/codescientist-reviewer/PREREGISTRATION.md@43d8cf6",
+      "prereg": "rules frozen at commit 43d8cf6",
       "source": "fetch:codescientist-full50 + fetch:codescientist (data/)",
       "unit": "numbers",
       "value": 86
@@ -8943,7 +8943,7 @@
       "dev_or_heldout": "descriptive",
       "metric_id": "review.r2.c1.precision",
       "n": 1458,
-      "prereg": "docs/codescientist-reviewer/PREREGISTRATION.md@43d8cf6",
+      "prereg": "rules frozen at commit 43d8cf6",
       "source": "fetch:codescientist-full50 + fetch:codescientist (data/)",
       "unit": "numbers",
       "value": 364
@@ -8958,7 +8958,7 @@
       "dev_or_heldout": "descriptive",
       "metric_id": "review.r2.c1_applicable",
       "n": 93,
-      "prereg": "docs/codescientist-reviewer/PREREGISTRATION.md@43d8cf6",
+      "prereg": "rules frozen at commit 43d8cf6",
       "source": "fetch:codescientist-full50 + fetch:codescientist (data/)",
       "unit": "experiments",
       "value": 77
@@ -8973,7 +8973,7 @@
       "dev_or_heldout": "descriptive",
       "metric_id": "review.r2.c1_reports_not_reconciling",
       "n": 77,
-      "prereg": "docs/codescientist-reviewer/PREREGISTRATION.md@43d8cf6",
+      "prereg": "rules frozen at commit 43d8cf6",
       "source": "fetch:codescientist-full50 + fetch:codescientist (data/)",
       "unit": "experiments",
       "value": 28
@@ -8988,7 +8988,7 @@
       "dev_or_heldout": "descriptive",
       "metric_id": "review.r2.c2_act_flagged",
       "n": 52,
-      "prereg": "docs/codescientist-reviewer/PREREGISTRATION.md@43d8cf6",
+      "prereg": "rules frozen at commit 43d8cf6",
       "source": "fetch:codescientist-full50 + fetch:codescientist (data/)",
       "unit": "experiments",
       "value": 4
@@ -9003,7 +9003,7 @@
       "dev_or_heldout": "descriptive",
       "metric_id": "review.r2.c2_action_applicable",
       "n": 93,
-      "prereg": "docs/codescientist-reviewer/PREREGISTRATION.md@43d8cf6",
+      "prereg": "rules frozen at commit 43d8cf6",
       "source": "fetch:codescientist-full50 + fetch:codescientist (data/)",
       "unit": "experiments",
       "value": 52
@@ -9018,7 +9018,7 @@
       "dev_or_heldout": "descriptive",
       "metric_id": "review.r2.c2_applicable",
       "n": 93,
-      "prereg": "docs/codescientist-reviewer/PREREGISTRATION.md@43d8cf6",
+      "prereg": "rules frozen at commit 43d8cf6",
       "source": "fetch:codescientist-full50 + fetch:codescientist (data/)",
       "unit": "experiments",
       "value": 93
@@ -9033,7 +9033,7 @@
       "dev_or_heldout": "descriptive",
       "metric_id": "review.r2.c2_components_not_invoked",
       "n": 93,
-      "prereg": "docs/codescientist-reviewer/PREREGISTRATION.md@43d8cf6",
+      "prereg": "rules frozen at commit 43d8cf6",
       "source": "fetch:codescientist-full50 + fetch:codescientist (data/)",
       "unit": "experiments",
       "value": 11
@@ -9048,7 +9048,7 @@
       "dev_or_heldout": "descriptive",
       "metric_id": "review.r2.c3_applicable",
       "n": 93,
-      "prereg": "docs/codescientist-reviewer/PREREGISTRATION.md@43d8cf6",
+      "prereg": "rules frozen at commit 43d8cf6",
       "source": "fetch:codescientist-full50 + fetch:codescientist (data/)",
       "unit": "experiments",
       "value": 80
@@ -9063,7 +9063,7 @@
       "dev_or_heldout": "descriptive",
       "metric_id": "review.r2.c3_setups_not_reconciling",
       "n": 80,
-      "prereg": "docs/codescientist-reviewer/PREREGISTRATION.md@43d8cf6",
+      "prereg": "rules frozen at commit 43d8cf6",
       "source": "fetch:codescientist-full50 + fetch:codescientist (data/)",
       "unit": "experiments",
       "value": 10
@@ -9078,7 +9078,7 @@
       "dev_or_heldout": "descriptive",
       "metric_id": "review.r2.dirs_in_archive",
       "n": null,
-      "prereg": "docs/codescientist-reviewer/PREREGISTRATION.md@43d8cf6",
+      "prereg": "rules frozen at commit 43d8cf6",
       "source": "fetch:codescientist-full50 + fetch:codescientist (data/)",
       "unit": "directories",
       "value": 104
@@ -9093,7 +9093,7 @@
       "dev_or_heldout": "descriptive",
       "metric_id": "review.r2.excluded_table4",
       "n": null,
-      "prereg": "docs/codescientist-reviewer/PREREGISTRATION.md@43d8cf6",
+      "prereg": "rules frozen at commit 43d8cf6",
       "source": "fetch:codescientist-full50 + fetch:codescientist (data/)",
       "unit": "directories",
       "value": 11
@@ -9108,7 +9108,7 @@
       "dev_or_heldout": "descriptive",
       "metric_id": "review.r2.reviewed",
       "n": null,
-      "prereg": "docs/codescientist-reviewer/PREREGISTRATION.md@43d8cf6",
+      "prereg": "rules frozen at commit 43d8cf6",
       "source": "fetch:codescientist-full50 + fetch:codescientist (data/)",
       "unit": "experiments",
       "value": 93
@@ -9123,7 +9123,7 @@
       "dev_or_heldout": "descriptive",
       "metric_id": "review.r2.rule.c1-contra",
       "n": 93,
-      "prereg": "docs/codescientist-reviewer/PREREGISTRATION.md@43d8cf6",
+      "prereg": "rules frozen at commit 43d8cf6",
       "source": "fetch:codescientist-full50 + fetch:codescientist (data/)",
       "unit": "experiments",
       "value": 0
@@ -9138,7 +9138,7 @@
       "dev_or_heldout": "descriptive",
       "metric_id": "review.r2.rule.c1-notfound",
       "n": 93,
-      "prereg": "docs/codescientist-reviewer/PREREGISTRATION.md@43d8cf6",
+      "prereg": "rules frozen at commit 43d8cf6",
       "source": "fetch:codescientist-full50 + fetch:codescientist (data/)",
       "unit": "experiments",
       "value": 28
@@ -9153,7 +9153,7 @@
       "dev_or_heldout": "descriptive",
       "metric_id": "review.r2.rule.c2-act",
       "n": 93,
-      "prereg": "docs/codescientist-reviewer/PREREGISTRATION.md@43d8cf6",
+      "prereg": "rules frozen at commit 43d8cf6",
       "source": "fetch:codescientist-full50 + fetch:codescientist (data/)",
       "unit": "experiments",
       "value": 4
@@ -9168,7 +9168,7 @@
       "dev_or_heldout": "descriptive",
       "metric_id": "review.r2.rule.c2-cb",
       "n": 93,
-      "prereg": "docs/codescientist-reviewer/PREREGISTRATION.md@43d8cf6",
+      "prereg": "rules frozen at commit 43d8cf6",
       "source": "fetch:codescientist-full50 + fetch:codescientist (data/)",
       "unit": "experiments",
       "value": 7
@@ -9183,7 +9183,7 @@
       "dev_or_heldout": "descriptive",
       "metric_id": "review.r2.rule.c2-log",
       "n": 93,
-      "prereg": "docs/codescientist-reviewer/PREREGISTRATION.md@43d8cf6",
+      "prereg": "rules frozen at commit 43d8cf6",
       "source": "fetch:codescientist-full50 + fetch:codescientist (data/)",
       "unit": "experiments",
       "value": 4
@@ -9198,7 +9198,7 @@
       "dev_or_heldout": "descriptive",
       "metric_id": "review.r2.rule.c3-b",
       "n": 93,
-      "prereg": "docs/codescientist-reviewer/PREREGISTRATION.md@43d8cf6",
+      "prereg": "rules frozen at commit 43d8cf6",
       "source": "fetch:codescientist-full50 + fetch:codescientist (data/)",
       "unit": "experiments",
       "value": 3
@@ -9213,7 +9213,7 @@
       "dev_or_heldout": "descriptive",
       "metric_id": "review.r2.rule.c3-h",
       "n": 93,
-      "prereg": "docs/codescientist-reviewer/PREREGISTRATION.md@43d8cf6",
+      "prereg": "rules frozen at commit 43d8cf6",
       "source": "fetch:codescientist-full50 + fetch:codescientist (data/)",
       "unit": "experiments",
       "value": 0
@@ -9228,7 +9228,7 @@
       "dev_or_heldout": "descriptive",
       "metric_id": "review.r2.rule.c3-n",
       "n": 93,
-      "prereg": "docs/codescientist-reviewer/PREREGISTRATION.md@43d8cf6",
+      "prereg": "rules frozen at commit 43d8cf6",
       "source": "fetch:codescientist-full50 + fetch:codescientist (data/)",
       "unit": "experiments",
       "value": 6
@@ -9243,7 +9243,7 @@
       "dev_or_heldout": "descriptive",
       "metric_id": "review.r2.rule.c3-o",
       "n": 93,
-      "prereg": "docs/codescientist-reviewer/PREREGISTRATION.md@43d8cf6",
+      "prereg": "rules frozen at commit 43d8cf6",
       "source": "fetch:codescientist-full50 + fetch:codescientist (data/)",
       "unit": "experiments",
       "value": 1
@@ -9258,7 +9258,7 @@
       "dev_or_heldout": "descriptive",
       "metric_id": "review.r2.verdict.flag",
       "n": 93,
-      "prereg": "docs/codescientist-reviewer/PREREGISTRATION.md@43d8cf6",
+      "prereg": "rules frozen at commit 43d8cf6",
       "source": "fetch:codescientist-full50 + fetch:codescientist (data/)",
       "unit": "experiments",
       "value": 41
@@ -9273,7 +9273,7 @@
       "dev_or_heldout": "descriptive",
       "metric_id": "review.r2.verdict.no_flag_found",
       "n": 93,
-      "prereg": "docs/codescientist-reviewer/PREREGISTRATION.md@43d8cf6",
+      "prereg": "rules frozen at commit 43d8cf6",
       "source": "fetch:codescientist-full50 + fetch:codescientist (data/)",
       "unit": "experiments",
       "value": 40
@@ -9288,7 +9288,7 @@
       "dev_or_heldout": "descriptive",
       "metric_id": "review.r2.verdict.undecidable",
       "n": 93,
-      "prereg": "docs/codescientist-reviewer/PREREGISTRATION.md@43d8cf6",
+      "prereg": "rules frozen at commit 43d8cf6",
       "source": "fetch:codescientist-full50 + fetch:codescientist (data/)",
       "unit": "experiments",
       "value": 12
@@ -9420,7 +9420,7 @@
       "dev_or_heldout": "descriptive",
       "metric_id": "review.r3.frozen.derived_undeclared",
       "n": 86,
-      "prereg": "docs/codescientist-reviewer/PREREGISTRATION.md@43d8cf6",
+      "prereg": "rules frozen at commit 43d8cf6",
       "source": "fetch:codescientist-full50 + fetch:codescientist (data/)",
       "unit": "numbers",
       "value": 6
@@ -9435,7 +9435,7 @@
       "dev_or_heldout": "descriptive",
       "metric_id": "review.r3.frozen.derived_undeclared_share",
       "n": 86,
-      "prereg": "docs/codescientist-reviewer/PREREGISTRATION.md@43d8cf6",
+      "prereg": "rules frozen at commit 43d8cf6",
       "source": "fetch:codescientist-full50 + fetch:codescientist (data/)",
       "unit": "percent",
       "value": 7.0
@@ -9451,7 +9451,7 @@
       "dev_or_heldout": "descriptive",
       "metric_id": "review.r3.frozen.formatting",
       "n": 86,
-      "prereg": "docs/codescientist-reviewer/PREREGISTRATION.md@43d8cf6",
+      "prereg": "rules frozen at commit 43d8cf6",
       "source": "fetch:codescientist-full50 + fetch:codescientist (data/)",
       "unit": "numbers",
       "value": 19
@@ -9466,7 +9466,7 @@
       "dev_or_heldout": "descriptive",
       "metric_id": "review.r3.frozen.formatting_share",
       "n": 86,
-      "prereg": "docs/codescientist-reviewer/PREREGISTRATION.md@43d8cf6",
+      "prereg": "rules frozen at commit 43d8cf6",
       "source": "fetch:codescientist-full50 + fetch:codescientist (data/)",
       "unit": "percent",
       "value": 22.1
@@ -9482,7 +9482,7 @@
       "dev_or_heldout": "descriptive",
       "metric_id": "review.r3.frozen.rounding",
       "n": 86,
-      "prereg": "docs/codescientist-reviewer/PREREGISTRATION.md@43d8cf6",
+      "prereg": "rules frozen at commit 43d8cf6",
       "source": "fetch:codescientist-full50 + fetch:codescientist (data/)",
       "unit": "numbers",
       "value": 8
@@ -9497,7 +9497,7 @@
       "dev_or_heldout": "descriptive",
       "metric_id": "review.r3.frozen.rounding_share",
       "n": 86,
-      "prereg": "docs/codescientist-reviewer/PREREGISTRATION.md@43d8cf6",
+      "prereg": "rules frozen at commit 43d8cf6",
       "source": "fetch:codescientist-full50 + fetch:codescientist (data/)",
       "unit": "percent",
       "value": 9.3
@@ -9513,7 +9513,7 @@
       "dev_or_heldout": "descriptive",
       "metric_id": "review.r3.frozen.true_mismatch",
       "n": 86,
-      "prereg": "docs/codescientist-reviewer/PREREGISTRATION.md@43d8cf6",
+      "prereg": "rules frozen at commit 43d8cf6",
       "source": "fetch:codescientist-full50 + fetch:codescientist (data/)",
       "unit": "numbers",
       "value": 53
@@ -9528,7 +9528,7 @@
       "dev_or_heldout": "descriptive",
       "metric_id": "review.r3.frozen.true_mismatch_share",
       "n": 86,
-      "prereg": "docs/codescientist-reviewer/PREREGISTRATION.md@43d8cf6",
+      "prereg": "rules frozen at commit 43d8cf6",
       "source": "fetch:codescientist-full50 + fetch:codescientist (data/)",
       "unit": "percent",
       "value": 61.6
@@ -9562,6 +9562,6 @@
       "value": 9
     }
   ],
-  "metrics_sha256": "59ecb832376e1000199b3126e41f6dbf957d0dfb3cf708fa2f2ed086227ea40c",
+  "metrics_sha256": "71a605d7cfd46898e270cccb607df0f684e82592c1e41a9903cfefd676d39c55",
   "schema_version": 1
 }

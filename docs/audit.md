@@ -148,7 +148,7 @@ set (discovery 12, "the agents never use the graph they build").
 ## Output: `validity_audit.json`, version 1
 
 A core report (`version`, `tool`, `tool_version`, `inputs` with SHA-256, `findings`,
-`summary`) with the fields of needs-ledger section B.2 beside it:
+`summary`) with the per-run audit fields beside it:
 
 ```json
 {"version": 1, "run": "<out_dir or run_id>", "n_nodes": 12, "n_with_pvalue": 10,
