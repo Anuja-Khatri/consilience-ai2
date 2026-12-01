@@ -50,7 +50,7 @@ so rather than guess: a quote with no local source text is `UNCHECKABLE`, and an
 experiment with nothing to check gets the result `refuse`. The same input always gives
 byte-identical output.
 
-## What we learned by running it on released data
+## What I learned by running it on released data
 
 To test the tools honestly, we ran them on data Ai2 and its collaborators have published.
 Our own limits come first.
