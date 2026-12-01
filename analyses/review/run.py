@@ -92,6 +92,34 @@ def full50_dirs(z: zipfile.ZipFile) -> tuple[str, list[str]]:
                         if n.startswith(top) and n.count("/") >= 2})
 
 
+@lru_cache(maxsize=1)
+def _model_patterns() -> list:
+    import importlib.util
+    spec = importlib.util.spec_from_file_location("check_secrets",
+                                                  REPO / "scripts" / "check_secrets.py")
+    mod = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(mod)  # type: ignore[union-attr]
+    return [rx for _, rx in mod.MODEL_IDS]
+
+
+def redact(o):
+    """Model identifiers in quoted report text become "[model name]". The repository's
+    tracked-tree guard forbids them, and they are not needed to check a receipt."""
+    if isinstance(o, str):
+        for rx in _model_patterns():
+            o = rx.sub("[model name]", o)
+        return o
+    if isinstance(o, list):
+        return [redact(x) for x in o]
+    if isinstance(o, dict):
+        return {k: redact(v) for k, v in o.items()}
+    return o
+
+
+def save(rec: dict, out_dir: Path, label: str) -> None:
+    write_receipts(redact(rec), out_dir, label=label)
+
+
 def summary_row(rec: dict) -> dict:
     return {"dir": rec["experiment"], "verdict": rec["verdict"], "reasons": rec["reasons"],
             "undecidable_reason": rec["undecidable_reason"],
@@ -119,7 +147,7 @@ def run_r1() -> dict:
     rows = []
     for d in dirs:
         rec = review_experiment(Tree(zf=z, prefix=EXAMPLES_PREFIX + d), plans(), exp_id=d)
-        write_receipts(rec, out_dir, label=LABEL_T4)
+        save(rec, out_dir, LABEL_T4)
         rows.append(summary_row(rec))
     by_idea = {idea_of(r["dir"]): r for r in rows}
     t4 = []
@@ -186,7 +214,7 @@ def run_r2() -> dict:
     rows = []
     for d in unseen:
         rec = review_experiment(Tree(zf=z, prefix=top + d), plans(), exp_id=d)
-        write_receipts(rec, out_dir, label=LABEL_F50)
+        save(rec, out_dir, LABEL_F50)
         rows.append(summary_row(rec))
         print(f"{d}: {rec['verdict']} {' '.join(rec['reasons'])}", file=sys.stderr)
     info = {"rules_version": RULES_VERSION, "label": LABEL_F50, "prereg_commit": commit,
@@ -207,9 +235,64 @@ def r3(info: dict) -> dict:
             "by_outcome": dict(Counter(i["outcome"] for i in items)), "items": items}
 
 
+DESC = {
+    "r1.dirs_example_experiments": "experiment directories in the Table 4 archive",
+    "r1.pdfs_example_papers": "report PDFs in example_papers/",
+    "r1.table4_rows_matched": "Table 4 rows matched to a directory",
+    "r1.extra_dirs": "directories with no Table 4 row (basicknowledgesharing)",
+    "r1.flagged": "Table 4 archive experiments flagged",
+    "r1.verdict.no_flag_found": "Table 4 archive experiments with no flag found",
+    "r1.verdict.undecidable": "Table 4 archive experiments undecidable",
+    "r1.accepted_flagged": "accepted discoveries flagged",
+    "r1.rejected_flagged": "rejected discoveries flagged",
+    "r1.graph_case_c2act": "the graph case (discovery 12) flagged by C2-ACT",
+    "r1.pdf_route_same_verdict": "PDF route gives the same verdict as the LaTeX route",
+    "r2.dirs_in_archive": "completed directories in the full50 archive",
+    "r2.excluded_table4": "full50 directories excluded because they are in the Table 4 archive",
+    "r2.reviewed": "raw runs reviewed",
+    "r2.verdict.flag": "raw runs flagged",
+    "r2.verdict.no_flag_found": "raw runs with no flag found",
+    "r2.verdict.undecidable": "raw runs undecidable",
+    "r2.c1_applicable": "raw runs where C1 applies (report and results.json readable)",
+    "r2.c1_reports_not_reconciling": "reports stating at least one number that does not reconcile",
+    "r2.c2_applicable": "raw runs where C2 applies (plan record and parseable code)",
+    "r2.c2_components_not_invoked": "plans naming a component the run never shows invoked (C2-CB or C2-LOG)",
+    "r2.c2_action_applicable": "agent runs where C2-ACT applies",
+    "r2.c2_act_flagged": "agent runs whose tested component never reaches the actions",
+    "r2.c3_applicable": "raw runs where C3 applies",
+    "r2.c3_setups_not_reconciling": "setups that do not reconcile (any C3 flag)",
+    "synthetic.planted_caught": "planted defects caught by exactly the planted rule",
+    "synthetic.clean_no_flag": "clean controls with no flag found",
+}
+
+
+def _desc(mid: str) -> str:
+    if mid in DESC:
+        return DESC[mid]
+    m = re.match(r"r1\.(accepted|rejected)\.(.+)", mid)
+    if m:
+        return f"{m.group(1)} discoveries flagged by {m.group(2).upper()}"
+    m = re.match(r"r2\.rule\.(.+)", mid)
+    if m:
+        return f"raw runs flagged by {m.group(1).upper()}"
+    m = re.match(r"r[12]\.c1\.(.+)", mid)
+    if m:
+        return f"report numbers with C1 outcome '{m.group(1).replace('_', ' ')}'"
+    m = re.match(r"r3\.(dev|frozen)\.(\w+?)(_share)?$", mid)
+    if m:
+        cls = next(c for c, v in R3_SLUG.items() if v == m.group(2))
+        return (f"share of unreconciled numbers classed '{cls}'" if m.group(3) else
+                f"unreconciled numbers classed '{cls}'")
+    return mid
+
+
+R3_SLUG = dict(zip(R3_CLASSES, ("derived_undeclared", "formatting", "rounding",
+                                "true_mismatch"), strict=True))
+
+
 def _m(mid, value, n, split, source, caveats, **kw):
     return metric(f"review.{mid}", value, n=n, source=source, dev_or_heldout=split,
-                  caveats=caveats, **kw)
+                  caveats=caveats, description=_desc(mid), **kw)
 
 
 def run_results() -> None:
@@ -265,11 +348,11 @@ def run_results() -> None:
                  unit="experiments"))
     rr = r3(r1)
     for c in R3_CLASSES:
-        ms.append(_m(f"r3.dev.{c.split()[0]}", rr["counts"][c], rr["n"], "dev", SRC_T4,
+        ms.append(_m(f"r3.dev.{R3_SLUG[c]}", rr["counts"][c], rr["n"], "dev", SRC_T4,
                      cav + ["C1 not found and contradicted numbers, classified mechanically"],
                      unit="numbers"))
         if rr["n"]:
-            ms.append(_m(f"r3.dev.{c.split()[0]}_share",
+            ms.append(_m(f"r3.dev.{R3_SLUG[c]}_share",
                          round(100 * rr["counts"][c] / rr["n"], 1), rr["n"], "dev", SRC_T4,
                          cav, unit="percent"))
     r3info = {"dev": rr}
@@ -328,22 +411,110 @@ def run_results() -> None:
         rr2 = r3(r2)
         r3info["frozen_unseen"] = rr2
         for c in R3_CLASSES:
-            ms.append(_m(f"r3.frozen.{c.split()[0]}", rr2["counts"][c], rr2["n"], "descriptive",
+            ms.append(_m(f"r3.frozen.{R3_SLUG[c]}", rr2["counts"][c], rr2["n"], "descriptive",
                          SRC_F50, fc + ["C1 not found and contradicted numbers, classified "
                                         "mechanically"], unit="numbers", **pre))
             if rr2["n"]:
-                ms.append(_m(f"r3.frozen.{c.split()[0]}_share",
+                ms.append(_m(f"r3.frozen.{R3_SLUG[c]}_share",
                              round(100 * rr2["counts"][c] / rr2["n"], 1), rr2["n"],
                              "descriptive", SRC_F50, fc, unit="percent", **pre))
+    ms += synthetic_metrics()
     (DETAILS / "r3.json").write_text(_dump(r3info), encoding="utf-8")
     print(write_results("review", ms, results_dir=REPO / "results"))
+    (DOCS / "NUMBERS.md").write_text(numbers_md(ms), encoding="utf-8")
+    render_report(ms, r2["prereg_commit"][:7] if r2 else "not yet")
+
+
+def render_report(ms: list[dict], prereg: str) -> None:
+    """REPORT.md and SUMMARY_FOR_TOM.md from their templates: ``{metric_id}`` -> value, ``{n:metric_id}`` -> n.
+    An unknown placeholder is an error, so no number is typed by hand."""
+    by = {m["metric_id"]: m for m in ms}
+
+    def fill(mt: re.Match) -> str:
+        key = mt.group(1)
+        if key == "prereg_commit":
+            return f"`{prereg}`"
+        if key.startswith("n:"):
+            return str(by[key[2:]]["n"])
+        return str(by[key]["value"])
+
+    for name in ("REPORT", "SUMMARY_FOR_TOM"):
+        tpl = (HERE / f"{name}.template.md").read_text(encoding="utf-8")
+        (DOCS / f"{name}.md").write_text(re.sub(r"\{([a-z0-9_.:\-]+)\}", fill, tpl),
+                                         encoding="utf-8")
+
+
+def synthetic_metrics() -> list[dict]:
+    """The planted-defect fixtures of tests/review (true by construction)."""
+    import importlib.util
+    import tempfile
+    spec = importlib.util.spec_from_file_location("planted", REPO / "tests/review/planted.py")
+    planted = importlib.util.module_from_spec(spec)
+    sys.modules["planted"] = planted
+    spec.loader.exec_module(planted)  # type: ignore[union-attr]
+    with tempfile.TemporaryDirectory() as d:
+        root = Path(d)
+        for n in planted.DEFECTS:
+            planted.build(root, n)
+        pl = PlanIndex(planted.plan_repo(root, list(planted.DEFECTS)))
+        recs = {n: review_experiment(Tree(root=root / n), pl, exp_id=n) for n in planted.DEFECTS}
+    defects = [n for n in planted.DEFECTS if n not in ("clean", "clean_rows", "undecidable")]
+    rule = {"c1_notfound": "C1-NOTFOUND", "c1_contra": "C1-CONTRA", "c2_cb": "C2-CB",
+            "c2_log": "C2-LOG", "c2_act": "C2-ACT", "c3_n": "C3-N", "c3_b": "C3-B",
+            "c3_o": "C3-O", "c3_h": "C3-H"}
+    caught = sum(recs[n]["reasons"] == [rule[n]] for n in defects)
+    clean = sum(recs[n]["verdict"] == "no flag found" for n in ("clean", "clean_rows"))
+    src = "tests/review/planted.py (synthetic fixtures)"
+    cav = ["synthetic: planted defects, true by construction"]
+    return [_m("synthetic.planted_caught", caught, len(defects), "synthetic", src, cav,
+               unit="defects"),
+            _m("synthetic.clean_no_flag", clean, 2, "synthetic", src, cav, unit="controls")]
+
+
+def _label(m: dict) -> str:
+    if m["dev_or_heldout"] == "dev":
+        return "development"
+    if m["dev_or_heldout"] == "synthetic":
+        return "synthetic"
+    if any(c.startswith("frozen rules") for c in m["caveats"]):
+        return "frozen-unseen, descriptive"
+    return "descriptive"
+
+
+def numbers_md(ms: list[dict]) -> str:
+    L = ["# Numbers lock: the CodeScientist reviewer", "",
+         "Generated by `python analyses/review/run.py results` from `results/review.json`. "
+         "Do not edit by hand. Every number in REPORT.md, SUMMARY_FOR_TOM.md and the README "
+         "section comes from this table, and `make lock-check` verifies it.", "",
+         "Labels:", "",
+         "- **development**: Table 4 archive. The rules were written while looking at it.",
+         "- **frozen-unseen, descriptive**: the 93 raw runs, scored with rules v1.0 frozen in "
+         "PREREGISTRATION.md. No human verdicts exist for them.",
+         "- **descriptive**: a count of what is in a folder.",
+         "- **synthetic**: planted fixtures, true by construction.", "",
+         f"Rules: `{RULES_VERSION}`.", "",
+         "| metric | value | of | label | what it counts |", "|---|---|---|---|---|"]
+    for m in sorted(ms, key=lambda x: x["metric_id"]):
+        v = m["value"]
+        unit = "%" if m.get("unit") == "percent" else ""
+        L.append(f"| `{m['metric_id']}` | {v}{unit} | {m['n'] if m['n'] is not None else ''} "
+                 f"| {_label(m)} | {m.get('description', '')} |")
+    L.append("")
+    return "\n".join(L)
+
+
+def rerender() -> None:
+    """Re-write every receipt from its JSON with ``redact`` applied (idempotent)."""
+    for sub, label in (("table4", LABEL_T4), ("full50", LABEL_F50)):
+        for p in sorted((RECEIPTS / sub).glob("*.json")):
+            save(json.loads(p.read_text(encoding="utf-8")), RECEIPTS / sub, label)
 
 
 def main(argv: list[str]) -> int:
-    if not argv or argv[0] not in ("r1", "r2", "results"):
+    if not argv or argv[0] not in ("r1", "r2", "results", "rerender"):
         print(__doc__, file=sys.stderr)
         return 2
-    {"r1": run_r1, "r2": run_r2, "results": run_results}[argv[0]]()
+    {"r1": run_r1, "r2": run_r2, "results": run_results, "rerender": rerender}[argv[0]]()
     return 0
 
 

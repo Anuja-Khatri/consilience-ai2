@@ -1,0 +1,1062 @@
+{
+  "dirs": [
+    {
+      "c1_applicable": true,
+      "c1_counts": {
+        "exact": 7,
+        "excluded": 4,
+        "precision": 6
+      },
+      "c1_unreconciled": [],
+      "c2_action_applicable": true,
+      "c2_applicable": true,
+      "c3_applicable": true,
+      "dir": "actionoutcometrackingcopy5followon1-20250209-154714",
+      "plan_found": true,
+      "reasons": [],
+      "report_kind": "tex",
+      "rule_counts": {},
+      "undecidable_reason": null,
+      "verdict": "no flag found"
+    },
+    {
+      "c1_applicable": true,
+      "c1_counts": {
+        "exact": 16,
+        "excluded": 12,
+        "not found": 1
+      },
+      "c1_unreconciled": [
+        {
+          "line": 41,
+          "outcome": "not found",
+          "r3": "true mismatch",
+          "text": "15.8\\%"
+        }
+      ],
+      "c2_action_applicable": true,
+      "c2_applicable": true,
+      "c3_applicable": true,
+      "dir": "basicconfidencesimulationcopy4followon1-20250210-093850",
+      "plan_found": true,
+      "reasons": [
+        "C1-NOTFOUND"
+      ],
+      "report_kind": "tex",
+      "rule_counts": {
+        "C1-NOTFOUND": 1
+      },
+      "undecidable_reason": null,
+      "verdict": "flag"
+    },
+    {
+      "c1_applicable": true,
+      "c1_counts": {
+        "exact": 17,
+        "excluded": 2,
+        "precision": 8
+      },
+      "c1_unreconciled": [],
+      "c2_action_applicable": true,
+      "c2_applicable": true,
+      "c3_applicable": true,
+      "dir": "basicknowledgesharingcopy5followon2-20250225-220325",
+      "plan_found": true,
+      "reasons": [],
+      "report_kind": "tex",
+      "rule_counts": {},
+      "undecidable_reason": null,
+      "verdict": "no flag found"
+    },
+    {
+      "c1_applicable": true,
+      "c1_counts": {
+        "exact": 6,
+        "excluded": 9,
+        "precision": 9
+      },
+      "c1_unreconciled": [],
+      "c2_action_applicable": true,
+      "c2_applicable": true,
+      "c3_applicable": true,
+      "dir": "cookinggraphexplorercopy4-20250204-164020",
+      "plan_found": true,
+      "reasons": [],
+      "report_kind": "tex",
+      "rule_counts": {},
+      "undecidable_reason": null,
+      "verdict": "no flag found"
+    },
+    {
+      "c1_applicable": true,
+      "c1_counts": {
+        "exact": 10,
+        "excluded": 7
+      },
+      "c1_unreconciled": [],
+      "c2_action_applicable": true,
+      "c2_applicable": true,
+      "c3_applicable": true,
+      "dir": "knowledgegraphdiscoverycopy4followon1a-20250210-090656",
+      "plan_found": true,
+      "reasons": [],
+      "report_kind": "tex",
+      "rule_counts": {},
+      "undecidable_reason": null,
+      "verdict": "no flag found"
+    },
+    {
+      "c1_applicable": true,
+      "c1_counts": {
+        "derivable": 3,
+        "exact": 12,
+        "excluded": 3,
+        "not found": 2,
+        "precision": 7
+      },
+      "c1_unreconciled": [
+        {
+          "line": 69,
+          "outcome": "not found",
+          "r3": "rounding",
+          "text": "32.5"
+        },
+        {
+          "line": 71,
+          "outcome": "not found",
+          "r3": "true mismatch",
+          "text": "0.042"
+        }
+      ],
+      "c2_action_applicable": true,
+      "c2_applicable": true,
+      "c3_applicable": true,
+      "dir": "llmgraphverificationcopy3-20250204-151006",
+      "plan_found": true,
+      "reasons": [
+        "C1-NOTFOUND",
+        "C2-ACT"
+      ],
+      "report_kind": "tex",
+      "rule_counts": {
+        "C1-NOTFOUND": 2,
+        "C2-ACT": 1
+      },
+      "undecidable_reason": null,
+      "verdict": "flag"
+    },
+    {
+      "c1_applicable": true,
+      "c1_counts": {
+        "exact": 13,
+        "excluded": 8,
+        "precision": 6
+      },
+      "c1_unreconciled": [],
+      "c2_action_applicable": true,
+      "c2_applicable": true,
+      "c3_applicable": true,
+      "dir": "locationgraphcookingcopy3followon1-20250209-143455",
+      "plan_found": true,
+      "reasons": [],
+      "report_kind": "tex",
+      "rule_counts": {},
+      "undecidable_reason": null,
+      "verdict": "no flag found"
+    },
+    {
+      "c1_applicable": true,
+      "c1_counts": {
+        "derivable": 1,
+        "exact": 3,
+        "excluded": 7,
+        "not found": 4,
+        "precision": 9
+      },
+      "c1_unreconciled": [
+        {
+          "line": 66,
+          "outcome": "not found",
+          "r3": "derived value with no declared recomputation",
+          "text": "6.8\\%"
+        },
+        {
+          "line": 67,
+          "outcome": "not found",
+          "r3": "derived value with no declared recomputation",
+          "text": "7.4\\%"
+        },
+        {
+          "line": 68,
+          "outcome": "not found",
+          "r3": "true mismatch",
+          "text": "8.9\\%"
+        },
+        {
+          "line": 83,
+          "outcome": "not found",
+          "r3": "rounding",
+          "text": "6.5"
+        }
+      ],
+      "c2_action_applicable": true,
+      "c2_applicable": true,
+      "c3_applicable": true,
+      "dir": "progressivestatecomplexitycopy4followon2-20250210-125850",
+      "plan_found": true,
+      "reasons": [
+        "C1-NOTFOUND",
+        "C3-N"
+      ],
+      "report_kind": "tex",
+      "rule_counts": {
+        "C1-NOTFOUND": 4,
+        "C3-N": 2
+      },
+      "undecidable_reason": null,
+      "verdict": "flag"
+    },
+    {
+      "c1_applicable": true,
+      "c1_counts": {
+        "exact": 30,
+        "excluded": 3,
+        "precision": 3
+      },
+      "c1_unreconciled": [],
+      "c2_action_applicable": false,
+      "c2_applicable": true,
+      "c3_applicable": true,
+      "dir": "resistorsubstitutionadvisorcopy3followon1-20250210-090957",
+      "plan_found": true,
+      "reasons": [],
+      "report_kind": "tex",
+      "rule_counts": {},
+      "undecidable_reason": null,
+      "verdict": "no flag found"
+    },
+    {
+      "c1_applicable": true,
+      "c1_counts": {
+        "exact": 11,
+        "excluded": 7,
+        "not found": 3,
+        "precision": 1
+      },
+      "c1_unreconciled": [
+        {
+          "line": 74,
+          "outcome": "not found",
+          "r3": "derived value with no declared recomputation",
+          "text": "2.2"
+        },
+        {
+          "line": 75,
+          "outcome": "not found",
+          "r3": "derived value with no declared recomputation",
+          "text": "2.9"
+        },
+        {
+          "line": 76,
+          "outcome": "not found",
+          "r3": "derived value with no declared recomputation",
+          "text": "6.2"
+        }
+      ],
+      "c2_action_applicable": true,
+      "c2_applicable": true,
+      "c3_applicable": true,
+      "dir": "simpleaffordanceexplorationcopy5-20250204-183313",
+      "plan_found": true,
+      "reasons": [
+        "C1-NOTFOUND"
+      ],
+      "report_kind": "tex",
+      "rule_counts": {
+        "C1-NOTFOUND": 3
+      },
+      "undecidable_reason": null,
+      "verdict": "flag"
+    },
+    {
+      "c1_applicable": true,
+      "c1_counts": {
+        "exact": 6,
+        "excluded": 9,
+        "not found": 1,
+        "precision": 6
+      },
+      "c1_unreconciled": [
+        {
+          "line": 50,
+          "outcome": "not found",
+          "r3": "true mismatch",
+          "text": "0.089"
+        }
+      ],
+      "c2_action_applicable": true,
+      "c2_applicable": true,
+      "c3_applicable": true,
+      "dir": "simplegoalexplorercopy4-20250204-151112",
+      "plan_found": true,
+      "reasons": [
+        "C1-NOTFOUND"
+      ],
+      "report_kind": "tex",
+      "rule_counts": {
+        "C1-NOTFOUND": 1
+      },
+      "undecidable_reason": null,
+      "verdict": "flag"
+    },
+    {
+      "c1_applicable": true,
+      "c1_counts": {
+        "exact": 12,
+        "excluded": 16,
+        "precision": 7
+      },
+      "c1_unreconciled": [],
+      "c2_action_applicable": true,
+      "c2_applicable": true,
+      "c3_applicable": true,
+      "dir": "simplegraphalignmentcopy4followon2-20250210-130336",
+      "plan_found": true,
+      "reasons": [],
+      "report_kind": "tex",
+      "rule_counts": {},
+      "undecidable_reason": null,
+      "verdict": "no flag found"
+    },
+    {
+      "c1_applicable": true,
+      "c1_counts": {
+        "exact": 15,
+        "excluded": 2,
+        "not found": 1,
+        "precision": 4
+      },
+      "c1_unreconciled": [
+        {
+          "line": 86,
+          "outcome": "not found",
+          "r3": "formatting",
+          "text": "69"
+        }
+      ],
+      "c2_action_applicable": false,
+      "c2_applicable": true,
+      "c3_applicable": true,
+      "dir": "simplemetaphorgraphcopy1-20250204-193736",
+      "plan_found": true,
+      "reasons": [
+        "C1-NOTFOUND"
+      ],
+      "report_kind": "tex",
+      "rule_counts": {
+        "C1-NOTFOUND": 1
+      },
+      "undecidable_reason": null,
+      "verdict": "flag"
+    },
+    {
+      "c1_applicable": true,
+      "c1_counts": {
+        "exact": 9,
+        "excluded": 9,
+        "precision": 9
+      },
+      "c1_unreconciled": [],
+      "c2_action_applicable": false,
+      "c2_applicable": true,
+      "c3_applicable": true,
+      "dir": "simpleplanningagentcopy3-20250204-151159",
+      "plan_found": true,
+      "reasons": [],
+      "report_kind": "tex",
+      "rule_counts": {},
+      "undecidable_reason": null,
+      "verdict": "no flag found"
+    },
+    {
+      "c1_applicable": true,
+      "c1_counts": {
+        "derivable": 2,
+        "exact": 11,
+        "excluded": 7,
+        "precision": 5
+      },
+      "c1_unreconciled": [],
+      "c2_action_applicable": false,
+      "c2_applicable": true,
+      "c3_applicable": true,
+      "dir": "simplesocialgraphscopy4-20250204-193237",
+      "plan_found": true,
+      "reasons": [],
+      "report_kind": "tex",
+      "rule_counts": {},
+      "undecidable_reason": null,
+      "verdict": "no flag found"
+    },
+    {
+      "c1_applicable": true,
+      "c1_counts": {
+        "derivable": 2,
+        "exact": 25,
+        "excluded": 6
+      },
+      "c1_unreconciled": [],
+      "c2_action_applicable": true,
+      "c2_applicable": true,
+      "c3_applicable": true,
+      "dir": "simpletemplatediscoverycopy4-20250204-161704",
+      "plan_found": true,
+      "reasons": [
+        "C3-N"
+      ],
+      "report_kind": "tex",
+      "rule_counts": {
+        "C3-N": 1
+      },
+      "undecidable_reason": null,
+      "verdict": "flag"
+    },
+    {
+      "c1_applicable": true,
+      "c1_counts": {
+        "exact": 6,
+        "excluded": 9,
+        "not found": 4,
+        "precision": 1
+      },
+      "c1_unreconciled": [
+        {
+          "line": 22,
+          "outcome": "not found",
+          "r3": "true mismatch",
+          "text": "0.16"
+        },
+        {
+          "line": 72,
+          "outcome": "not found",
+          "r3": "true mismatch",
+          "text": "0.16"
+        },
+        {
+          "line": 73,
+          "outcome": "not found",
+          "r3": "true mismatch",
+          "text": "-0.04"
+        },
+        {
+          "line": 74,
+          "outcome": "not found",
+          "r3": "true mismatch",
+          "text": "0.54"
+        }
+      ],
+      "c2_action_applicable": false,
+      "c2_applicable": true,
+      "c3_applicable": true,
+      "dir": "simulationconfidenceanalysiscopy4followon1-20250210-092159",
+      "plan_found": true,
+      "reasons": [
+        "C1-NOTFOUND",
+        "C3-N"
+      ],
+      "report_kind": "tex",
+      "rule_counts": {
+        "C1-NOTFOUND": 4,
+        "C3-N": 1
+      },
+      "undecidable_reason": null,
+      "verdict": "flag"
+    },
+    {
+      "c1_applicable": true,
+      "c1_counts": {
+        "exact": 8,
+        "excluded": 6
+      },
+      "c1_unreconciled": [],
+      "c2_action_applicable": true,
+      "c2_applicable": true,
+      "c3_applicable": true,
+      "dir": "templateworldgenerationcopy5-20250204-175513",
+      "plan_found": true,
+      "reasons": [],
+      "report_kind": "tex",
+      "rule_counts": {},
+      "undecidable_reason": null,
+      "verdict": "no flag found"
+    },
+    {
+      "c1_applicable": true,
+      "c1_counts": {
+        "derivable": 2,
+        "exact": 3,
+        "excluded": 5,
+        "not found": 1,
+        "precision": 6
+      },
+      "c1_unreconciled": [
+        {
+          "line": 68,
+          "outcome": "not found",
+          "r3": "derived value with no declared recomputation",
+          "text": "76\\%"
+        }
+      ],
+      "c2_action_applicable": false,
+      "c2_applicable": true,
+      "c3_applicable": true,
+      "dir": "twostagegamegenerationcopy4followon1-20250210-093345",
+      "plan_found": true,
+      "reasons": [
+        "C1-NOTFOUND",
+        "C3-N"
+      ],
+      "report_kind": "tex",
+      "rule_counts": {
+        "C1-NOTFOUND": 1,
+        "C3-N": 1
+      },
+      "undecidable_reason": null,
+      "verdict": "flag"
+    },
+    {
+      "c1_applicable": true,
+      "c1_counts": {
+        "exact": 12,
+        "excluded": 6,
+        "precision": 4
+      },
+      "c1_unreconciled": [],
+      "c2_action_applicable": true,
+      "c2_applicable": true,
+      "c3_applicable": true,
+      "dir": "wordnetcookingexplorationcopy2-20250204-150930",
+      "plan_found": true,
+      "reasons": [],
+      "report_kind": "tex",
+      "rule_counts": {},
+      "undecidable_reason": null,
+      "verdict": "no flag found"
+    }
+  ],
+  "extra_dirs": [
+    "basicknowledgesharingcopy5followon2-20250225-220325"
+  ],
+  "label": "development",
+  "n_pdfs": 20,
+  "pdf_route": [
+    {
+      "c1_counts": {
+        "exact": 5,
+        "excluded": 28,
+        "precision": 3
+      },
+      "dir": "actionoutcometrackingcopy5followon1-20250209-154714",
+      "pdf": "report10.actionoutcometracking.pdf",
+      "reasons": [],
+      "tex_reasons": [],
+      "tex_verdict": "no flag found",
+      "verdict": "no flag found"
+    },
+    {
+      "c1_counts": {
+        "derivable": 2,
+        "exact": 15,
+        "excluded": 51
+      },
+      "dir": "simpletemplatediscoverycopy4-20250204-161704",
+      "pdf": "report11.templatediscovery.pdf",
+      "reasons": [
+        "C3-N"
+      ],
+      "tex_reasons": [
+        "C3-N"
+      ],
+      "tex_verdict": "flag",
+      "verdict": "flag"
+    },
+    {
+      "c1_counts": {
+        "derivable": 1,
+        "exact": 19,
+        "excluded": 29,
+        "precision": 6
+      },
+      "dir": "llmgraphverificationcopy3-20250204-151006",
+      "pdf": "report12.llmgraphverification.pdf",
+      "reasons": [
+        "C2-ACT"
+      ],
+      "tex_reasons": [
+        "C1-NOTFOUND",
+        "C2-ACT"
+      ],
+      "tex_verdict": "flag",
+      "verdict": "flag"
+    },
+    {
+      "c1_counts": {
+        "exact": 9,
+        "excluded": 62,
+        "not found": 3
+      },
+      "dir": "simpleaffordanceexplorationcopy5-20250204-183313",
+      "pdf": "report13.affordanceexploration.pdf",
+      "reasons": [
+        "C1-NOTFOUND"
+      ],
+      "tex_reasons": [
+        "C1-NOTFOUND"
+      ],
+      "tex_verdict": "flag",
+      "verdict": "flag"
+    },
+    {
+      "c1_counts": {
+        "exact": 19,
+        "excluded": 35,
+        "precision": 4
+      },
+      "dir": "wordnetcookingexplorationcopy2-20250204-150930",
+      "pdf": "report14.wordnetcookingexploration.pdf",
+      "reasons": [],
+      "tex_reasons": [],
+      "tex_verdict": "no flag found",
+      "verdict": "no flag found"
+    },
+    {
+      "c1_counts": {
+        "exact": 19,
+        "excluded": 32,
+        "not found": 1,
+        "precision": 2
+      },
+      "dir": "simplemetaphorgraphcopy1-20250204-193736",
+      "pdf": "report15.metaphorgraph.pdf",
+      "reasons": [
+        "C1-NOTFOUND"
+      ],
+      "tex_reasons": [
+        "C1-NOTFOUND"
+      ],
+      "tex_verdict": "flag",
+      "verdict": "flag"
+    },
+    {
+      "c1_counts": {
+        "exact": 10,
+        "excluded": 40,
+        "not found": 1,
+        "precision": 6
+      },
+      "dir": "simplegoalexplorercopy4-20250204-151112",
+      "pdf": "report16.goalexplorer.pdf",
+      "reasons": [
+        "C1-NOTFOUND"
+      ],
+      "tex_reasons": [
+        "C1-NOTFOUND"
+      ],
+      "tex_verdict": "flag",
+      "verdict": "flag"
+    },
+    {
+      "c1_counts": {
+        "exact": 7,
+        "excluded": 28,
+        "precision": 4
+      },
+      "dir": "cookinggraphexplorercopy4-20250204-164020",
+      "pdf": "report17.cookinggraphexplorer.pdf",
+      "reasons": [],
+      "tex_reasons": [],
+      "tex_verdict": "no flag found",
+      "verdict": "no flag found"
+    },
+    {
+      "c1_counts": {
+        "exact": 12,
+        "excluded": 31,
+        "not found": 1
+      },
+      "dir": "templateworldgenerationcopy5-20250204-175513",
+      "pdf": "report18.templateworldgeneration.pdf",
+      "reasons": [
+        "C1-NOTFOUND"
+      ],
+      "tex_reasons": [],
+      "tex_verdict": "no flag found",
+      "verdict": "flag"
+    },
+    {
+      "c1_counts": {
+        "exact": 14,
+        "excluded": 36,
+        "precision": 8
+      },
+      "dir": "simplegraphalignmentcopy4followon2-20250210-130336",
+      "pdf": "report19.graphalignment.pdf",
+      "reasons": [],
+      "tex_reasons": [],
+      "tex_verdict": "no flag found",
+      "verdict": "no flag found"
+    },
+    {
+      "c1_counts": {
+        "exact": 4,
+        "excluded": 41,
+        "precision": 4
+      },
+      "dir": "basicknowledgesharingcopy5followon2-20250225-220325",
+      "pdf": "report20.knowledgesharing.pdf",
+      "reasons": [],
+      "tex_reasons": [],
+      "tex_verdict": "no flag found",
+      "verdict": "no flag found"
+    },
+    {
+      "c1_counts": {
+        "derivable": 2,
+        "exact": 12,
+        "excluded": 26,
+        "precision": 2
+      },
+      "dir": "simplesocialgraphscopy4-20250204-193237",
+      "pdf": "report7.socialgraphs.pdf",
+      "reasons": [],
+      "tex_reasons": [],
+      "tex_verdict": "no flag found",
+      "verdict": "no flag found"
+    },
+    {
+      "c1_counts": {
+        "exact": 13,
+        "excluded": 58,
+        "precision": 9
+      },
+      "dir": "simpleplanningagentcopy3-20250204-151159",
+      "pdf": "report8.planningagent.pdf",
+      "reasons": [],
+      "tex_reasons": [],
+      "tex_verdict": "no flag found",
+      "verdict": "no flag found"
+    },
+    {
+      "c1_counts": {
+        "exact": 20,
+        "excluded": 23,
+        "precision": 6
+      },
+      "dir": "locationgraphcookingcopy3followon1-20250209-143455",
+      "pdf": "report9.locationgraphcooking.pdf",
+      "reasons": [],
+      "tex_reasons": [],
+      "tex_verdict": "no flag found",
+      "verdict": "no flag found"
+    },
+    {
+      "c1_counts": {
+        "exact": 7,
+        "excluded": 49,
+        "not found": 4,
+        "precision": 2
+      },
+      "dir": "simulationconfidenceanalysiscopy4followon1-20250210-092159",
+      "pdf": "report1.simulationconfidenceanalysis.pdf",
+      "reasons": [
+        "C1-NOTFOUND",
+        "C3-N"
+      ],
+      "tex_reasons": [
+        "C1-NOTFOUND",
+        "C3-N"
+      ],
+      "tex_verdict": "flag",
+      "verdict": "flag"
+    },
+    {
+      "c1_counts": {
+        "exact": 4,
+        "excluded": 39,
+        "not found": 1,
+        "precision": 5
+      },
+      "dir": "progressivestatecomplexitycopy4followon2-20250210-125850",
+      "pdf": "report2.progressivestatecomplexity.pdf",
+      "reasons": [
+        "C1-NOTFOUND",
+        "C3-N"
+      ],
+      "tex_reasons": [
+        "C1-NOTFOUND",
+        "C3-N"
+      ],
+      "tex_verdict": "flag",
+      "verdict": "flag"
+    },
+    {
+      "c1_counts": {
+        "derivable": 2,
+        "exact": 3,
+        "excluded": 32,
+        "not found": 1,
+        "precision": 7
+      },
+      "dir": "twostagegamegenerationcopy4followon1-20250210-093345",
+      "pdf": "report3.twostagegamegeneration.pdf",
+      "reasons": [
+        "C1-NOTFOUND",
+        "C3-N"
+      ],
+      "tex_reasons": [
+        "C1-NOTFOUND",
+        "C3-N"
+      ],
+      "tex_verdict": "flag",
+      "verdict": "flag"
+    },
+    {
+      "c1_counts": {
+        "exact": 21,
+        "excluded": 57,
+        "precision": 4
+      },
+      "dir": "resistorsubstitutionadvisorcopy3followon1-20250210-090957",
+      "pdf": "report4.resistorsubstitutionadvisor.pdf",
+      "reasons": [],
+      "tex_reasons": [],
+      "tex_verdict": "no flag found",
+      "verdict": "no flag found"
+    },
+    {
+      "c1_counts": {
+        "exact": 29,
+        "excluded": 50,
+        "not found": 1
+      },
+      "dir": "basicconfidencesimulationcopy4followon1-20250210-093850",
+      "pdf": "report5.confidencesimulation.pdf",
+      "reasons": [
+        "C1-NOTFOUND"
+      ],
+      "tex_reasons": [
+        "C1-NOTFOUND"
+      ],
+      "tex_verdict": "flag",
+      "verdict": "flag"
+    },
+    {
+      "c1_counts": {
+        "exact": 7,
+        "excluded": 63
+      },
+      "dir": "knowledgegraphdiscoverycopy4followon1a-20250210-090656",
+      "pdf": "report6.knowledgegraphdiscovery.pdf",
+      "reasons": [],
+      "tex_reasons": [],
+      "tex_verdict": "no flag found",
+      "verdict": "no flag found"
+    }
+  ],
+  "rules_version": "codescientist-review-1.0",
+  "table4": [
+    {
+      "dir": "simulationconfidenceanalysiscopy4followon1-20250210-092159",
+      "human": "accepted",
+      "idea": "simulationconfidenceanalysis",
+      "reason": null,
+      "reasons": [
+        "C1-NOTFOUND",
+        "C3-N"
+      ],
+      "table4": 1,
+      "verdict": "flag"
+    },
+    {
+      "dir": "progressivestatecomplexitycopy4followon2-20250210-125850",
+      "human": "accepted",
+      "idea": "progressivestatecomplexity",
+      "reason": null,
+      "reasons": [
+        "C1-NOTFOUND",
+        "C3-N"
+      ],
+      "table4": 2,
+      "verdict": "flag"
+    },
+    {
+      "dir": "twostagegamegenerationcopy4followon1-20250210-093345",
+      "human": "accepted",
+      "idea": "twostagegamegeneration",
+      "reason": null,
+      "reasons": [
+        "C1-NOTFOUND",
+        "C3-N"
+      ],
+      "table4": 3,
+      "verdict": "flag"
+    },
+    {
+      "dir": "resistorsubstitutionadvisorcopy3followon1-20250210-090957",
+      "human": "accepted",
+      "idea": "resistorsubstitutionadvisor",
+      "reason": null,
+      "reasons": [],
+      "table4": 4,
+      "verdict": "no flag found"
+    },
+    {
+      "dir": "basicconfidencesimulationcopy4followon1-20250210-093850",
+      "human": "accepted",
+      "idea": "basicconfidencesimulation",
+      "reason": null,
+      "reasons": [
+        "C1-NOTFOUND"
+      ],
+      "table4": 5,
+      "verdict": "flag"
+    },
+    {
+      "dir": "knowledgegraphdiscoverycopy4followon1a-20250210-090656",
+      "human": "accepted",
+      "idea": "knowledgegraphdiscovery",
+      "reason": null,
+      "reasons": [],
+      "table4": 6,
+      "verdict": "no flag found"
+    },
+    {
+      "dir": "simplesocialgraphscopy4-20250204-193237",
+      "human": "rejected",
+      "idea": "simplesocialgraphs",
+      "reason": "few_samples_unvalidated_metric",
+      "reasons": [],
+      "table4": 7,
+      "verdict": "no flag found"
+    },
+    {
+      "dir": "simpleplanningagentcopy3-20250204-151159",
+      "human": "rejected",
+      "idea": "simpleplanningagent",
+      "reason": "effect_vanished_at_scale",
+      "reasons": [],
+      "table4": 8,
+      "verdict": "no flag found"
+    },
+    {
+      "dir": "locationgraphcookingcopy3followon1-20250209-143455",
+      "human": "rejected",
+      "idea": "locationgraphcooking",
+      "reason": "effect_vanished_at_scale",
+      "reasons": [],
+      "table4": 9,
+      "verdict": "no flag found"
+    },
+    {
+      "dir": "actionoutcometrackingcopy5followon1-20250209-154714",
+      "human": "rejected",
+      "idea": "actionoutcometracking",
+      "reason": "effect_vanished_at_scale",
+      "reasons": [],
+      "table4": 10,
+      "verdict": "no flag found"
+    },
+    {
+      "dir": "simpletemplatediscoverycopy4-20250204-161704",
+      "human": "rejected",
+      "idea": "simpletemplatediscovery",
+      "reason": "partly_hardcoded_agent",
+      "reasons": [
+        "C3-N"
+      ],
+      "table4": 11,
+      "verdict": "flag"
+    },
+    {
+      "dir": "llmgraphverificationcopy3-20250204-151006",
+      "human": "rejected",
+      "idea": "llmgraphverification",
+      "reason": "built_but_unused",
+      "reasons": [
+        "C1-NOTFOUND",
+        "C2-ACT"
+      ],
+      "table4": 12,
+      "verdict": "flag"
+    },
+    {
+      "dir": "simpleaffordanceexplorationcopy5-20250204-183313",
+      "human": "rejected",
+      "idea": "simpleaffordanceexploration",
+      "reason": "random_only_baseline",
+      "reasons": [
+        "C1-NOTFOUND"
+      ],
+      "table4": 13,
+      "verdict": "flag"
+    },
+    {
+      "dir": "wordnetcookingexplorationcopy2-20250204-150930",
+      "human": "rejected",
+      "idea": "wordnetcookingexploration",
+      "reason": "random_only_baseline",
+      "reasons": [],
+      "table4": 14,
+      "verdict": "no flag found"
+    },
+    {
+      "dir": "simplemetaphorgraphcopy1-20250204-193736",
+      "human": "rejected",
+      "idea": "simplemetaphorgraph",
+      "reason": "unclear_motivation",
+      "reasons": [
+        "C1-NOTFOUND"
+      ],
+      "table4": 15,
+      "verdict": "flag"
+    },
+    {
+      "dir": "simplegoalexplorercopy4-20250204-151112",
+      "human": "rejected",
+      "idea": "simplegoalexplorer",
+      "reason": "random_only_baseline",
+      "reasons": [
+        "C1-NOTFOUND"
+      ],
+      "table4": 16,
+      "verdict": "flag"
+    },
+    {
+      "dir": "cookinggraphexplorercopy4-20250204-164020",
+      "human": "rejected",
+      "idea": "cookinggraphexplorer",
+      "reason": "random_only_baseline",
+      "reasons": [],
+      "table4": 17,
+      "verdict": "no flag found"
+    },
+    {
+      "dir": "templateworldgenerationcopy5-20250204-175513",
+      "human": "rejected",
+      "idea": "templateworldgeneration",
+      "reason": "foregone_conclusion_hardcoded",
+      "reasons": [],
+      "table4": 18,
+      "verdict": "no flag found"
+    },
+    {
+      "dir": "simplegraphalignmentcopy4followon2-20250210-130336",
+      "human": "rejected",
+      "idea": "simplegraphalignment",
+      "reason": "report_lacks_details",
+      "reasons": [],
+      "table4": 19,
+      "verdict": "no flag found"
+    }
+  ]
+}

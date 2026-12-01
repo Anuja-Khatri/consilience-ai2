@@ -2,9 +2,10 @@
   "components": [
     "audit",
     "receipts",
-    "reproduce"
+    "reproduce",
+    "review"
   ],
-  "n_metrics": 520,
+  "n_metrics": 602,
   "note": "Docs render from this snapshot. A new snapshot requires re-checking every doc that cited the previous one (make lock, then make ci).",
-  "registry_metrics_sha256": "13fba8bf3faa3bb78a1fe4e94ccdef31918b31fb1e654c1739c58a107d13ef5b"
+  "registry_metrics_sha256": "b4b89be3453d5fd265b59fe9626b4e01655cff7b6619fcc7f3c4fa2a94b0c0e6"
 }

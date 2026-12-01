@@ -345,6 +345,52 @@ the source effect (`--rule v0.1` uses the declared direction). The other records
 `examples/reproduce/records/` show an underpowered test, a substitution, a proxy that is
 rejected, and a unit mismatch. Full document: [docs/reproduce.md](docs/reproduce.md).
 
+## The CodeScientist reviewer (`review codescientist`)
+
+CodeScientist (Jansen et al., Ai2, Findings of ACL 2025, with Tom Hope as a co-author)
+writes code, runs it, and writes a short report. Its paper found that a report can say
+what the code does not do, and concluded that automating the code-reading review matters
+most. This command is that reviewer, as a deterministic program.
+
+**What it checks.** For each experiment directory it reads the report, the final run's
+code, `results.json`, `log.json` and stdout, and the run's record in the structured plan
+files (`data/all-experiments.json`, `data/ideastore.json`).
+
+- **C1, numbers:** every number in the report is exact, matches at its stated precision,
+  is derivable by a declared recomputation (mean, count, percentage, difference), is not
+  found, or is contradicted by the results key its wording names.
+- **C2, components:** the plan's library codeblocks left their runtime trace; the tested
+  component wrote its log lines; in agent experiments, the tested component feeds the
+  actions passed to the environment.
+- **C3, setup:** the stated sample size matches rows in the results, a named baseline
+  ran, training and evaluation items do not overlap, and no reported number is a literal
+  in the code (the audit's R4, reused).
+
+Each experiment gets `flag` (with a receipt per reason), `no flag found` or
+`undecidable`. A flag is a reason for a human look.
+
+**How to run it.**
+
+```bash
+consilience-ai2 fetch codescientist
+consilience-ai2 review codescientist <experiment_dir> [--out receipts/]
+```
+
+**Results** (rules `codescientist-review-1.0`; every number is in
+[NUMBERS.md](docs/codescientist-reviewer/NUMBERS.md) with its label):
+
+| Data | Result | Label |
+|---|---|---|
+| planted defects | 9 of 9 caught by exactly the planted rule; 2 of 2 clean controls with no flag | synthetic |
+| Table 4 archive (20 directories) | the paper's graph example (discovery 12) flagged by C2-ACT: the actions never depend on the graph; 9 of 20 flagged; 4 of 6 accepted and 5 of 13 rejected discoveries flagged | development |
+| full50 raw runs outside Table 4 (93) | 28 of 77 readable reports state a number that does not reconcile; 11 of 93 runs name a component never shown invoked; 4 of 52 agent runs have a tested component that never reaches the actions; 10 of 80 setups do not reconcile | frozen rules, unseen data, descriptive |
+
+The rules were frozen and preregistered by commit before the raw runs were opened. Only
+Table 4 has human verdicts, so whether a flag predicts a human rejection is untested
+blind. Full write-up, limits and the post-run reading of the flags:
+[docs/codescientist-reviewer/REPORT.md](docs/codescientist-reviewer/REPORT.md).
+The reviewer was written with Claude Code under Anu's direction.
+
 ## Results on Ai2's released data
 
 Every number below renders from [`results/registry.json`](results/registry.json); CI

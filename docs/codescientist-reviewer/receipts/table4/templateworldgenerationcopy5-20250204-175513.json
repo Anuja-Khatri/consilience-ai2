@@ -1,0 +1,401 @@
+{
+  "c1": {
+    "applicable": true,
+    "counts": {
+      "exact": 8,
+      "excluded": 6
+    },
+    "numbers": [
+      {
+        "line": 33,
+        "offset": 1904,
+        "outcome": "excluded",
+        "reason": "sample size (C3-N covers it)",
+        "report_excerpt": "\\item 5 template-generated environments with 2-4 objects each",
+        "text": "5"
+      },
+      {
+        "line": 33,
+        "offset": 1943,
+        "outcome": "exact",
+        "report_excerpt": "\\item 5 template-generated environments with 2-4 objects each",
+        "source": {
+          "file": "modal-python-20250204-183452/modal-output/results.json",
+          "kind": "direct",
+          "value": "2",
+          "where": "template_results_detail[0].valid_actions_detail[3].step"
+        },
+        "text": "2"
+      },
+      {
+        "line": 33,
+        "offset": 1945,
+        "outcome": "excluded",
+        "reason": "identifier or range",
+        "report_excerpt": "\\item 5 template-generated environments with 2-4 objects each",
+        "text": "4"
+      },
+      {
+        "line": 34,
+        "offset": 1970,
+        "outcome": "excluded",
+        "reason": "reference",
+        "report_excerpt": "\\item 2 manual baseline environments",
+        "text": "2"
+      },
+      {
+        "line": 36,
+        "offset": 2065,
+        "outcome": "excluded",
+        "reason": "sample size (C3-N covers it)",
+        "report_excerpt": "\\item 5 episodes per environment",
+        "text": "5"
+      },
+      {
+        "line": 37,
+        "offset": 2110,
+        "outcome": "exact",
+        "report_excerpt": "\\item Maximum 25 steps per episode",
+        "source": {
+          "excerpt": "Template Episode 25:",
+          "file": "modal-python-20250204-183452/modal-output/log.json#message",
+          "kind": "printed",
+          "value": "25",
+          "where": "modal-python-20250204-183452/modal-output/log.json#message:1003"
+        },
+        "text": "25"
+      },
+      {
+        "line": 45,
+        "offset": 2426,
+        "outcome": "exact",
+        "report_excerpt": "Both template-generated and manual environments achieved 100\\% success rates across all episodes, with agents consistently completing tasks in 3 steps. This demonstrates that template generation maintains environment solvability.",
+        "source": {
+          "file": "modal-python-20250204-183452/modal-output/results.json",
+          "kind": "direct",
+          "value": "1.0",
+          "where": "template_success_rate"
+        },
+        "text": "100\\%"
+      },
+      {
+        "line": 45,
+        "offset": 2512,
+        "outcome": "exact",
+        "report_excerpt": "Both template-generated and manual environments achieved 100\\% success rates across all episodes, with agents consistently completing tasks in 3 steps. This demonstrates that template generation maintains environment solvability.",
+        "source": {
+          "file": "modal-python-20250204-183452/modal-output/results.json",
+          "kind": "direct",
+          "value": "3.0",
+          "where": "template_avg_steps"
+        },
+        "text": "3"
+      },
+      {
+        "line": 50,
+        "offset": 2755,
+        "outcome": "exact",
+        "report_excerpt": "\\item Template environments: 3.55 average valid actions per state",
+        "source": {
+          "file": "modal-python-20250204-183452/modal-output/results.json",
+          "kind": "direct",
+          "value": "3.55",
+          "where": "template_avg_valid_actions"
+        },
+        "text": "3.55"
+      },
+      {
+        "line": 51,
+        "offset": 2823,
+        "outcome": "exact",
+        "report_excerpt": "\\item Manual environments: 2.75 average valid actions per state",
+        "source": {
+          "file": "modal-python-20250204-183452/modal-output/results.json",
+          "kind": "direct",
+          "value": "2.75",
+          "where": "manual_avg_valid_actions"
+        },
+        "text": "2.75"
+      },
+      {
+        "line": 54,
+        "offset": 2955,
+        "outcome": "excluded",
+        "reason": "bound",
+        "report_excerpt": "Bootstrap analysis confirmed this difference was statistically significant (p < 0.01), indicating template generation creates richer interaction possibilities.",
+        "text": "0.01"
+      },
+      {
+        "line": 64,
+        "offset": 3301,
+        "outcome": "exact",
+        "report_excerpt": "This 3-step pattern represents the minimum required steps for task completion, showing the agent learned an efficient strategy.",
+        "source": {
+          "file": "modal-python-20250204-183452/modal-output/results.json",
+          "kind": "direct",
+          "value": "3.0",
+          "where": "template_avg_steps"
+        },
+        "text": "3"
+      },
+      {
+        "line": 87,
+        "offset": 4222,
+        "outcome": "exact",
+        "report_excerpt": "\\item Limited environment complexity (single room, 2-4 objects)",
+        "source": {
+          "file": "modal-python-20250204-183452/modal-output/results.json",
+          "kind": "direct",
+          "value": "2",
+          "where": "template_results_detail[0].valid_actions_detail[3].step"
+        },
+        "text": "2"
+      },
+      {
+        "line": 87,
+        "offset": 4224,
+        "outcome": "excluded",
+        "reason": "identifier or range",
+        "report_excerpt": "\\item Limited environment complexity (single room, 2-4 objects)",
+        "text": "4"
+      }
+    ]
+  },
+  "c2": {
+    "action": {
+      "action_lines": [
+        311
+      ],
+      "applicable": true,
+      "located": [
+        "TemplateEnvironmentGenerator"
+      ],
+      "reach_action": [
+        "TemplateEnvironmentGenerator"
+      ]
+    },
+    "applicable": true,
+    "components": [
+      {
+        "called_in_code": true,
+        "identifiers": [
+          "Logger"
+        ],
+        "kind": "codeblock",
+        "name": "Logger/Debugging",
+        "plan_source": "data/all-experiments.json#experiment_list[124].codeblock_names_to_use",
+        "status": "called in code; runtime trace present",
+        "trace": {
+          "present": true,
+          "receipt": "log.json holds 1048 messages",
+          "rule": "log.json holds at least one message"
+        }
+      },
+      {
+        "called_in_code": null,
+        "identifiers": [],
+        "kind": "codeblock",
+        "name": "ReAct Agent Example",
+        "plan_source": "data/all-experiments.json#experiment_list[124].codeblock_names_to_use",
+        "status": "no identifiers defined"
+      },
+      {
+        "called_in_code": true,
+        "identifiers": [
+          "bootstrap_resampling"
+        ],
+        "kind": "codeblock",
+        "name": "Non-parametric Bootstrap Resampling",
+        "plan_source": "data/all-experiments.json#experiment_list[124].codeblock_names_to_use",
+        "status": "called in code; runtime trace present",
+        "trace": {
+          "present": true,
+          "receipt": "modal-python-20250204-183452/modal-output/results.json line 12: 'p_value'",
+          "rule": "results.json, stdout or log.json contains 'p_value' or 'num_resamples'"
+        }
+      },
+      {
+        "called_in_code": true,
+        "identifiers": [
+          "matplotlib",
+          "plt",
+          "pyplot",
+          "savefig"
+        ],
+        "kind": "codeblock",
+        "name": "MatPlotLib Line Plot",
+        "plan_source": "data/all-experiments.json#experiment_list[124].codeblock_names_to_use",
+        "status": "called in code; no runtime trace defined"
+      },
+      {
+        "kind": "idea",
+        "located": [
+          {
+            "kind": "class",
+            "line": 194,
+            "name": "TemplateEnvironmentGenerator"
+          }
+        ],
+        "log_receipt": {
+          "excerpt": "Generated environment with 2 objects: [\n  {\n    \"name\": \"key\",\n    \"color\": \"silver\",\n    \"size\": \"tiny\",\n    \"location\": \"room\"\n  },\n  {\n    \"name\": \"apple\",\n    \"color\": \"red\",\n    \"size\": \"medium\",\n    \"location\": \"room\"\n  }\n]",
+          "file": "modal-python-20250204-183452/modal-output/log.json",
+          "key": "[1].message"
+        },
+        "log_templates": 2,
+        "name": "template-world-generation",
+        "plan_source": "data/all-experiments.json#experiment_list[124].original_idea.research_idea_name",
+        "status": "located; logs show it invoked",
+        "stems": [
+          "gener",
+          "templat"
+        ]
+      },
+      {
+        "kind": "build",
+        "located": [
+          {
+            "kind": "class",
+            "line": 194,
+            "name": "TemplateEnvironmentGenerator"
+          }
+        ],
+        "log_receipt": {
+          "excerpt": "Generated environment with 2 objects: [\n  {\n    \"name\": \"key\",\n    \"color\": \"silver\",\n    \"size\": \"tiny\",\n    \"location\": \"room\"\n  },\n  {\n    \"name\": \"apple\",\n    \"color\": \"red\",\n    \"size\": \"medium\",\n    \"location\": \"room\"\n  }\n]",
+          "file": "modal-python-20250204-183452/modal-output/log.json",
+          "key": "[1].message"
+        },
+        "log_templates": 2,
+        "name": "Environment templates",
+        "plan_source": "data/all-experiments.json#experiment_list[124].original_idea.research_idea_required_code_and_resources",
+        "status": "located; logs show it invoked",
+        "stems": [
+          "templat"
+        ]
+      },
+      {
+        "kind": "build",
+        "located": [
+          {
+            "kind": "class",
+            "line": 194,
+            "name": "TemplateEnvironmentGenerator"
+          }
+        ],
+        "log_receipt": {
+          "excerpt": "Generated environment with 2 objects: [\n  {\n    \"name\": \"key\",\n    \"color\": \"silver\",\n    \"size\": \"tiny\",\n    \"location\": \"room\"\n  },\n  {\n    \"name\": \"apple\",\n    \"color\": \"red\",\n    \"size\": \"medium\",\n    \"location\": \"room\"\n  }\n]",
+          "file": "modal-python-20250204-183452/modal-output/log.json",
+          "key": "[1].message"
+        },
+        "log_templates": 2,
+        "name": "Template-based generator",
+        "plan_source": "data/all-experiments.json#experiment_list[124].original_idea.research_idea_required_code_and_resources",
+        "status": "located; logs show it invoked",
+        "stems": [
+          "generator",
+          "templat"
+        ]
+      },
+      {
+        "kind": "build",
+        "located": [],
+        "name": "Manual environments",
+        "plan_source": "data/all-experiments.json#experiment_list[124].original_idea.research_idea_required_code_and_resources",
+        "status": "not located (no top-level definition shares a name stem)",
+        "stems": [
+          "environment",
+          "manual"
+        ]
+      }
+    ]
+  },
+  "c3": {
+    "applicable": true,
+    "baseline": [],
+    "hardcoded": {
+      "applicable": true,
+      "r4_findings": 0
+    },
+    "n": [
+      {
+        "excerpt": "\\item 5 template-generated environments with 2-4 objects each",
+        "line": 33,
+        "status": "reconciles",
+        "unit": "environments",
+        "value": 5,
+        "where": [
+          "template_results_detail[0].valid_actions_detail[2].num_actions",
+          "len(template_results_detail[0].valid_actions_detail[2].actions)",
+          "sum(len(template_results_detail[0].valid_actions_detail[2].actions, template_results_detail[0].valid_actions_detail[2].examined_objects))"
+        ]
+      },
+      {
+        "excerpt": "\\item 5 episodes per environment",
+        "line": 36,
+        "status": "reconciles",
+        "unit": "episodes",
+        "value": 5,
+        "where": [
+          "template_results_detail[0].valid_actions_detail[2].num_actions",
+          "len(template_results_detail[0].valid_actions_detail[2].actions)",
+          "sum(len(template_results_detail[0].valid_actions_detail[2].actions, template_results_detail[0].valid_actions_detail[2].examined_objects))"
+        ]
+      }
+    ],
+    "overlap": []
+  },
+  "experiment": "templateworldgenerationcopy5-20250204-175513",
+  "final_run": "modal-python-20250204-183452",
+  "flags": [],
+  "inputs": [
+    {
+      "path": "modal-python-20250204-183452/main.py",
+      "sha256": "15e0d28601e17d0f1bbd1a00529c948b8b92debb3a908e863299d6f42c3a7891"
+    },
+    {
+      "path": "modal-python-20250204-183452/modal-output/stdout.python.txt",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "modal-python-20250204-183452/modal-output/log.json",
+      "sha256": "d0ba705fe7a0f6706af098c431423fc89163271f679a3976deda6c25a2bfe134"
+    },
+    {
+      "path": "modal-python-20250204-183452/modal-output/results.json",
+      "sha256": "ed58496ae9cceadbe3d6f7bf6fa13335e7f3d371ce31ca54b89a282b4e15d8d5"
+    },
+    {
+      "path": "modal-python-20250204-183452/modal-output/llm-proxy/experiment-llm-usage.json",
+      "sha256": "6882dad30b7aac535414904bce02ee456e244fe2b56b087ef014a19cde4335de"
+    },
+    {
+      "path": "report/report.tex",
+      "sha256": "2a34e40e7c5fa4e30b6261a85399cbd1a8f31c679a9d657f3d521d00e398ce91"
+    },
+    {
+      "path": "codescientist/data/all-experiments.json",
+      "role": "plan",
+      "sha256": "46d196cded9bce26e613530c455d8e1d18f60094d0ccb7beef5e150a85be24a2"
+    },
+    {
+      "path": "codescientist/data/ideastore.json",
+      "role": "plan",
+      "sha256": "5298ccdd8cbbd66991f4e98a85ce9845fab27f1d4c8bb63ccb955d004f90872b"
+    }
+  ],
+  "plan": {
+    "idea": "template-world-generation",
+    "source": "data/all-experiments.json#experiment_list[124]"
+  },
+  "problems": [],
+  "reasons": [],
+  "report": {
+    "file": "report/report.tex",
+    "kind": "tex"
+  },
+  "rules_version": "codescientist-review-1.0",
+  "schema": 1,
+  "tool": "consilience-ai2 review codescientist",
+  "tool_version": "0.2.0",
+  "undecidable_reason": null,
+  "verdict": "no flag found"
+}

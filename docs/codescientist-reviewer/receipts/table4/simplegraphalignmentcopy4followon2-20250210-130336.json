@@ -1,0 +1,709 @@
+{
+  "c1": {
+    "applicable": true,
+    "counts": {
+      "exact": 12,
+      "excluded": 16,
+      "precision": 7
+    },
+    "numbers": [
+      {
+        "line": 32,
+        "offset": 1117,
+        "outcome": "exact",
+        "report_excerpt": "\\begin{tabular}{p{0.15\\linewidth}p{0.80\\linewidth}}",
+        "source": {
+          "file": "modal-python-20250210-130743/modal-output/results.json",
+          "kind": "direct",
+          "value": "0.8",
+          "where": "similarity_scores.word_overlap[4].game_progress"
+        },
+        "text": "0.80"
+      },
+      {
+        "line": 36,
+        "offset": 1572,
+        "outcome": "excluded",
+        "reason": "sample size (C3-N covers it)",
+        "report_excerpt": "summary & This experiment tested different similarity metrics for aligning text descriptions with graph representations in TextWorldExpress cooking games. Three metrics were compared: a baseline word overlap ratio, Jaccard similarity, and a",
+        "text": "15"
+      },
+      {
+        "line": 36,
+        "offset": 1585,
+        "outcome": "excluded",
+        "reason": "sample size (C3-N covers it)",
+        "report_excerpt": "summary & This experiment tested different similarity metrics for aligning text descriptions with graph representations in TextWorldExpress cooking games. Three metrics were compared: a baseline word overlap ratio, Jaccard similarity, and a",
+        "text": "10"
+      },
+      {
+        "line": 36,
+        "offset": 1614,
+        "outcome": "excluded",
+        "reason": "sample size (C3-N covers it)",
+        "report_excerpt": "summary & This experiment tested different similarity metrics for aligning text descriptions with graph representations in TextWorldExpress cooking games. Three metrics were compared: a baseline word overlap ratio, Jaccard similarity, and a",
+        "text": "30"
+      },
+      {
+        "line": 36,
+        "offset": 1685,
+        "outcome": "precision",
+        "report_excerpt": "summary & This experiment tested different similarity metrics for aligning text descriptions with graph representations in TextWorldExpress cooking games. Three metrics were compared: a baseline word overlap ratio, Jaccard similarity, and a",
+        "source": {
+          "file": "modal-python-20250210-130743/modal-output/results.json",
+          "kind": "direct",
+          "value": "0.31666666666666665",
+          "where": "evaluation_metrics.custom_vs_baseline.mean_experimental"
+        },
+        "text": "0.317"
+      },
+      {
+        "line": 36,
+        "offset": 1758,
+        "outcome": "precision",
+        "report_excerpt": "summary & This experiment tested different similarity metrics for aligning text descriptions with graph representations in TextWorldExpress cooking games. Three metrics were compared: a baseline word overlap ratio, Jaccard similarity, and a",
+        "source": {
+          "file": "modal-python-20250210-130743/modal-output/results.json",
+          "kind": "direct",
+          "value": "0.10137596899224806",
+          "where": "evaluation_metrics.jaccard_vs_baseline.mean_baseline"
+        },
+        "text": "0.101"
+      },
+      {
+        "line": 36,
+        "offset": 1772,
+        "outcome": "excluded",
+        "reason": "bound",
+        "report_excerpt": "summary & This experiment tested different similarity metrics for aligning text descriptions with graph representations in TextWorldExpress cooking games. Three metrics were compared: a baseline word overlap ratio, Jaccard similarity, and a",
+        "text": "0.001"
+      },
+      {
+        "line": 36,
+        "offset": 1891,
+        "outcome": "precision",
+        "report_excerpt": "summary & This experiment tested different similarity metrics for aligning text descriptions with graph representations in TextWorldExpress cooking games. Three metrics were compared: a baseline word overlap ratio, Jaccard similarity, and a",
+        "source": {
+          "file": "modal-python-20250210-130743/modal-output/results.json",
+          "kind": "direct",
+          "value": "0.10137596899224806",
+          "where": "evaluation_metrics.jaccard_vs_baseline.mean_baseline"
+        },
+        "text": "0.101"
+      },
+      {
+        "line": 36,
+        "offset": 1900,
+        "outcome": "exact",
+        "report_excerpt": "summary & This experiment tested different similarity metrics for aligning text descriptions with graph representations in TextWorldExpress cooking games. Three metrics were compared: a baseline word overlap ratio, Jaccard similarity, and a",
+        "source": {
+          "file": "modal-python-20250210-130743/modal-output/results.json",
+          "kind": "direct",
+          "value": "1",
+          "where": "config.seeds[0]"
+        },
+        "text": "1.0"
+      },
+      {
+        "line": 36,
+        "offset": 2087,
+        "outcome": "exact",
+        "report_excerpt": "summary & This experiment tested different similarity metrics for aligning text descriptions with graph representations in TextWorldExpress cooking games. Three metrics were compared: a baseline word overlap ratio, Jaccard similarity, and a",
+        "source": {
+          "file": "modal-python-20250210-130743/modal-output/results.json",
+          "kind": "direct",
+          "value": "15",
+          "where": "config.num_games"
+        },
+        "text": "15"
+      },
+      {
+        "line": 36,
+        "offset": 2101,
+        "outcome": "exact",
+        "report_excerpt": "summary & This experiment tested different similarity metrics for aligning text descriptions with graph representations in TextWorldExpress cooking games. Three metrics were compared: a baseline word overlap ratio, Jaccard similarity, and a",
+        "source": {
+          "file": "modal-python-20250210-130743/modal-output/results.json",
+          "kind": "direct",
+          "value": "3",
+          "where": "config.seeds[2]"
+        },
+        "text": "3"
+      },
+      {
+        "line": 38,
+        "offset": 2613,
+        "outcome": "precision",
+        "report_excerpt": "summary (medium)& A comparison of text-graph similarity metrics in TextWorldExpress cooking games found that a custom metric incorporating graph structure (mean=0.317) significantly outperformed both word overlap and Jaccard similarity base",
+        "source": {
+          "file": "modal-python-20250210-130743/modal-output/results.json",
+          "kind": "direct",
+          "value": "0.31666666666666665",
+          "where": "evaluation_metrics.custom_vs_baseline.mean_experimental"
+        },
+        "text": "0.317"
+      },
+      {
+        "line": 38,
+        "offset": 2704,
+        "outcome": "precision",
+        "report_excerpt": "summary (medium)& A comparison of text-graph similarity metrics in TextWorldExpress cooking games found that a custom metric incorporating graph structure (mean=0.317) significantly outperformed both word overlap and Jaccard similarity base",
+        "source": {
+          "file": "modal-python-20250210-130743/modal-output/results.json",
+          "kind": "direct",
+          "value": "0.10137596899224806",
+          "where": "evaluation_metrics.jaccard_vs_baseline.mean_baseline"
+        },
+        "text": "0.101"
+      },
+      {
+        "line": 38,
+        "offset": 2718,
+        "outcome": "excluded",
+        "reason": "bound",
+        "report_excerpt": "summary (medium)& A comparison of text-graph similarity metrics in TextWorldExpress cooking games found that a custom metric incorporating graph structure (mean=0.317) significantly outperformed both word overlap and Jaccard similarity base",
+        "text": "0.001"
+      },
+      {
+        "line": 38,
+        "offset": 2745,
+        "outcome": "excluded",
+        "reason": "sample size (C3-N covers it)",
+        "report_excerpt": "summary (medium)& A comparison of text-graph similarity metrics in TextWorldExpress cooking games found that a custom metric incorporating graph structure (mean=0.317) significantly outperformed both word overlap and Jaccard similarity base",
+        "text": "30"
+      },
+      {
+        "line": 38,
+        "offset": 2770,
+        "outcome": "excluded",
+        "reason": "sample size (C3-N covers it)",
+        "report_excerpt": "summary (medium)& A comparison of text-graph similarity metrics in TextWorldExpress cooking games found that a custom metric incorporating graph structure (mean=0.317) significantly outperformed both word overlap and Jaccard similarity base",
+        "text": "15"
+      },
+      {
+        "line": 38,
+        "offset": 2784,
+        "outcome": "excluded",
+        "reason": "sample size (C3-N covers it)",
+        "report_excerpt": "summary (medium)& A comparison of text-graph similarity metrics in TextWorldExpress cooking games found that a custom metric incorporating graph structure (mean=0.317) significantly outperformed both word overlap and Jaccard similarity base",
+        "text": "10"
+      },
+      {
+        "line": 40,
+        "offset": 3163,
+        "outcome": "excluded",
+        "reason": "planned or future statement",
+        "report_excerpt": "hypothesis (operationalized)& A custom similarity metric that weights node matches (0.5), spatial relations (0.3), and action relations (0.2) will achieve higher similarity scores than word overlap ratio and Jaccard similarity when matching",
+        "text": "0.5"
+      },
+      {
+        "line": 40,
+        "offset": 3188,
+        "outcome": "excluded",
+        "reason": "planned or future statement",
+        "report_excerpt": "hypothesis (operationalized)& A custom similarity metric that weights node matches (0.5), spatial relations (0.3), and action relations (0.2) will achieve higher similarity scores than word overlap ratio and Jaccard similarity when matching",
+        "text": "0.3"
+      },
+      {
+        "line": 40,
+        "offset": 3216,
+        "outcome": "excluded",
+        "reason": "planned or future statement",
+        "report_excerpt": "hypothesis (operationalized)& A custom similarity metric that weights node matches (0.5), spatial relations (0.3), and action relations (0.2) will achieve higher similarity scores than word overlap ratio and Jaccard similarity when matching",
+        "text": "0.2"
+      },
+      {
+        "line": 41,
+        "offset": 3559,
+        "outcome": "precision",
+        "report_excerpt": "hypothesis (inference)& The results strongly support the hypothesis. The custom graph-aware metric achieved a significantly higher mean similarity score (0.317) compared to both baseline metrics (0.101) with p<0.001 in bootstrap resampling ",
+        "source": {
+          "file": "modal-python-20250210-130743/modal-output/results.json",
+          "kind": "direct",
+          "value": "0.31666666666666665",
+          "where": "evaluation_metrics.custom_vs_baseline.mean_experimental"
+        },
+        "text": "0.317"
+      },
+      {
+        "line": 41,
+        "offset": 3601,
+        "outcome": "precision",
+        "report_excerpt": "hypothesis (inference)& The results strongly support the hypothesis. The custom graph-aware metric achieved a significantly higher mean similarity score (0.317) compared to both baseline metrics (0.101) with p<0.001 in bootstrap resampling ",
+        "source": {
+          "file": "modal-python-20250210-130743/modal-output/results.json",
+          "kind": "direct",
+          "value": "0.10137596899224806",
+          "where": "evaluation_metrics.jaccard_vs_baseline.mean_baseline"
+        },
+        "text": "0.101"
+      },
+      {
+        "line": 41,
+        "offset": 3615,
+        "outcome": "excluded",
+        "reason": "bound",
+        "report_excerpt": "hypothesis (inference)& The results strongly support the hypothesis. The custom graph-aware metric achieved a significantly higher mean similarity score (0.317) compared to both baseline metrics (0.101) with p<0.001 in bootstrap resampling ",
+        "text": "0.001"
+      },
+      {
+        "line": 41,
+        "offset": 3686,
+        "outcome": "excluded",
+        "reason": "sample size (C3-N covers it)",
+        "report_excerpt": "hypothesis (inference)& The results strongly support the hypothesis. The custom graph-aware metric achieved a significantly higher mean similarity score (0.317) compared to both baseline metrics (0.101) with p<0.001 in bootstrap resampling ",
+        "text": "30"
+      },
+      {
+        "line": 43,
+        "offset": 3969,
+        "outcome": "exact",
+        "report_excerpt": "faithfullness (details)& The experiment implemented the core comparison of similarity metrics as requested, but had some notable deviations: 1) Used 15 games instead of the specified 3 games in PILOT mode, 2) Did not implement all requested",
+        "source": {
+          "file": "modal-python-20250210-130743/modal-output/results.json",
+          "kind": "direct",
+          "value": "1",
+          "where": "config.seeds[0]"
+        },
+        "text": "1"
+      },
+      {
+        "line": 43,
+        "offset": 3977,
+        "outcome": "excluded",
+        "reason": "sample size (C3-N covers it)",
+        "report_excerpt": "faithfullness (details)& The experiment implemented the core comparison of similarity metrics as requested, but had some notable deviations: 1) Used 15 games instead of the specified 3 games in PILOT mode, 2) Did not implement all requested",
+        "text": "15"
+      },
+      {
+        "line": 43,
+        "offset": 4011,
+        "outcome": "exact",
+        "report_excerpt": "faithfullness (details)& The experiment implemented the core comparison of similarity metrics as requested, but had some notable deviations: 1) Used 15 games instead of the specified 3 games in PILOT mode, 2) Did not implement all requested",
+        "source": {
+          "file": "modal-python-20250210-130743/modal-output/results.json",
+          "kind": "direct",
+          "value": "3",
+          "where": "config.seeds[2]"
+        },
+        "text": "3"
+      },
+      {
+        "line": 43,
+        "offset": 4034,
+        "outcome": "exact",
+        "report_excerpt": "faithfullness (details)& The experiment implemented the core comparison of similarity metrics as requested, but had some notable deviations: 1) Used 15 games instead of the specified 3 games in PILOT mode, 2) Did not implement all requested",
+        "source": {
+          "file": "modal-python-20250210-130743/modal-output/results.json",
+          "kind": "direct",
+          "value": "2",
+          "where": "config.seeds[1]"
+        },
+        "text": "2"
+      },
+      {
+        "line": 43,
+        "offset": 4160,
+        "outcome": "exact",
+        "report_excerpt": "faithfullness (details)& The experiment implemented the core comparison of similarity metrics as requested, but had some notable deviations: 1) Used 15 games instead of the specified 3 games in PILOT mode, 2) Did not implement all requested",
+        "source": {
+          "file": "modal-python-20250210-130743/modal-output/results.json",
+          "kind": "direct",
+          "value": "3",
+          "where": "config.seeds[2]"
+        },
+        "text": "3"
+      },
+      {
+        "line": 66,
+        "offset": 5002,
+        "outcome": "exact",
+        "report_excerpt": "\\caption{An example of one of the simpler (non-empty) graphs it appears to consider (Game 13, Episode 8, Step 15)}",
+        "source": {
+          "file": "modal-python-20250210-130743/modal-output/results.json",
+          "kind": "direct",
+          "value": "13",
+          "where": "config.seeds[12]"
+        },
+        "text": "13"
+      },
+      {
+        "line": 66,
+        "offset": 5014,
+        "outcome": "exact",
+        "report_excerpt": "\\caption{An example of one of the simpler (non-empty) graphs it appears to consider (Game 13, Episode 8, Step 15)}",
+        "source": {
+          "file": "modal-python-20250210-130743/modal-output/results.json",
+          "kind": "direct",
+          "value": "8",
+          "where": "config.seeds[7]"
+        },
+        "text": "8"
+      },
+      {
+        "line": 66,
+        "offset": 5022,
+        "outcome": "excluded",
+        "reason": "reference",
+        "report_excerpt": "\\caption{An example of one of the simpler (non-empty) graphs it appears to consider (Game 13, Episode 8, Step 15)}",
+        "text": "15"
+      },
+      {
+        "line": 75,
+        "offset": 5249,
+        "outcome": "exact",
+        "report_excerpt": "\\caption{An example of the most complex graphs it appears to consider (Game 10, Episode 0, Step 0)}",
+        "source": {
+          "file": "modal-python-20250210-130743/modal-output/results.json",
+          "kind": "direct",
+          "value": "10",
+          "where": "config.episodes_per_game"
+        },
+        "text": "10"
+      },
+      {
+        "line": 75,
+        "offset": 5261,
+        "outcome": "exact",
+        "report_excerpt": "\\caption{An example of the most complex graphs it appears to consider (Game 10, Episode 0, Step 0)}",
+        "source": {
+          "file": "modal-python-20250210-130743/modal-output/results.json",
+          "kind": "direct",
+          "value": "0",
+          "where": "state_graph_pairs[0].game_idx"
+        },
+        "text": "0"
+      },
+      {
+        "line": 75,
+        "offset": 5269,
+        "outcome": "excluded",
+        "reason": "reference",
+        "report_excerpt": "\\caption{An example of the most complex graphs it appears to consider (Game 10, Episode 0, Step 0)}",
+        "text": "0"
+      }
+    ]
+  },
+  "c2": {
+    "action": {
+      "action_lines": [
+        316
+      ],
+      "applicable": true,
+      "located": [
+        "save_graph_as_dot",
+        "create_graph_from_state",
+        "compute_similarity_metrics"
+      ],
+      "reach_action": [
+        "save_graph_as_dot",
+        "create_graph_from_state",
+        "compute_similarity_metrics"
+      ]
+    },
+    "applicable": true,
+    "components": [
+      {
+        "called_in_code": true,
+        "identifiers": [
+          "run_dot_graphviz"
+        ],
+        "kind": "codeblock",
+        "name": "DOT Graphviz Graph",
+        "plan_source": "data/all-experiments.json#experiment_list[285].codeblock_names_to_use",
+        "status": "called in code; runtime trace present",
+        "trace": {
+          "present": true,
+          "receipt": "to_save/ holds 571 .dot files",
+          "rule": "to_save/ holds at least one .dot file"
+        }
+      },
+      {
+        "called_in_code": true,
+        "identifiers": [
+          "Logger"
+        ],
+        "kind": "codeblock",
+        "name": "Logger/Debugging",
+        "plan_source": "data/all-experiments.json#experiment_list[285].codeblock_names_to_use",
+        "status": "called in code; runtime trace present",
+        "trace": {
+          "present": true,
+          "receipt": "log.json holds 9013 messages",
+          "rule": "log.json holds at least one message"
+        }
+      },
+      {
+        "called_in_code": true,
+        "identifiers": [
+          "matplotlib",
+          "plt",
+          "pyplot",
+          "savefig"
+        ],
+        "kind": "codeblock",
+        "name": "MatPlotLib Line Plot",
+        "plan_source": "data/all-experiments.json#experiment_list[285].codeblock_names_to_use",
+        "status": "called in code; no runtime trace defined"
+      },
+      {
+        "called_in_code": true,
+        "identifiers": [
+          "bootstrap_resampling"
+        ],
+        "kind": "codeblock",
+        "name": "Non-parametric Bootstrap Resampling",
+        "plan_source": "data/all-experiments.json#experiment_list[285].codeblock_names_to_use",
+        "status": "called in code; runtime trace present",
+        "trace": {
+          "present": true,
+          "receipt": "modal-python-20250210-130743/modal-output/results.json line 7482: 'p_value'",
+          "rule": "results.json, stdout or log.json contains 'p_value' or 'num_resamples'"
+        }
+      },
+      {
+        "called_in_code": true,
+        "identifiers": [
+          "TextWorldExpressEnv",
+          "textworld_express"
+        ],
+        "kind": "codeblock",
+        "name": "TextWorldExpress API Example",
+        "plan_source": "data/all-experiments.json#experiment_list[285].codeblock_names_to_use",
+        "status": "called in code; no runtime trace defined"
+      },
+      {
+        "kind": "idea",
+        "located": [
+          {
+            "kind": "function",
+            "line": 48,
+            "name": "save_graph_as_dot"
+          },
+          {
+            "kind": "function",
+            "line": 119,
+            "name": "create_graph_from_state"
+          }
+        ],
+        "log_receipt": {
+          "excerpt": "Creating graph from observation: You are in the kitchen. In one part of the room you see a stove. There is also an oven. You also see...",
+          "file": "modal-python-20250210-130743/modal-output/log.json",
+          "key": "[5].message"
+        },
+        "log_templates": 6,
+        "name": "simple-graph-alignment",
+        "plan_source": "data/all-experiments.json#experiment_list[285].original_idea.research_idea_name",
+        "status": "located; logs show it invoked",
+        "stems": [
+          "alignment",
+          "graph"
+        ]
+      },
+      {
+        "kind": "build",
+        "located": [
+          {
+            "kind": "function",
+            "line": 119,
+            "name": "create_graph_from_state"
+          }
+        ],
+        "log_receipt": {
+          "excerpt": "Creating graph from observation: You are in the kitchen. In one part of the room you see a stove. There is also an oven. You also see...",
+          "file": "modal-python-20250210-130743/modal-output/log.json",
+          "key": "[5].message"
+        },
+        "log_templates": 5,
+        "name": "State Collector",
+        "plan_source": "data/all-experiments.json#experiment_list[285].original_idea.research_idea_required_code_and_resources",
+        "status": "located; logs show it invoked",
+        "stems": [
+          "collector",
+          "stat"
+        ]
+      },
+      {
+        "kind": "build",
+        "located": [
+          {
+            "kind": "function",
+            "line": 165,
+            "name": "compute_similarity_metrics"
+          }
+        ],
+        "log_receipt": {
+          "excerpt": "Computing similarity metrics for text: You are in the kitchen. In one part of the room you see a stove. There is also an oven. You also see...",
+          "file": "modal-python-20250210-130743/modal-output/log.json",
+          "key": "[8616].message"
+        },
+        "log_templates": 8,
+        "name": "Similarity Calculator",
+        "plan_source": "data/all-experiments.json#experiment_list[285].original_idea.research_idea_required_code_and_resources",
+        "status": "located; logs show it invoked",
+        "stems": [
+          "calculator",
+          "similarit"
+        ]
+      }
+    ]
+  },
+  "c3": {
+    "applicable": true,
+    "baseline": [],
+    "hardcoded": {
+      "applicable": true,
+      "r4_findings": 0
+    },
+    "n": [
+      {
+        "excerpt": "summary & This experiment tested different similarity metrics for aligning text descriptions with graph representations in TextWorldExpress cooking games. Three metrics were compared: a baseline word overlap ratio, Jaccard similarity, and a",
+        "line": 36,
+        "status": "reconciles",
+        "unit": "games",
+        "value": 15,
+        "where": [
+          "len(config.seeds)",
+          "distinct(state_graph_pairs[*].game_idx)",
+          "state_graph_pairs[3].step"
+        ]
+      },
+      {
+        "excerpt": "summary & This experiment tested different similarity metrics for aligning text descriptions with graph representations in TextWorldExpress cooking games. Three metrics were compared: a baseline word overlap ratio, Jaccard similarity, and a",
+        "line": 36,
+        "status": "reconciles",
+        "unit": "episodes",
+        "value": 10,
+        "where": [
+          "distinct(state_graph_pairs[*].episode_idx)",
+          "distinct(state_graph_pairs[*].score)",
+          "state_graph_pairs[2].step"
+        ]
+      },
+      {
+        "excerpt": "summary & This experiment tested different similarity metrics for aligning text descriptions with graph representations in TextWorldExpress cooking games. Three metrics were compared: a baseline word overlap ratio, Jaccard similarity, and a",
+        "line": 36,
+        "status": "reconciles",
+        "unit": "pairs",
+        "value": 30,
+        "where": [
+          "len(similarity_scores.word_overlap)",
+          "len(similarity_scores.jaccard)",
+          "len(similarity_scores.custom)"
+        ]
+      },
+      {
+        "excerpt": "summary (medium)& A comparison of text-graph similarity metrics in TextWorldExpress cooking games found that a custom metric incorporating graph structure (mean=0.317) significantly outperformed both word overlap and Jaccard similarity base",
+        "line": 38,
+        "status": "reconciles",
+        "unit": "pairs",
+        "value": 30,
+        "where": [
+          "len(similarity_scores.word_overlap)",
+          "len(similarity_scores.jaccard)",
+          "len(similarity_scores.custom)"
+        ]
+      },
+      {
+        "excerpt": "summary (medium)& A comparison of text-graph similarity metrics in TextWorldExpress cooking games found that a custom metric incorporating graph structure (mean=0.317) significantly outperformed both word overlap and Jaccard similarity base",
+        "line": 38,
+        "status": "reconciles",
+        "unit": "games",
+        "value": 15,
+        "where": [
+          "len(config.seeds)",
+          "distinct(state_graph_pairs[*].game_idx)",
+          "state_graph_pairs[3].step"
+        ]
+      },
+      {
+        "excerpt": "summary (medium)& A comparison of text-graph similarity metrics in TextWorldExpress cooking games found that a custom metric incorporating graph structure (mean=0.317) significantly outperformed both word overlap and Jaccard similarity base",
+        "line": 38,
+        "status": "reconciles",
+        "unit": "episodes",
+        "value": 10,
+        "where": [
+          "distinct(state_graph_pairs[*].episode_idx)",
+          "distinct(state_graph_pairs[*].score)",
+          "state_graph_pairs[2].step"
+        ]
+      },
+      {
+        "excerpt": "hypothesis (inference)& The results strongly support the hypothesis. The custom graph-aware metric achieved a significantly higher mean similarity score (0.317) compared to both baseline metrics (0.101) with p<0.001 in bootstrap resampling ",
+        "line": 41,
+        "status": "reconciles",
+        "unit": "pairs",
+        "value": 30,
+        "where": [
+          "len(similarity_scores.word_overlap)",
+          "len(similarity_scores.jaccard)",
+          "len(similarity_scores.custom)"
+        ]
+      },
+      {
+        "excerpt": "faithfullness (details)& The experiment implemented the core comparison of similarity metrics as requested, but had some notable deviations: 1) Used 15 games instead of the specified 3 games in PILOT mode, 2) Did not implement all requested",
+        "line": 43,
+        "status": "reconciles",
+        "unit": "games",
+        "value": 15,
+        "where": [
+          "len(config.seeds)",
+          "distinct(state_graph_pairs[*].game_idx)",
+          "state_graph_pairs[3].step"
+        ]
+      }
+    ],
+    "overlap": []
+  },
+  "experiment": "simplegraphalignmentcopy4followon2-20250210-130336",
+  "final_run": "modal-python-20250210-130743",
+  "flags": [],
+  "inputs": [
+    {
+      "path": "modal-python-20250210-130743/main.py",
+      "sha256": "043af510bdc07abbd89872d15c1fa5f2e4fe38fd88e641c26d0a7dbea1ac536d"
+    },
+    {
+      "path": "modal-python-20250210-130743/modal-output/stdout.python.txt",
+      "sha256": "1f5cf37e0f3ee23ba3d9a3f6a518d25c212473a8edf5ea6d89be2443c76666dd"
+    },
+    {
+      "path": "modal-python-20250210-130743/modal-output/log.json",
+      "sha256": "ff87d084b6b88c04306170a488650686fa06c2f11841aaab909d18be21bd06f6"
+    },
+    {
+      "path": "modal-python-20250210-130743/modal-output/results.json",
+      "sha256": "db5fabba5fe7c4358d388416fbcda419512cc3eddaaec56588a8f87844bd4d97"
+    },
+    {
+      "path": "report-watermarked/report.tex",
+      "sha256": "8fa41feddea3a0f05fc422b19a6adc50975ae648e5c71c5a23eeb70bb35567a6"
+    },
+    {
+      "path": "codescientist/data/all-experiments.json",
+      "role": "plan",
+      "sha256": "46d196cded9bce26e613530c455d8e1d18f60094d0ccb7beef5e150a85be24a2"
+    },
+    {
+      "path": "codescientist/data/ideastore.json",
+      "role": "plan",
+      "sha256": "5298ccdd8cbbd66991f4e98a85ce9845fab27f1d4c8bb63ccb955d004f90872b"
+    }
+  ],
+  "plan": {
+    "idea": "simple-graph-alignment",
+    "source": "data/all-experiments.json#experiment_list[285]"
+  },
+  "problems": [],
+  "reasons": [],
+  "report": {
+    "file": "report-watermarked/report.tex",
+    "kind": "tex"
+  },
+  "rules_version": "codescientist-review-1.0",
+  "schema": 1,
+  "tool": "consilience-ai2 review codescientist",
+  "tool_version": "0.2.0",
+  "undecidable_reason": null,
+  "verdict": "no flag found"
+}

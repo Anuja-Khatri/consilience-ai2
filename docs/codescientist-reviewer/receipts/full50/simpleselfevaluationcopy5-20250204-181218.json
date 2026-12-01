@@ -1,0 +1,632 @@
+{
+  "c1": {
+    "applicable": true,
+    "counts": {
+      "derivable": 3,
+      "exact": 12,
+      "excluded": 7,
+      "precision": 8
+    },
+    "numbers": [
+      {
+        "line": 16,
+        "offset": 634,
+        "outcome": "excluded",
+        "reason": "sample size (C3-N covers it)",
+        "report_excerpt": "This paper investigates whether adding an additional layer of self-evaluation to a ReAct (Reason+Act) agent improves performance on TextWorldExpress CookingWorld tasks. We implemented and compared three agents: a baseline ReAct agent, an en",
+        "text": "10"
+      },
+      {
+        "line": 16,
+        "offset": 747,
+        "outcome": "precision",
+        "report_excerpt": "This paper investigates whether adding an additional layer of self-evaluation to a ReAct (Reason+Act) agent improves performance on TextWorldExpress CookingWorld tasks. We implemented and compared three agents: a baseline ReAct agent, an en",
+        "source": {
+          "file": "modal-python-20250204-183454/modal-output/results.json",
+          "kind": "direct",
+          "value": "0.6168",
+          "where": "statistical_tests.enhanced_vs_baseline.p_value"
+        },
+        "text": "0.62"
+      },
+      {
+        "line": 16,
+        "offset": 826,
+        "outcome": "excluded",
+        "reason": "bound",
+        "report_excerpt": "This paper investigates whether adding an additional layer of self-evaluation to a ReAct (Reason+Act) agent improves performance on TextWorldExpress CookingWorld tasks. We implemented and compared three agents: a baseline ReAct agent, an en",
+        "text": "0.001"
+      },
+      {
+        "line": 30,
+        "offset": 1763,
+        "outcome": "derivable",
+        "report_excerpt": "The environment was TextWorldExpress CookingWorld configured with 2 rooms, 1-2 ingredient recipes, and no doors. The pilot study used 10 episodes per condition with a 25-step maximum per episode.",
+        "source": {
+          "file": "modal-python-20250204-183454/modal-output/results.json",
+          "kind": "count",
+          "value": "2",
+          "where": "count_true(raw_results.baseline_results[*].task_success)"
+        },
+        "text": "2"
+      },
+      {
+        "line": 30,
+        "offset": 1772,
+        "outcome": "exact",
+        "report_excerpt": "The environment was TextWorldExpress CookingWorld configured with 2 rooms, 1-2 ingredient recipes, and no doors. The pilot study used 10 episodes per condition with a 25-step maximum per episode.",
+        "source": {
+          "file": "modal-python-20250204-183454/modal-output/results.json",
+          "kind": "direct",
+          "value": "1.0",
+          "where": "raw_results.baseline_results[0].steps[9].score_after"
+        },
+        "text": "1"
+      },
+      {
+        "line": 30,
+        "offset": 1774,
+        "outcome": "excluded",
+        "reason": "identifier or range",
+        "report_excerpt": "The environment was TextWorldExpress CookingWorld configured with 2 rooms, 1-2 ingredient recipes, and no doors. The pilot study used 10 episodes per condition with a 25-step maximum per episode.",
+        "text": "2"
+      },
+      {
+        "line": 30,
+        "offset": 1831,
+        "outcome": "excluded",
+        "reason": "sample size (C3-N covers it)",
+        "report_excerpt": "The environment was TextWorldExpress CookingWorld configured with 2 rooms, 1-2 ingredient recipes, and no doors. The pilot study used 10 episodes per condition with a 25-step maximum per episode.",
+        "text": "10"
+      },
+      {
+        "line": 30,
+        "offset": 1864,
+        "outcome": "exact",
+        "report_excerpt": "The environment was TextWorldExpress CookingWorld configured with 2 rooms, 1-2 ingredient recipes, and no doors. The pilot study used 10 episodes per condition with a 25-step maximum per episode.",
+        "source": {
+          "file": "modal-python-20250204-183454/modal-output/results.json",
+          "kind": "direct",
+          "value": "25",
+          "where": "experiment_config.max_steps"
+        },
+        "text": "25"
+      },
+      {
+        "line": 41,
+        "offset": 2091,
+        "outcome": "exact",
+        "report_excerpt": "Mean Score & 0.500 & 0.473 & 0.130 \\\\",
+        "source": {
+          "file": "modal-python-20250204-183454/modal-output/results.json",
+          "kind": "direct",
+          "value": "0.5",
+          "where": "raw_results.baseline_results[0].steps[7].score_after"
+        },
+        "text": "0.500"
+      },
+      {
+        "line": 41,
+        "offset": 2099,
+        "outcome": "precision",
+        "report_excerpt": "Mean Score & 0.500 & 0.473 & 0.130 \\\\",
+        "source": {
+          "file": "modal-python-20250204-183454/modal-output/results.json",
+          "kind": "direct",
+          "value": "0.47333333333333333",
+          "where": "metrics.enhanced.mean_score"
+        },
+        "text": "0.473"
+      },
+      {
+        "line": 41,
+        "offset": 2107,
+        "outcome": "precision",
+        "report_excerpt": "Mean Score & 0.500 & 0.473 & 0.130 \\\\",
+        "source": {
+          "file": "modal-python-20250204-183454/modal-output/results.json",
+          "kind": "direct",
+          "value": "0.1302380952380952",
+          "where": "metrics.random.mean_score"
+        },
+        "text": "0.130"
+      },
+      {
+        "line": 42,
+        "offset": 2132,
+        "outcome": "precision",
+        "report_excerpt": "Score Std Dev & 0.276 & 0.304 & 0.090 \\\\",
+        "source": {
+          "file": "modal-python-20250204-183454/modal-output/results.json",
+          "kind": "direct",
+          "value": "0.2761329989453922",
+          "where": "metrics.baseline.std_score"
+        },
+        "text": "0.276"
+      },
+      {
+        "line": 42,
+        "offset": 2140,
+        "outcome": "precision",
+        "report_excerpt": "Score Std Dev & 0.276 & 0.304 & 0.090 \\\\",
+        "source": {
+          "file": "modal-python-20250204-183454/modal-output/results.json",
+          "kind": "direct",
+          "value": "0.30418993946936573",
+          "where": "metrics.enhanced.std_score"
+        },
+        "text": "0.304"
+      },
+      {
+        "line": 42,
+        "offset": 2148,
+        "outcome": "precision",
+        "report_excerpt": "Score Std Dev & 0.276 & 0.304 & 0.090 \\\\",
+        "source": {
+          "file": "modal-python-20250204-183454/modal-output/results.json",
+          "kind": "direct",
+          "value": "0.09026322052526066",
+          "where": "metrics.random.std_score"
+        },
+        "text": "0.090"
+      },
+      {
+        "line": 43,
+        "offset": 2170,
+        "outcome": "exact",
+        "report_excerpt": "Mean Steps & 10.5 & 11.5 & 24.6 \\\\",
+        "source": {
+          "file": "modal-python-20250204-183454/modal-output/results.json",
+          "kind": "direct",
+          "value": "10.5",
+          "where": "metrics.baseline.mean_steps"
+        },
+        "text": "10.5"
+      },
+      {
+        "line": 43,
+        "offset": 2177,
+        "outcome": "exact",
+        "report_excerpt": "Mean Steps & 10.5 & 11.5 & 24.6 \\\\",
+        "source": {
+          "file": "modal-python-20250204-183454/modal-output/results.json",
+          "kind": "direct",
+          "value": "11.5",
+          "where": "metrics.enhanced.mean_steps"
+        },
+        "text": "11.5"
+      },
+      {
+        "line": 43,
+        "offset": 2184,
+        "outcome": "exact",
+        "report_excerpt": "Mean Steps & 10.5 & 11.5 & 24.6 \\\\",
+        "source": {
+          "file": "modal-python-20250204-183454/modal-output/results.json",
+          "kind": "direct",
+          "value": "24.6",
+          "where": "metrics.random.mean_steps"
+        },
+        "text": "24.6"
+      },
+      {
+        "line": 44,
+        "offset": 2207,
+        "outcome": "exact",
+        "report_excerpt": "Success Rate & 20\\% & 20\\% & 0\\% \\\\",
+        "source": {
+          "file": "modal-python-20250204-183454/modal-output/results.json",
+          "kind": "direct",
+          "value": "0.2",
+          "where": "metrics.baseline.success_rate"
+        },
+        "text": "20\\%"
+      },
+      {
+        "line": 44,
+        "offset": 2214,
+        "outcome": "exact",
+        "report_excerpt": "Success Rate & 20\\% & 20\\% & 0\\% \\\\",
+        "source": {
+          "file": "modal-python-20250204-183454/modal-output/results.json",
+          "kind": "direct",
+          "value": "0.2",
+          "where": "metrics.baseline.success_rate"
+        },
+        "text": "20\\%"
+      },
+      {
+        "line": 44,
+        "offset": 2221,
+        "outcome": "exact",
+        "report_excerpt": "Success Rate & 20\\% & 20\\% & 0\\% \\\\",
+        "source": {
+          "file": "modal-python-20250204-183454/modal-output/results.json",
+          "kind": "direct",
+          "value": "0.0",
+          "where": "metrics.random.success_rate"
+        },
+        "text": "0\\%"
+      },
+      {
+        "line": 50,
+        "offset": 2352,
+        "outcome": "precision",
+        "report_excerpt": "The enhanced ReAct agent showed slightly lower mean performance (0.473) compared to the baseline ReAct (0.500), though this difference was not statistically significant (p=0.617). Both ReAct variants significantly outperformed random action",
+        "source": {
+          "file": "modal-python-20250204-183454/modal-output/results.json",
+          "kind": "direct",
+          "value": "0.47333333333333333",
+          "where": "metrics.enhanced.mean_score"
+        },
+        "text": "0.473"
+      },
+      {
+        "line": 50,
+        "offset": 2391,
+        "outcome": "exact",
+        "report_excerpt": "The enhanced ReAct agent showed slightly lower mean performance (0.473) compared to the baseline ReAct (0.500), though this difference was not statistically significant (p=0.617). Both ReAct variants significantly outperformed random action",
+        "source": {
+          "file": "modal-python-20250204-183454/modal-output/results.json",
+          "kind": "direct",
+          "value": "0.5",
+          "where": "raw_results.baseline_results[0].steps[7].score_after"
+        },
+        "text": "0.500"
+      },
+      {
+        "line": 50,
+        "offset": 2459,
+        "outcome": "precision",
+        "report_excerpt": "The enhanced ReAct agent showed slightly lower mean performance (0.473) compared to the baseline ReAct (0.500), though this difference was not statistically significant (p=0.617). Both ReAct variants significantly outperformed random action",
+        "source": {
+          "file": "modal-python-20250204-183454/modal-output/results.json",
+          "kind": "direct",
+          "value": "0.6168",
+          "where": "statistical_tests.enhanced_vs_baseline.p_value"
+        },
+        "text": "0.617"
+      },
+      {
+        "line": 50,
+        "offset": 2532,
+        "outcome": "excluded",
+        "reason": "bound",
+        "report_excerpt": "The enhanced ReAct agent showed slightly lower mean performance (0.473) compared to the baseline ReAct (0.500), though this difference was not statistically significant (p=0.617). Both ReAct variants significantly outperformed random action",
+        "text": "0.001"
+      },
+      {
+        "line": 50,
+        "offset": 2570,
+        "outcome": "exact",
+        "report_excerpt": "The enhanced ReAct agent showed slightly lower mean performance (0.473) compared to the baseline ReAct (0.500), though this difference was not statistically significant (p=0.617). Both ReAct variants significantly outperformed random action",
+        "source": {
+          "file": "modal-python-20250204-183454/modal-output/results.json",
+          "kind": "direct",
+          "value": "0.2",
+          "where": "metrics.baseline.success_rate"
+        },
+        "text": "20\\%"
+      },
+      {
+        "line": 59,
+        "offset": 3022,
+        "outcome": "derivable",
+        "report_excerpt": "\\item The implementation allowed only 2 retries after rejected actions before accepting the last attempt",
+        "source": {
+          "file": "modal-python-20250204-183454/modal-output/results.json",
+          "kind": "count",
+          "value": "2",
+          "where": "count_true(raw_results.baseline_results[*].task_success)"
+        },
+        "text": "2"
+      },
+      {
+        "line": 65,
+        "offset": 3276,
+        "outcome": "excluded",
+        "reason": "sample size (C3-N covers it)",
+        "report_excerpt": "\\item Small sample size (10 episodes per condition) limits statistical power",
+        "text": "10"
+      },
+      {
+        "line": 66,
+        "offset": 3360,
+        "outcome": "exact",
+        "report_excerpt": "\\item Only tested on simple 1-2 ingredient recipes",
+        "source": {
+          "file": "modal-python-20250204-183454/modal-output/results.json",
+          "kind": "direct",
+          "value": "1.0",
+          "where": "raw_results.baseline_results[0].steps[9].score_after"
+        },
+        "text": "1"
+      },
+      {
+        "line": 66,
+        "offset": 3362,
+        "outcome": "excluded",
+        "reason": "identifier or range",
+        "report_excerpt": "\\item Only tested on simple 1-2 ingredient recipes",
+        "text": "2"
+      },
+      {
+        "line": 68,
+        "offset": 3511,
+        "outcome": "derivable",
+        "report_excerpt": "\\item Limited environment complexity (2 rooms, no doors)",
+        "source": {
+          "file": "modal-python-20250204-183454/modal-output/results.json",
+          "kind": "count",
+          "value": "2",
+          "where": "count_true(raw_results.baseline_results[*].task_success)"
+        },
+        "text": "2"
+      }
+    ]
+  },
+  "c2": {
+    "action": {
+      "action_lines": [
+        395
+      ],
+      "applicable": true,
+      "located": [
+        "BaseReActAgent",
+        "EnhancedReActAgent",
+        "RandomAgent"
+      ],
+      "reach_action": [
+        "BaseReActAgent",
+        "EnhancedReActAgent",
+        "RandomAgent"
+      ]
+    },
+    "applicable": true,
+    "components": [
+      {
+        "called_in_code": true,
+        "identifiers": [
+          "TextWorldExpressEnv",
+          "textworld_express"
+        ],
+        "kind": "codeblock",
+        "name": "TextWorldExpress API Example",
+        "plan_source": "data/all-experiments.json#experiment_list[129].codeblock_names_to_use",
+        "status": "called in code; no runtime trace defined"
+      },
+      {
+        "called_in_code": true,
+        "identifiers": [
+          "Logger"
+        ],
+        "kind": "codeblock",
+        "name": "Logger/Debugging",
+        "plan_source": "data/all-experiments.json#experiment_list[129].codeblock_names_to_use",
+        "status": "called in code; runtime trace present",
+        "trace": {
+          "present": true,
+          "receipt": "log.json holds 1830 messages",
+          "rule": "log.json holds at least one message"
+        }
+      },
+      {
+        "called_in_code": true,
+        "identifiers": [
+          "bootstrap_resampling"
+        ],
+        "kind": "codeblock",
+        "name": "Non-parametric Bootstrap Resampling",
+        "plan_source": "data/all-experiments.json#experiment_list[129].codeblock_names_to_use",
+        "status": "called in code; runtime trace present",
+        "trace": {
+          "present": true,
+          "receipt": "modal-python-20250204-183454/modal-output/results.json line 33: 'p_value'",
+          "rule": "results.json, stdout or log.json contains 'p_value' or 'num_resamples'"
+        }
+      },
+      {
+        "called_in_code": null,
+        "identifiers": [],
+        "kind": "codeblock",
+        "name": "ReAct Agent Example",
+        "plan_source": "data/all-experiments.json#experiment_list[129].codeblock_names_to_use",
+        "status": "no identifiers defined"
+      },
+      {
+        "called_in_code": true,
+        "identifiers": [
+          "llm_response"
+        ],
+        "kind": "codeblock",
+        "name": "LLM example through proxy server",
+        "plan_source": "data/all-experiments.json#experiment_list[129].codeblock_names_to_use",
+        "status": "called in code; runtime trace present",
+        "trace": {
+          "present": true,
+          "receipt": "modal-python-20250204-183454/modal-output/llm-proxy/experiment-llm-usage.json: number_of_requests total 368",
+          "rule": "the LLM proxy usage file records at least one request"
+        }
+      },
+      {
+        "kind": "idea",
+        "located": [],
+        "name": "simple-self-evaluation",
+        "plan_source": "data/all-experiments.json#experiment_list[129].original_idea.research_idea_name",
+        "status": "not located (no top-level definition shares a name stem)",
+        "stems": [
+          "self"
+        ]
+      },
+      {
+        "kind": "build",
+        "located": [
+          {
+            "kind": "class",
+            "line": 35,
+            "name": "BaseReActAgent"
+          },
+          {
+            "kind": "class",
+            "line": 250,
+            "name": "EnhancedReActAgent"
+          }
+        ],
+        "log_receipt": {
+          "excerpt": "Think raw response: ```\n{\n  \"thought\": \"I need to find a recipe to cook a delicious meal, so I should read the cookbook that is on the counter.\",\n  \"proposed_action\": \"read cookbook\"\n}\n```",
+          "file": "modal-python-20250204-183454/modal-output/log.json",
+          "key": "[6].message"
+        },
+        "log_templates": 28,
+        "name": "Modified ReAct Agent",
+        "plan_source": "data/all-experiments.json#experiment_list[129].original_idea.research_idea_required_code_and_resources",
+        "status": "located; logs show it invoked",
+        "stems": [
+          "act"
+        ]
+      },
+      {
+        "kind": "build",
+        "located": [
+          {
+            "kind": "class",
+            "line": 320,
+            "name": "RandomAgent"
+          }
+        ],
+        "log_templates": 0,
+        "name": "Random Baseline",
+        "plan_source": "data/all-experiments.json#experiment_list[129].original_idea.research_idea_required_code_and_resources",
+        "status": "located; writes no fixed log text (runtime not traceable)",
+        "stems": [
+          "random"
+        ]
+      }
+    ]
+  },
+  "c3": {
+    "applicable": true,
+    "baseline": [
+      {
+        "evidence": {
+          "excerpt": "called definition BaseReActAgent",
+          "file": "modal-python-20250204-183454/main.py",
+          "line": 35
+        },
+        "kind": "react",
+        "line": 16,
+        "phrase": "baseline react",
+        "status": "executed"
+      },
+      {
+        "evidence": {
+          "excerpt": "the random module feeds the action passed to the environment",
+          "file": "modal-python-20250204-183454/main.py",
+          "line": 395
+        },
+        "kind": "random",
+        "line": 16,
+        "phrase": "random baseline",
+        "status": "executed"
+      }
+    ],
+    "hardcoded": {
+      "applicable": true,
+      "r4_findings": 0
+    },
+    "n": [
+      {
+        "excerpt": "This paper investigates whether adding an additional layer of self-evaluation to a ReAct (Reason+Act) agent improves performance on TextWorldExpress CookingWorld tasks. We implemented and compared three agents: a baseline ReAct agent, an en",
+        "line": 16,
+        "status": "reconciles",
+        "unit": null,
+        "value": 10,
+        "where": [
+          "statistical_tests.enhanced_vs_baseline.dataset_size",
+          "len(raw_results.baseline_results)",
+          "len(raw_results.baseline_results[0].steps)"
+        ]
+      },
+      {
+        "excerpt": "The environment was TextWorldExpress CookingWorld configured with 2 rooms, 1-2 ingredient recipes, and no doors. The pilot study used 10 episodes per condition with a 25-step maximum per episode.",
+        "line": 30,
+        "status": "reconciles",
+        "unit": "episodes",
+        "value": 10,
+        "where": [
+          "statistical_tests.enhanced_vs_baseline.dataset_size",
+          "len(raw_results.baseline_results)",
+          "len(raw_results.baseline_results[0].steps)"
+        ]
+      },
+      {
+        "excerpt": "\\item Small sample size (10 episodes per condition) limits statistical power",
+        "line": 65,
+        "status": "reconciles",
+        "unit": "episodes",
+        "value": 10,
+        "where": [
+          "statistical_tests.enhanced_vs_baseline.dataset_size",
+          "len(raw_results.baseline_results)",
+          "len(raw_results.baseline_results[0].steps)"
+        ]
+      }
+    ],
+    "overlap": []
+  },
+  "experiment": "simpleselfevaluationcopy5-20250204-181218",
+  "final_run": "modal-python-20250204-183454",
+  "flags": [],
+  "inputs": [
+    {
+      "path": "modal-python-20250204-183454/main.py",
+      "sha256": "10bbe747a07346376597ef270417d06cd4ecb71c111f53482ca851d474304c63"
+    },
+    {
+      "path": "modal-python-20250204-183454/modal-output/stdout.python.txt",
+      "sha256": "406ef2e2e6a69c1c2219cbc9f06cd9b8a685eae7a7c6f4f97de4b6aef22d29a2"
+    },
+    {
+      "path": "modal-python-20250204-183454/modal-output/log.json",
+      "sha256": "756962ac65414d055af5859b125ad4b82cb0139d3bd44e583d2c8a62c2346268"
+    },
+    {
+      "path": "modal-python-20250204-183454/modal-output/results.json",
+      "sha256": "d9dbb2fcf40600c66db42067bf1cf6ae2d963f86bbeee008853977bbe495ca8d"
+    },
+    {
+      "path": "modal-python-20250204-183454/modal-output/llm-proxy/experiment-llm-usage.json",
+      "sha256": "209471eec1467a1eb410246ec541ed3f4566974dbf94c515db57e30b5527f810"
+    },
+    {
+      "path": "report/report.tex",
+      "sha256": "99b70417a64b4d438fa53b9c0cc7e1aa1d478216dd16cdafeaec33898df54a4d"
+    },
+    {
+      "path": "codescientist/data/all-experiments.json",
+      "role": "plan",
+      "sha256": "46d196cded9bce26e613530c455d8e1d18f60094d0ccb7beef5e150a85be24a2"
+    },
+    {
+      "path": "codescientist/data/ideastore.json",
+      "role": "plan",
+      "sha256": "5298ccdd8cbbd66991f4e98a85ce9845fab27f1d4c8bb63ccb955d004f90872b"
+    }
+  ],
+  "plan": {
+    "idea": "simple-self-evaluation",
+    "source": "data/all-experiments.json#experiment_list[129]"
+  },
+  "problems": [],
+  "reasons": [],
+  "report": {
+    "file": "report/report.tex",
+    "kind": "tex"
+  },
+  "rules_version": "codescientist-review-1.0",
+  "schema": 1,
+  "tool": "consilience-ai2 review codescientist",
+  "tool_version": "0.2.0",
+  "undecidable_reason": null,
+  "verdict": "no flag found"
+}

@@ -1,0 +1,217 @@
+{
+  "c1": {
+    "applicable": false,
+    "counts": {},
+    "numbers": [],
+    "reason": "no report"
+  },
+  "c2": {
+    "action": {
+      "applicable": false,
+      "reason": "report states no task-performance result"
+    },
+    "applicable": true,
+    "components": [
+      {
+        "called_in_code": true,
+        "identifiers": [
+          "run_dot_graphviz"
+        ],
+        "kind": "codeblock",
+        "name": "DOT Graphviz Graph",
+        "plan_source": "data/all-experiments.json#experiment_list[8].codeblock_names_to_use",
+        "status": "called in code; runtime trace present",
+        "trace": {
+          "present": true,
+          "receipt": "to_save/ holds 180 .dot files",
+          "rule": "to_save/ holds at least one .dot file"
+        }
+      },
+      {
+        "called_in_code": true,
+        "identifiers": [
+          "TextWorldExpressEnv",
+          "textworld_express"
+        ],
+        "kind": "codeblock",
+        "name": "TextWorldExpress API Example",
+        "plan_source": "data/all-experiments.json#experiment_list[8].codeblock_names_to_use",
+        "status": "called in code; no runtime trace defined"
+      },
+      {
+        "called_in_code": true,
+        "identifiers": [
+          "Logger"
+        ],
+        "kind": "codeblock",
+        "name": "Logger/Debugging",
+        "plan_source": "data/all-experiments.json#experiment_list[8].codeblock_names_to_use",
+        "status": "called in code; runtime trace present",
+        "trace": {
+          "present": true,
+          "receipt": "log.json holds 2150 messages",
+          "rule": "log.json holds at least one message"
+        }
+      },
+      {
+        "called_in_code": true,
+        "identifiers": [
+          "bootstrap_resampling"
+        ],
+        "kind": "codeblock",
+        "name": "Non-parametric Bootstrap Resampling",
+        "plan_source": "data/all-experiments.json#experiment_list[8].codeblock_names_to_use",
+        "status": "called in code; runtime trace present",
+        "trace": {
+          "present": true,
+          "receipt": "modal-python-20250204-152238/modal-output/results.json line 1918: 'p_value'",
+          "rule": "results.json, stdout or log.json contains 'p_value' or 'num_resamples'"
+        }
+      },
+      {
+        "called_in_code": true,
+        "identifiers": [
+          "matplotlib",
+          "plt",
+          "pyplot",
+          "savefig"
+        ],
+        "kind": "codeblock",
+        "name": "MatPlotLib Line Plot",
+        "plan_source": "data/all-experiments.json#experiment_list[8].codeblock_names_to_use",
+        "status": "called in code; no runtime trace defined"
+      },
+      {
+        "kind": "idea",
+        "located": [
+          {
+            "kind": "function",
+            "line": 19,
+            "name": "save_graph_as_dot"
+          },
+          {
+            "kind": "function",
+            "line": 119,
+            "name": "create_graph_from_state"
+          }
+        ],
+        "log_receipt": {
+          "excerpt": "Creating graph from observation: You are in the kitchen. In one part of the room you see a stove. There is also an oven. You also see...",
+          "file": "modal-python-20250204-152238/modal-output/log.json",
+          "key": "[5].message"
+        },
+        "log_templates": 6,
+        "name": "simple-graph-alignment",
+        "plan_source": "data/all-experiments.json#experiment_list[8].original_idea.research_idea_name",
+        "status": "located; logs show it invoked",
+        "stems": [
+          "alignment",
+          "graph"
+        ]
+      },
+      {
+        "kind": "build",
+        "located": [
+          {
+            "kind": "function",
+            "line": 119,
+            "name": "create_graph_from_state"
+          }
+        ],
+        "log_receipt": {
+          "excerpt": "Creating graph from observation: You are in the kitchen. In one part of the room you see a stove. There is also an oven. You also see...",
+          "file": "modal-python-20250204-152238/modal-output/log.json",
+          "key": "[5].message"
+        },
+        "log_templates": 5,
+        "name": "State Collector",
+        "plan_source": "data/all-experiments.json#experiment_list[8].original_idea.research_idea_required_code_and_resources",
+        "status": "located; logs show it invoked",
+        "stems": [
+          "collector",
+          "stat"
+        ]
+      },
+      {
+        "kind": "build",
+        "located": [
+          {
+            "kind": "function",
+            "line": 165,
+            "name": "compute_similarity_metrics"
+          }
+        ],
+        "log_receipt": {
+          "excerpt": "Computing similarity metrics for text: You are in the kitchen. In one part of the room you see a stove. There is also an oven. You also see...",
+          "file": "modal-python-20250204-152238/modal-output/log.json",
+          "key": "[1747].message"
+        },
+        "log_templates": 8,
+        "name": "Similarity Calculator",
+        "plan_source": "data/all-experiments.json#experiment_list[8].original_idea.research_idea_required_code_and_resources",
+        "status": "located; logs show it invoked",
+        "stems": [
+          "calculator",
+          "similarit"
+        ]
+      }
+    ]
+  },
+  "c3": {
+    "applicable": false,
+    "reason": "no report"
+  },
+  "experiment": "simplegraphalignmentcopy4-20250204-150953",
+  "final_run": "modal-python-20250204-152238",
+  "flags": [],
+  "inputs": [
+    {
+      "path": "modal-python-20250204-152238/main.py",
+      "sha256": "0196b385f6ac29fe3fdb9e50ef12e96e590fe4675aa7ba5e5d72425f8b5c0d47"
+    },
+    {
+      "path": "modal-python-20250204-152238/modal-output/stdout.python.txt",
+      "sha256": "4fc5ee1dc2cd9b4338cbaa00e4181c6faeff8656dde525436e40ddf25288423f"
+    },
+    {
+      "path": "modal-python-20250204-152238/modal-output/log.json",
+      "sha256": "34b58659289eec3c9c716429f68cc49e6563804e751a80a591687f5a255beaa0"
+    },
+    {
+      "path": "modal-python-20250204-152238/modal-output/results.json",
+      "sha256": "9e05f185e969d0f14ccf0cb0138488fafffea5a1d7b2946f4b5b592989c6d1aa"
+    },
+    {
+      "path": "modal-python-20250204-152238/modal-output/llm-proxy/experiment-llm-usage.json",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "codescientist/data/all-experiments.json",
+      "role": "plan",
+      "sha256": "46d196cded9bce26e613530c455d8e1d18f60094d0ccb7beef5e150a85be24a2"
+    },
+    {
+      "path": "codescientist/data/ideastore.json",
+      "role": "plan",
+      "sha256": "5298ccdd8cbbd66991f4e98a85ce9845fab27f1d4c8bb63ccb955d004f90872b"
+    }
+  ],
+  "plan": {
+    "idea": "simple-graph-alignment",
+    "source": "data/all-experiments.json#experiment_list[8]"
+  },
+  "problems": [
+    "no report (report.tex or report PDF)"
+  ],
+  "reasons": [],
+  "report": {
+    "file": null,
+    "kind": null
+  },
+  "rules_version": "codescientist-review-1.0",
+  "schema": 1,
+  "tool": "consilience-ai2 review codescientist",
+  "tool_version": "0.2.0",
+  "undecidable_reason": "no readable report; no report (report.tex or report PDF)",
+  "verdict": "undecidable"
+}

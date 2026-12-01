@@ -150,3 +150,33 @@ a stated limit.
   `scripts/numbers_allowlist/review.txt` with their source, as `audit.txt` does.
 
 Rules v1.0 are frozen from here. The next commit holds the preregistration.
+
+## 1 Dec 2026: preregistration committed, R1, R2, R3
+
+- The preregistration and the frozen rules v1.0 were committed as `43d8cf6`
+  (13:53 UTC) and pushed to `origin/codescientist-reviewer` before R2 started.
+  `run.py r2` checks that the file is committed and that `consilience_ai2/review/` is
+  unchanged since that commit.
+- **R1** (development) ran under the frozen rules. A re-run gave byte-identical details.
+  Counts in the folders: 20 directories in the archive and 20 PDFs in `example_papers/`.
+  19 match a Table 4 row, and 1 (`basicknowledgesharing`) has none. The README's 20 and
+  the abstract's 19 are both right: the folders hold one experiment that Table 4 does not
+  list. The graph case (discovery 12) is flagged by C2-ACT. All R1 numbers are in
+  NUMBERS.md.
+- **R2** (frozen rules, unseen data, descriptive) ran on the 93 full50 directories
+  outside the Table 4 archive. No rule was changed after the run. 12 runs are
+  undecidable: 11 have no report, and 1 has an empty results.json. No run had a PDF-only
+  report, so the PDF route ran on Table 4 only.
+- **Receipts and model names.** Report excerpts quote model identifiers, and the
+  repository's secret scan forbids them in tracked files. `run.py` redacts them to
+  "[model name]" when it writes receipts. This happens in the analysis layer, after the
+  rules ran, and changes no outcome. The synthetic fixtures use "test-model".
+- **Post-run reading of the R2 flags.** Each C2 and C3 receipt was read once, after the
+  run, to describe it in REPORT.md. 3 of the 4 C2-ACT flags locate an analysis function
+  by name (`simulationconfidenceanalysis`). Some C3-N flags read per-episode quantities
+  as sample sizes. The one C3-O flag compares identical per-episode result records.
+  These are recorded as parser limits. The frozen counts stand as they are.
+- **R3** ran over every C1 "not found" and "contradicted" number in R1 and R2. The shares
+  are in NUMBERS.md. No person reviewed the classes.
+- The planted-defect results (synthetic) are registered from the same fixtures as the
+  tests.

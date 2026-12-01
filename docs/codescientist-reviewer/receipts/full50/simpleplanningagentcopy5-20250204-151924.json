@@ -1,0 +1,592 @@
+{
+  "c1": {
+    "applicable": true,
+    "counts": {
+      "exact": 6,
+      "excluded": 8,
+      "precision": 13
+    },
+    "numbers": [
+      {
+        "line": 16,
+        "offset": 567,
+        "outcome": "excluded",
+        "reason": "sample size (C3-N covers it)",
+        "report_excerpt": "This paper presents a pilot study comparing a planning-based agent against ReAct and random baselines in the CookingWorld environment. We hypothesized that explicit planning would improve task performance compared to reactive or random appr",
+        "text": "20"
+      },
+      {
+        "line": 16,
+        "offset": 663,
+        "outcome": "excluded",
+        "reason": "bound",
+        "report_excerpt": "This paper presents a pilot study comparing a planning-based agent against ReAct and random baselines in the CookingWorld environment. We hypothesized that explicit planning would improve task performance compared to reactive or random appr",
+        "text": "0.001"
+      },
+      {
+        "line": 26,
+        "offset": 1267,
+        "outcome": "excluded",
+        "reason": "reference",
+        "report_excerpt": "\\item 2 rooms",
+        "text": "2"
+      },
+      {
+        "line": 27,
+        "offset": 1285,
+        "outcome": "excluded",
+        "reason": "reference",
+        "report_excerpt": "\\item 3 ingredients per recipe",
+        "text": "3"
+      },
+      {
+        "line": 28,
+        "offset": 1320,
+        "outcome": "excluded",
+        "reason": "reference",
+        "report_excerpt": "\\item 2 distractor items",
+        "text": "2"
+      },
+      {
+        "line": 40,
+        "offset": 1744,
+        "outcome": "excluded",
+        "reason": "sample size (C3-N covers it)",
+        "report_excerpt": "The pilot study consisted of 20 episodes (10 training, 10 development) with a maximum of 30 steps per episode. Each agent attempted identical scenarios using matched seeds for fair comparison.",
+        "text": "20"
+      },
+      {
+        "line": 40,
+        "offset": 1757,
+        "outcome": "exact",
+        "report_excerpt": "The pilot study consisted of 20 episodes (10 training, 10 development) with a maximum of 30 steps per episode. Each agent attempted identical scenarios using matched seeds for fair comparison.",
+        "source": {
+          "file": "modal-python-20250204-152620/modal-output/results.json",
+          "kind": "direct",
+          "value": "10",
+          "where": "raw_results.planning_agent[9].seed"
+        },
+        "text": "10"
+      },
+      {
+        "line": 40,
+        "offset": 1770,
+        "outcome": "exact",
+        "report_excerpt": "The pilot study consisted of 20 episodes (10 training, 10 development) with a maximum of 30 steps per episode. Each agent attempted identical scenarios using matched seeds for fair comparison.",
+        "source": {
+          "file": "modal-python-20250204-152620/modal-output/results.json",
+          "kind": "direct",
+          "value": "10",
+          "where": "raw_results.planning_agent[9].seed"
+        },
+        "text": "10"
+      },
+      {
+        "line": 40,
+        "offset": 1804,
+        "outcome": "exact",
+        "report_excerpt": "The pilot study consisted of 20 episodes (10 training, 10 development) with a maximum of 30 steps per episode. Each agent attempted identical scenarios using matched seeds for fair comparison.",
+        "source": {
+          "file": "modal-python-20250204-152620/modal-output/results.json",
+          "kind": "direct",
+          "value": "30",
+          "where": "raw_results.planning_agent[0].steps"
+        },
+        "text": "30"
+      },
+      {
+        "line": 55,
+        "offset": 2227,
+        "outcome": "precision",
+        "report_excerpt": "Planning & 0.167 (0.099) & 23.6 (7.52) \\\\",
+        "source": {
+          "file": "modal-python-20250204-152620/modal-output/results.json",
+          "kind": "direct",
+          "value": "0.16666666666666666",
+          "where": "raw_results.planning_agent[4].score"
+        },
+        "text": "0.167"
+      },
+      {
+        "line": 55,
+        "offset": 2234,
+        "outcome": "precision",
+        "report_excerpt": "Planning & 0.167 (0.099) & 23.6 (7.52) \\\\",
+        "source": {
+          "file": "modal-python-20250204-152620/modal-output/results.json",
+          "kind": "direct",
+          "value": "0.09923194114351032",
+          "where": "summary_stats.planning_agent.std_score"
+        },
+        "text": "0.099"
+      },
+      {
+        "line": 55,
+        "offset": 2243,
+        "outcome": "exact",
+        "report_excerpt": "Planning & 0.167 (0.099) & 23.6 (7.52) \\\\",
+        "source": {
+          "file": "modal-python-20250204-152620/modal-output/results.json",
+          "kind": "direct",
+          "value": "23.6",
+          "where": "summary_stats.planning_agent.mean_steps"
+        },
+        "text": "23.6"
+      },
+      {
+        "line": 55,
+        "offset": 2249,
+        "outcome": "precision",
+        "report_excerpt": "Planning & 0.167 (0.099) & 23.6 (7.52) \\\\",
+        "source": {
+          "file": "modal-python-20250204-152620/modal-output/results.json",
+          "kind": "direct",
+          "value": "7.5193084788429845",
+          "where": "summary_stats.planning_agent.std_steps"
+        },
+        "text": "7.52"
+      },
+      {
+        "line": 56,
+        "offset": 2266,
+        "outcome": "precision",
+        "report_excerpt": "ReAct & 0.210 (0.075) & 14.4 (10.80) \\\\",
+        "source": {
+          "file": "modal-python-20250204-152620/modal-output/results.json",
+          "kind": "direct",
+          "value": "0.20962301587301585",
+          "where": "summary_stats.react_agent.mean_score"
+        },
+        "text": "0.210"
+      },
+      {
+        "line": 56,
+        "offset": 2273,
+        "outcome": "precision",
+        "report_excerpt": "ReAct & 0.210 (0.075) & 14.4 (10.80) \\\\",
+        "source": {
+          "file": "modal-python-20250204-152620/modal-output/results.json",
+          "kind": "direct",
+          "value": "0.07544191164484013",
+          "where": "summary_stats.react_agent.std_score"
+        },
+        "text": "0.075"
+      },
+      {
+        "line": 56,
+        "offset": 2282,
+        "outcome": "precision",
+        "report_excerpt": "ReAct & 0.210 (0.075) & 14.4 (10.80) \\\\",
+        "source": {
+          "file": "modal-python-20250204-152620/modal-output/results.json",
+          "kind": "direct",
+          "value": "14.35",
+          "where": "summary_stats.react_agent.mean_steps"
+        },
+        "text": "14.4"
+      },
+      {
+        "line": 56,
+        "offset": 2288,
+        "outcome": "precision",
+        "report_excerpt": "ReAct & 0.210 (0.075) & 14.4 (10.80) \\\\",
+        "source": {
+          "file": "modal-python-20250204-152620/modal-output/results.json",
+          "kind": "direct",
+          "value": "10.804050166488492",
+          "where": "summary_stats.react_agent.std_steps"
+        },
+        "text": "10.80"
+      },
+      {
+        "line": 57,
+        "offset": 2307,
+        "outcome": "precision",
+        "report_excerpt": "Random & 0.056 (0.074) & 28.4 (5.49) \\\\",
+        "source": {
+          "file": "modal-python-20250204-152620/modal-output/results.json",
+          "kind": "direct",
+          "value": "0.05555555555555556",
+          "where": "summary_stats.random_agent.mean_score"
+        },
+        "text": "0.056"
+      },
+      {
+        "line": 57,
+        "offset": 2314,
+        "outcome": "precision",
+        "report_excerpt": "Random & 0.056 (0.074) & 28.4 (5.49) \\\\",
+        "source": {
+          "file": "modal-python-20250204-152620/modal-output/results.json",
+          "kind": "direct",
+          "value": "0.07388575599039103",
+          "where": "summary_stats.random_agent.std_score"
+        },
+        "text": "0.074"
+      },
+      {
+        "line": 57,
+        "offset": 2323,
+        "outcome": "precision",
+        "report_excerpt": "Random & 0.056 (0.074) & 28.4 (5.49) \\\\",
+        "source": {
+          "file": "modal-python-20250204-152620/modal-output/results.json",
+          "kind": "direct",
+          "value": "28.35",
+          "where": "summary_stats.random_agent.mean_steps"
+        },
+        "text": "28.4"
+      },
+      {
+        "line": 57,
+        "offset": 2329,
+        "outcome": "precision",
+        "report_excerpt": "Random & 0.056 (0.074) & 28.4 (5.49) \\\\",
+        "source": {
+          "file": "modal-python-20250204-152620/modal-output/results.json",
+          "kind": "direct",
+          "value": "5.488852339059597",
+          "where": "summary_stats.random_agent.std_steps"
+        },
+        "text": "5.49"
+      },
+      {
+        "line": 63,
+        "offset": 2442,
+        "outcome": "exact",
+        "report_excerpt": "Bootstrap resampling analysis (10,000 resamples) revealed:",
+        "source": {
+          "file": "modal-python-20250204-152620/modal-output/results.json",
+          "kind": "direct",
+          "value": "10000",
+          "where": "summary_stats.statistical_tests.planning_vs_react.num_resamples"
+        },
+        "text": "10,000"
+      },
+      {
+        "line": 65,
+        "offset": 2547,
+        "outcome": "excluded",
+        "reason": "bound",
+        "report_excerpt": "\\item Planning vs. Random: Significant improvement ($p < 0.001$)",
+        "text": "0.001"
+      },
+      {
+        "line": 66,
+        "offset": 2617,
+        "outcome": "precision",
+        "report_excerpt": "\\item Planning vs. ReAct: No significant difference ($p = 0.930$)",
+        "source": {
+          "file": "modal-python-20250204-152620/modal-output/results.json",
+          "kind": "direct",
+          "value": "0.9304",
+          "where": "summary_stats.statistical_tests.planning_vs_react.p_value"
+        },
+        "text": "0.930"
+      },
+      {
+        "line": 86,
+        "offset": 3290,
+        "outcome": "precision",
+        "report_excerpt": "The results partially support our hypothesis. While the planning agent demonstrated clear superiority over random behavior, it did not outperform the simpler ReAct baseline. Notably, the ReAct agent achieved similar scores with fewer steps ",
+        "source": {
+          "file": "modal-python-20250204-152620/modal-output/results.json",
+          "kind": "direct",
+          "value": "14.35",
+          "where": "summary_stats.react_agent.mean_steps"
+        },
+        "text": "14.4"
+      },
+      {
+        "line": 86,
+        "offset": 3298,
+        "outcome": "exact",
+        "report_excerpt": "The results partially support our hypothesis. While the planning agent demonstrated clear superiority over random behavior, it did not outperform the simpler ReAct baseline. Notably, the ReAct agent achieved similar scores with fewer steps ",
+        "source": {
+          "file": "modal-python-20250204-152620/modal-output/results.json",
+          "kind": "direct",
+          "value": "23.6",
+          "where": "summary_stats.planning_agent.mean_steps"
+        },
+        "text": "23.6"
+      },
+      {
+        "line": 91,
+        "offset": 3418,
+        "outcome": "excluded",
+        "reason": "sample size (C3-N covers it)",
+        "report_excerpt": "\\item Small sample size (20 episodes) limits statistical power",
+        "text": "20"
+      }
+    ]
+  },
+  "c2": {
+    "action": {
+      "action_lines": [
+        228
+      ],
+      "applicable": true,
+      "located": [
+        "PlanningAgent"
+      ],
+      "reach_action": [
+        "PlanningAgent"
+      ]
+    },
+    "applicable": true,
+    "components": [
+      {
+        "called_in_code": true,
+        "identifiers": [
+          "TextWorldExpressEnv",
+          "textworld_express"
+        ],
+        "kind": "codeblock",
+        "name": "TextWorldExpress API Example",
+        "plan_source": "data/all-experiments.json#experiment_list[49].codeblock_names_to_use",
+        "status": "called in code; no runtime trace defined"
+      },
+      {
+        "called_in_code": null,
+        "identifiers": [],
+        "kind": "codeblock",
+        "name": "ReAct Agent Example",
+        "plan_source": "data/all-experiments.json#experiment_list[49].codeblock_names_to_use",
+        "status": "no identifiers defined"
+      },
+      {
+        "called_in_code": true,
+        "identifiers": [
+          "llm_response"
+        ],
+        "kind": "codeblock",
+        "name": "LLM example through proxy server",
+        "plan_source": "data/all-experiments.json#experiment_list[49].codeblock_names_to_use",
+        "status": "called in code; runtime trace present",
+        "trace": {
+          "present": true,
+          "receipt": "modal-python-20250204-152620/modal-output/llm-proxy/experiment-llm-usage.json: number_of_requests total 782",
+          "rule": "the LLM proxy usage file records at least one request"
+        }
+      },
+      {
+        "called_in_code": true,
+        "identifiers": [
+          "Logger"
+        ],
+        "kind": "codeblock",
+        "name": "Logger/Debugging",
+        "plan_source": "data/all-experiments.json#experiment_list[49].codeblock_names_to_use",
+        "status": "called in code; runtime trace present",
+        "trace": {
+          "present": true,
+          "receipt": "log.json holds 4916 messages",
+          "rule": "log.json holds at least one message"
+        }
+      },
+      {
+        "called_in_code": true,
+        "identifiers": [
+          "bootstrap_resampling"
+        ],
+        "kind": "codeblock",
+        "name": "Non-parametric Bootstrap Resampling",
+        "plan_source": "data/all-experiments.json#experiment_list[49].codeblock_names_to_use",
+        "status": "called in code; runtime trace present",
+        "trace": {
+          "present": true,
+          "receipt": "modal-python-20250204-152620/modal-output/results.json line 363: 'p_value'",
+          "rule": "results.json, stdout or log.json contains 'p_value' or 'num_resamples'"
+        }
+      },
+      {
+        "called_in_code": true,
+        "identifiers": [
+          "matplotlib",
+          "plt",
+          "pyplot",
+          "savefig"
+        ],
+        "kind": "codeblock",
+        "name": "MatPlotLib Line Plot",
+        "plan_source": "data/all-experiments.json#experiment_list[49].codeblock_names_to_use",
+        "status": "called in code; no runtime trace defined"
+      },
+      {
+        "kind": "idea",
+        "located": [
+          {
+            "kind": "class",
+            "line": 83,
+            "name": "PlanningAgent"
+          }
+        ],
+        "log_receipt": {
+          "excerpt": "Raw plan response: ```\n{\n    \"plan\": [\"Step 1: Check the cookbook in the kitchen for a recipe.\", \"Step 2: Gather the ingredients and follow the recipe to cook the meal.\", \"Step 3: Serve the meal and enjoy your delicious creation.\"]\n}\n```",
+          "file": "modal-python-20250204-152620/modal-output/log.json",
+          "key": "[9].message"
+        },
+        "log_templates": 12,
+        "name": "simple-planning-agent",
+        "plan_source": "data/all-experiments.json#experiment_list[49].original_idea.research_idea_name",
+        "status": "located; logs show it invoked",
+        "stems": [
+          "plann"
+        ]
+      },
+      {
+        "kind": "build",
+        "located": [
+          {
+            "kind": "class",
+            "line": 83,
+            "name": "PlanningAgent"
+          }
+        ],
+        "log_receipt": {
+          "excerpt": "Raw plan response: ```\n{\n    \"plan\": [\"Step 1: Check the cookbook in the kitchen for a recipe.\", \"Step 2: Gather the ingredients and follow the recipe to cook the meal.\", \"Step 3: Serve the meal and enjoy your delicious creation.\"]\n}\n```",
+          "file": "modal-python-20250204-152620/modal-output/log.json",
+          "key": "[9].message"
+        },
+        "log_templates": 12,
+        "name": "Simple Planning Agent",
+        "plan_source": "data/all-experiments.json#experiment_list[49].original_idea.research_idea_required_code_and_resources",
+        "status": "located; logs show it invoked",
+        "stems": [
+          "plann"
+        ]
+      }
+    ]
+  },
+  "c3": {
+    "applicable": true,
+    "baseline": [
+      {
+        "evidence": {
+          "excerpt": "called definition ReactAgent",
+          "file": "modal-python-20250204-152620/main.py",
+          "line": 155
+        },
+        "kind": "react",
+        "line": 16,
+        "phrase": "react and random baselines",
+        "status": "executed"
+      },
+      {
+        "evidence": {
+          "excerpt": "the random module feeds the action passed to the environment",
+          "file": "modal-python-20250204-152620/main.py",
+          "line": 228
+        },
+        "kind": "random",
+        "line": 16,
+        "phrase": "random baselines",
+        "status": "executed"
+      }
+    ],
+    "hardcoded": {
+      "applicable": true,
+      "r4_findings": 0
+    },
+    "n": [
+      {
+        "excerpt": "This paper presents a pilot study comparing a planning-based agent against ReAct and random baselines in the CookingWorld environment. We hypothesized that explicit planning would improve task performance compared to reactive or random appr",
+        "line": 16,
+        "status": "reconciles",
+        "unit": "episodes",
+        "value": 20,
+        "where": [
+          "len(raw_results.planning_agent)",
+          "len(raw_results.react_agent)",
+          "raw_results.react_agent[19].steps"
+        ]
+      },
+      {
+        "excerpt": "The pilot study consisted of 20 episodes (10 training, 10 development) with a maximum of 30 steps per episode. Each agent attempted identical scenarios using matched seeds for fair comparison.",
+        "line": 40,
+        "status": "reconciles",
+        "unit": "episodes",
+        "value": 20,
+        "where": [
+          "len(raw_results.planning_agent)",
+          "len(raw_results.react_agent)",
+          "raw_results.react_agent[19].steps"
+        ]
+      },
+      {
+        "excerpt": "\\item Small sample size (20 episodes) limits statistical power",
+        "line": 91,
+        "status": "reconciles",
+        "unit": "episodes",
+        "value": 20,
+        "where": [
+          "len(raw_results.planning_agent)",
+          "len(raw_results.react_agent)",
+          "raw_results.react_agent[19].steps"
+        ]
+      }
+    ],
+    "overlap": [
+      {
+        "eval": "raw_results.config.dev_seeds",
+        "status": "not compared (integer seeds index separate folds)",
+        "train": "raw_results.config.train_seeds"
+      }
+    ]
+  },
+  "experiment": "simpleplanningagentcopy5-20250204-151924",
+  "final_run": "modal-python-20250204-152620",
+  "flags": [],
+  "inputs": [
+    {
+      "path": "modal-python-20250204-152620/main.py",
+      "sha256": "cb86ab42d5135e696379d07a6379ceb65cadcea2cfe9db4909230069398d9f74"
+    },
+    {
+      "path": "modal-python-20250204-152620/modal-output/stdout.python.txt",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "modal-python-20250204-152620/modal-output/log.json",
+      "sha256": "48901e9d57a7f401d5dea348d183d3527d9f4c4ffb1b7099b86d26572c3af169"
+    },
+    {
+      "path": "modal-python-20250204-152620/modal-output/results.json",
+      "sha256": "7f10d5cc4126fb29e91d739f18368bbaa9a5bf642da9b7330f86847037881362"
+    },
+    {
+      "path": "modal-python-20250204-152620/modal-output/llm-proxy/experiment-llm-usage.json",
+      "sha256": "d5093ea89c67488a6663af48a0050d6426c1dc440a8dd2476db8e491459d539a"
+    },
+    {
+      "path": "report/report.tex",
+      "sha256": "709c12525619be6bb2bc41e94b4c7f16bc68b7b16d7be3a03735bb02de575e23"
+    },
+    {
+      "path": "codescientist/data/all-experiments.json",
+      "role": "plan",
+      "sha256": "46d196cded9bce26e613530c455d8e1d18f60094d0ccb7beef5e150a85be24a2"
+    },
+    {
+      "path": "codescientist/data/ideastore.json",
+      "role": "plan",
+      "sha256": "5298ccdd8cbbd66991f4e98a85ce9845fab27f1d4c8bb63ccb955d004f90872b"
+    }
+  ],
+  "plan": {
+    "idea": "simple-planning-agent",
+    "source": "data/all-experiments.json#experiment_list[49]"
+  },
+  "problems": [],
+  "reasons": [],
+  "report": {
+    "file": "report/report.tex",
+    "kind": "tex"
+  },
+  "rules_version": "codescientist-review-1.0",
+  "schema": 1,
+  "tool": "consilience-ai2 review codescientist",
+  "tool_version": "0.2.0",
+  "undecidable_reason": null,
+  "verdict": "no flag found"
+}

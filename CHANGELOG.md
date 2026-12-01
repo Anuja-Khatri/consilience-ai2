@@ -1,5 +1,21 @@
 # Changelog
 
+## [Unreleased] - 2026-12-01
+
+### Added
+- **The CodeScientist reviewer: `consilience-ai2 review codescientist <dir>`** (new
+  component `review`, rules `codescientist-review-1.0`). It checks each written report
+  against its own code, results files and logs. C1 reconciles every reported number with
+  the results files (exact, at stated precision, by a declared recomputation, not found,
+  contradicted). C2 checks the components named in the structured plans
+  (`data/all-experiments.json`, `data/ideastore.json`) against the code, the run's logs
+  and the data flow into the agent's actions. C3 reconciles sample sizes, named
+  baselines, train/evaluation overlap and hard-coded results (R4, reused). Kill-only
+  verdicts (`flag`, `no flag found`, `undecidable`), with a receipt for every flag.
+  Planted-defect tests, a preregistration committed before the raw-run pass, receipts
+  and results in [docs/codescientist-reviewer/](docs/codescientist-reviewer/REPORT.md).
+  `audit run` and its published results are unchanged.
+
 ## [0.2.0] - 2026-11-18
 
 A fix round on all three tools. Every v0.1 number keeps its value, n and metric id; v0.2

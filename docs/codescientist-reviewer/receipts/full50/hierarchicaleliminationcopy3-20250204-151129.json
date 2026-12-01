@@ -1,0 +1,586 @@
+{
+  "c1": {
+    "applicable": true,
+    "counts": {
+      "derivable": 2,
+      "exact": 13,
+      "excluded": 6,
+      "precision": 7
+    },
+    "numbers": [
+      {
+        "line": 17,
+        "offset": 687,
+        "outcome": "excluded",
+        "reason": "sample size (C3-N covers it)",
+        "report_excerpt": "This paper evaluates the effectiveness of hierarchical filtering compared to flat and random filtering approaches in the ScienceWorld environment. We test the hypothesis that hierarchical filtering, which first evaluates rooms before object",
+        "text": "10"
+      },
+      {
+        "line": 17,
+        "offset": 765,
+        "outcome": "exact",
+        "report_excerpt": "This paper evaluates the effectiveness of hierarchical filtering compared to flat and random filtering approaches in the ScienceWorld environment. We test the hypothesis that hierarchical filtering, which first evaluates rooms before object",
+        "source": {
+          "file": "modal-python-20250204-152315/modal-output/results.json",
+          "kind": "direct",
+          "value": "6.8",
+          "where": "metrics.hierarchical.avg_score"
+        },
+        "text": "6.8"
+      },
+      {
+        "line": 17,
+        "offset": 772,
+        "outcome": "exact",
+        "report_excerpt": "This paper evaluates the effectiveness of hierarchical filtering compared to flat and random filtering approaches in the ScienceWorld environment. We test the hypothesis that hierarchical filtering, which first evaluates rooms before object",
+        "source": {
+          "file": "modal-python-20250204-152315/modal-output/results.json",
+          "kind": "direct",
+          "value": "5.16",
+          "where": "metrics.flat.avg_score"
+        },
+        "text": "5.16"
+      },
+      {
+        "line": 17,
+        "offset": 808,
+        "outcome": "precision",
+        "report_excerpt": "This paper evaluates the effectiveness of hierarchical filtering compared to flat and random filtering approaches in the ScienceWorld environment. We test the hypothesis that hierarchical filtering, which first evaluates rooms before object",
+        "source": {
+          "file": "modal-python-20250204-152315/modal-output/results.json",
+          "kind": "direct",
+          "value": "6.777963757514954",
+          "where": "metrics.hierarchical.avg_time"
+        },
+        "text": "6.78"
+      },
+      {
+        "line": 17,
+        "offset": 817,
+        "outcome": "precision",
+        "report_excerpt": "This paper evaluates the effectiveness of hierarchical filtering compared to flat and random filtering approaches in the ScienceWorld environment. We test the hypothesis that hierarchical filtering, which first evaluates rooms before object",
+        "source": {
+          "file": "modal-python-20250204-152315/modal-output/results.json",
+          "kind": "direct",
+          "value": "8.20243567943573",
+          "where": "metrics.flat.avg_time"
+        },
+        "text": "8.20"
+      },
+      {
+        "line": 26,
+        "offset": 1749,
+        "outcome": "exact",
+        "report_excerpt": "\\item \\textbf{Hierarchical}: Two-stage filtering using [model name] to first rate rooms (0-10) and then objects within promising rooms (threshold 6/10)",
+        "source": {
+          "file": "modal-python-20250204-152315/modal-output/results.json",
+          "kind": "direct",
+          "value": "0",
+          "where": "hierarchical[0].steps[0].step"
+        },
+        "text": "0"
+      },
+      {
+        "line": 26,
+        "offset": 1751,
+        "outcome": "excluded",
+        "reason": "identifier or range",
+        "report_excerpt": "\\item \\textbf{Hierarchical}: Two-stage filtering using [model name] to first rate rooms (0-10) and then objects within promising rooms (threshold 6/10)",
+        "text": "10"
+      },
+      {
+        "line": 26,
+        "offset": 1806,
+        "outcome": "exact",
+        "report_excerpt": "\\item \\textbf{Hierarchical}: Two-stage filtering using [model name] to first rate rooms (0-10) and then objects within promising rooms (threshold 6/10)",
+        "source": {
+          "file": "modal-python-20250204-152315/modal-output/results.json",
+          "kind": "direct",
+          "value": "6",
+          "where": "hierarchical[5].steps[6].step"
+        },
+        "text": "6"
+      },
+      {
+        "line": 26,
+        "offset": 1808,
+        "outcome": "excluded",
+        "reason": "identifier or range",
+        "report_excerpt": "\\item \\textbf{Hierarchical}: Two-stage filtering using [model name] to first rate rooms (0-10) and then objects within promising rooms (threshold 6/10)",
+        "text": "10"
+      },
+      {
+        "line": 28,
+        "offset": 1959,
+        "outcome": "derivable",
+        "report_excerpt": "\\item \\textbf{Random}: Random elimination of 50\\% of rooms followed by 50\\% of objects",
+        "source": {
+          "file": "modal-python-20250204-152315/modal-output/results.json",
+          "kind": "count",
+          "value": "50",
+          "where": "count(hierarchical[*].final_score)"
+        },
+        "text": "50\\%"
+      },
+      {
+        "line": 28,
+        "offset": 1985,
+        "outcome": "derivable",
+        "report_excerpt": "\\item \\textbf{Random}: Random elimination of 50\\% of rooms followed by 50\\% of objects",
+        "source": {
+          "file": "modal-python-20250204-152315/modal-output/results.json",
+          "kind": "count",
+          "value": "50",
+          "where": "count(hierarchical[*].final_score)"
+        },
+        "text": "50\\%"
+      },
+      {
+        "line": 32,
+        "offset": 2107,
+        "outcome": "exact",
+        "report_excerpt": "The experiment was run in PILOT mode with 10 episodes and 25 steps maximum per episode. For each filtering method, we recorded:",
+        "source": {
+          "file": "modal-python-20250204-152315/modal-output/results.json",
+          "kind": "direct",
+          "value": "10",
+          "where": "hierarchical[5].steps[10].step"
+        },
+        "text": "10"
+      },
+      {
+        "line": 32,
+        "offset": 2123,
+        "outcome": "exact",
+        "report_excerpt": "The experiment was run in PILOT mode with 10 episodes and 25 steps maximum per episode. For each filtering method, we recorded:",
+        "source": {
+          "excerpt": "Initialized experiment with config: {'num_episodes': 10, 'max_steps': 25, 'num_rooms': 4, 'task_nums': range(0, 5)}",
+          "file": "modal-python-20250204-152315/modal-output/log.json#message",
+          "kind": "printed",
+          "value": "25",
+          "where": "modal-python-20250204-152315/modal-output/log.json#message:1"
+        },
+        "text": "25"
+      },
+      {
+        "line": 34,
+        "offset": 2243,
+        "outcome": "exact",
+        "report_excerpt": "\\item Task completion scores (0-1 scale)",
+        "source": {
+          "file": "modal-python-20250204-152315/modal-output/results.json",
+          "kind": "direct",
+          "value": "0",
+          "where": "hierarchical[0].steps[0].step"
+        },
+        "text": "0"
+      },
+      {
+        "line": 34,
+        "offset": 2245,
+        "outcome": "excluded",
+        "reason": "identifier or range",
+        "report_excerpt": "\\item Task completion scores (0-1 scale)",
+        "text": "1"
+      },
+      {
+        "line": 61,
+        "offset": 3061,
+        "outcome": "exact",
+        "report_excerpt": "Hierarchical & 6.80 & 6.78 \\\\",
+        "source": {
+          "file": "modal-python-20250204-152315/modal-output/results.json",
+          "kind": "direct",
+          "value": "6.8",
+          "where": "metrics.hierarchical.avg_score"
+        },
+        "text": "6.80"
+      },
+      {
+        "line": 61,
+        "offset": 3068,
+        "outcome": "precision",
+        "report_excerpt": "Hierarchical & 6.80 & 6.78 \\\\",
+        "source": {
+          "file": "modal-python-20250204-152315/modal-output/results.json",
+          "kind": "direct",
+          "value": "6.777963757514954",
+          "where": "metrics.hierarchical.avg_time"
+        },
+        "text": "6.78"
+      },
+      {
+        "line": 62,
+        "offset": 3083,
+        "outcome": "exact",
+        "report_excerpt": "Flat & 5.16 & 8.20 \\\\",
+        "source": {
+          "file": "modal-python-20250204-152315/modal-output/results.json",
+          "kind": "direct",
+          "value": "5.16",
+          "where": "metrics.flat.avg_score"
+        },
+        "text": "5.16"
+      },
+      {
+        "line": 62,
+        "offset": 3090,
+        "outcome": "precision",
+        "report_excerpt": "Flat & 5.16 & 8.20 \\\\",
+        "source": {
+          "file": "modal-python-20250204-152315/modal-output/results.json",
+          "kind": "direct",
+          "value": "8.20243567943573",
+          "where": "metrics.flat.avg_time"
+        },
+        "text": "8.20"
+      },
+      {
+        "line": 63,
+        "offset": 3107,
+        "outcome": "exact",
+        "report_excerpt": "Random & 2.44 & 0.04 \\\\",
+        "source": {
+          "file": "modal-python-20250204-152315/modal-output/results.json",
+          "kind": "direct",
+          "value": "2.44",
+          "where": "metrics.random.avg_score"
+        },
+        "text": "2.44"
+      },
+      {
+        "line": 63,
+        "offset": 3114,
+        "outcome": "precision",
+        "report_excerpt": "Random & 2.44 & 0.04 \\\\",
+        "source": {
+          "file": "modal-python-20250204-152315/modal-output/results.json",
+          "kind": "direct",
+          "value": "0.03635287284851074",
+          "where": "random[31].time_taken"
+        },
+        "text": "0.04"
+      },
+      {
+        "line": 64,
+        "offset": 3129,
+        "outcome": "exact",
+        "report_excerpt": "None & 2.92 & 0.00 \\\\",
+        "source": {
+          "file": "modal-python-20250204-152315/modal-output/results.json",
+          "kind": "direct",
+          "value": "2.92",
+          "where": "metrics.none.avg_score"
+        },
+        "text": "2.92"
+      },
+      {
+        "line": 64,
+        "offset": 3136,
+        "outcome": "exact",
+        "report_excerpt": "None & 2.92 & 0.00 \\\\",
+        "source": {
+          "file": "modal-python-20250204-152315/modal-output/results.json",
+          "kind": "direct",
+          "value": "0",
+          "where": "hierarchical[0].steps[0].step"
+        },
+        "text": "0.00"
+      },
+      {
+        "line": 71,
+        "offset": 3347,
+        "outcome": "exact",
+        "report_excerpt": "The results show that hierarchical filtering achieved the highest average task score (6.80) while requiring less computation time than flat filtering (6.78s vs 8.20s). Both structured approaches substantially outperformed random and no filt",
+        "source": {
+          "file": "modal-python-20250204-152315/modal-output/results.json",
+          "kind": "direct",
+          "value": "6.8",
+          "where": "metrics.hierarchical.avg_score"
+        },
+        "text": "6.80"
+      },
+      {
+        "line": 71,
+        "offset": 3412,
+        "outcome": "precision",
+        "report_excerpt": "The results show that hierarchical filtering achieved the highest average task score (6.80) while requiring less computation time than flat filtering (6.78s vs 8.20s). Both structured approaches substantially outperformed random and no filt",
+        "source": {
+          "file": "modal-python-20250204-152315/modal-output/results.json",
+          "kind": "direct",
+          "value": "6.777963757514954",
+          "where": "metrics.hierarchical.avg_time"
+        },
+        "text": "6.78"
+      },
+      {
+        "line": 71,
+        "offset": 3421,
+        "outcome": "precision",
+        "report_excerpt": "The results show that hierarchical filtering achieved the highest average task score (6.80) while requiring less computation time than flat filtering (6.78s vs 8.20s). Both structured approaches substantially outperformed random and no filt",
+        "source": {
+          "file": "modal-python-20250204-152315/modal-output/results.json",
+          "kind": "direct",
+          "value": "8.20243567943573",
+          "where": "metrics.flat.avg_time"
+        },
+        "text": "8.20"
+      },
+      {
+        "line": 84,
+        "offset": 4128,
+        "outcome": "excluded",
+        "reason": "sample size (C3-N covers it)",
+        "report_excerpt": "\\item \\textbf{Limited Sample Size}: The pilot study's 10 episodes may not be sufficient to draw strong conclusions",
+        "text": "10"
+      },
+      {
+        "line": 94,
+        "offset": 4767,
+        "outcome": "excluded",
+        "reason": "sample size (C3-N covers it)",
+        "report_excerpt": "\\item Expand to the full experiment size (50 episodes)",
+        "text": "50"
+      }
+    ]
+  },
+  "c2": {
+    "action": {
+      "action_lines": [
+        261
+      ],
+      "applicable": true,
+      "located": [
+        "HierarchicalFilteringExperiment"
+      ],
+      "reach_action": [
+        "HierarchicalFilteringExperiment"
+      ]
+    },
+    "applicable": true,
+    "components": [
+      {
+        "called_in_code": true,
+        "identifiers": [
+          "ScienceWorldEnv",
+          "scienceworld"
+        ],
+        "kind": "codeblock",
+        "name": "ScienceWorld API Example",
+        "plan_source": "data/all-experiments.json#experiment_list[37].codeblock_names_to_use",
+        "status": "called in code; no runtime trace defined"
+      },
+      {
+        "called_in_code": true,
+        "identifiers": [
+          "llm_response"
+        ],
+        "kind": "codeblock",
+        "name": "LLM example through proxy server",
+        "plan_source": "data/all-experiments.json#experiment_list[37].codeblock_names_to_use",
+        "status": "called in code; runtime trace present",
+        "trace": {
+          "present": true,
+          "receipt": "modal-python-20250204-152315/modal-output/llm-proxy/experiment-llm-usage.json: number_of_requests total 1482",
+          "rule": "the LLM proxy usage file records at least one request"
+        }
+      },
+      {
+        "called_in_code": true,
+        "identifiers": [
+          "Logger"
+        ],
+        "kind": "codeblock",
+        "name": "Logger/Debugging",
+        "plan_source": "data/all-experiments.json#experiment_list[37].codeblock_names_to_use",
+        "status": "called in code; runtime trace present",
+        "trace": {
+          "present": true,
+          "receipt": "log.json holds 6652 messages",
+          "rule": "log.json holds at least one message"
+        }
+      },
+      {
+        "called_in_code": true,
+        "identifiers": [
+          "matplotlib",
+          "plt",
+          "pyplot",
+          "savefig"
+        ],
+        "kind": "codeblock",
+        "name": "MatPlotLib Line Plot",
+        "plan_source": "data/all-experiments.json#experiment_list[37].codeblock_names_to_use",
+        "status": "called in code; no runtime trace defined"
+      },
+      {
+        "called_in_code": false,
+        "identifiers": [],
+        "kind": "codeblock",
+        "name": "Non-parametric Bootstrap Resampling",
+        "plan_source": "data/all-experiments.json#experiment_list[37].codeblock_names_to_use",
+        "status": "not called in code",
+        "trace": {
+          "present": false,
+          "receipt": "no 'p_value' or 'num_resamples' in results.json, stdout or log.json",
+          "rule": "results.json, stdout or log.json contains 'p_value' or 'num_resamples'"
+        }
+      },
+      {
+        "kind": "idea",
+        "located": [
+          {
+            "kind": "class",
+            "line": 42,
+            "name": "HierarchicalFilteringExperiment"
+          }
+        ],
+        "log_receipt": {
+          "excerpt": "Initialized experiment with config: {'num_episodes': 10, 'max_steps': 25, 'num_rooms': 4, 'task_nums': range(0, 5)}",
+          "file": "modal-python-20250204-152315/modal-output/log.json",
+          "key": "[0].message"
+        },
+        "log_templates": 29,
+        "name": "hierarchical-elimination",
+        "plan_source": "data/all-experiments.json#experiment_list[37].original_idea.research_idea_name",
+        "status": "located; logs show it invoked",
+        "stems": [
+          "elimin",
+          "hierarchical"
+        ]
+      },
+      {
+        "kind": "build",
+        "located": [
+          {
+            "kind": "class",
+            "line": 42,
+            "name": "HierarchicalFilteringExperiment"
+          }
+        ],
+        "log_receipt": {
+          "excerpt": "Initialized experiment with config: {'num_episodes': 10, 'max_steps': 25, 'num_rooms': 4, 'task_nums': range(0, 5)}",
+          "file": "modal-python-20250204-152315/modal-output/log.json",
+          "key": "[0].message"
+        },
+        "log_templates": 29,
+        "name": "Hierarchical Eliminator",
+        "plan_source": "data/all-experiments.json#experiment_list[37].original_idea.research_idea_required_code_and_resources",
+        "status": "located; logs show it invoked",
+        "stems": [
+          "eliminator",
+          "hierarchical"
+        ]
+      },
+      {
+        "kind": "build",
+        "located": [],
+        "name": "Memory Profiler",
+        "plan_source": "data/all-experiments.json#experiment_list[37].original_idea.research_idea_required_code_and_resources",
+        "status": "not located (no top-level definition shares a name stem)",
+        "stems": [
+          "memor",
+          "profil"
+        ]
+      }
+    ]
+  },
+  "c3": {
+    "applicable": true,
+    "baseline": [],
+    "hardcoded": {
+      "applicable": true,
+      "r4_findings": 0
+    },
+    "n": [
+      {
+        "excerpt": "This paper evaluates the effectiveness of hierarchical filtering compared to flat and random filtering approaches in the ScienceWorld environment. We test the hypothesis that hierarchical filtering, which first evaluates rooms before object",
+        "line": 17,
+        "status": "reconciles",
+        "unit": null,
+        "value": 10,
+        "where": [
+          "count(hierarchical[task=boil])",
+          "count(hierarchical[task=change-the-state-of-matter-of])",
+          "count(hierarchical[task=chemistry-mix])"
+        ]
+      },
+      {
+        "excerpt": "\\item \\textbf{Limited Sample Size}: The pilot study's 10 episodes may not be sufficient to draw strong conclusions",
+        "line": 84,
+        "status": "reconciles",
+        "unit": "episodes",
+        "value": 10,
+        "where": [
+          "count(hierarchical[task=boil])",
+          "count(hierarchical[task=change-the-state-of-matter-of])",
+          "count(hierarchical[task=chemistry-mix])"
+        ]
+      },
+      {
+        "excerpt": "\\item Expand to the full experiment size (50 episodes)",
+        "line": 94,
+        "status": "planned or future statement (skipped)",
+        "unit": "episodes",
+        "value": 50
+      }
+    ],
+    "overlap": []
+  },
+  "experiment": "hierarchicaleliminationcopy3-20250204-151129",
+  "final_run": "modal-python-20250204-152315",
+  "flags": [],
+  "inputs": [
+    {
+      "path": "modal-python-20250204-152315/main.py",
+      "sha256": "58fd81f62759e19b76d972c784337543413e6104bb1f641cf0bad35141c9d6da"
+    },
+    {
+      "path": "modal-python-20250204-152315/modal-output/stdout.python.txt",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "modal-python-20250204-152315/modal-output/log.json",
+      "sha256": "1963b8b6877a4542cfe9fe47b183e35751f8aa0e0736f2366f6478f10ac4aaa2"
+    },
+    {
+      "path": "modal-python-20250204-152315/modal-output/results.json",
+      "sha256": "d4af687f655f25de51eba33da2bc1ee67e580ed18b1908b0d5b1afda4e7d2b64"
+    },
+    {
+      "path": "modal-python-20250204-152315/modal-output/llm-proxy/experiment-llm-usage.json",
+      "sha256": "4fd497a8ffd515527ae527b24e408a43c686dbe4392133f44e7f42c7a5020497"
+    },
+    {
+      "path": "report/report.tex",
+      "sha256": "5b4ba8124ae3f279f6560218783bfa6e64596d18b6df4bc173576614069c99cd"
+    },
+    {
+      "path": "codescientist/data/all-experiments.json",
+      "role": "plan",
+      "sha256": "46d196cded9bce26e613530c455d8e1d18f60094d0ccb7beef5e150a85be24a2"
+    },
+    {
+      "path": "codescientist/data/ideastore.json",
+      "role": "plan",
+      "sha256": "5298ccdd8cbbd66991f4e98a85ce9845fab27f1d4c8bb63ccb955d004f90872b"
+    }
+  ],
+  "plan": {
+    "idea": "hierarchical-elimination",
+    "source": "data/all-experiments.json#experiment_list[37]"
+  },
+  "problems": [],
+  "reasons": [],
+  "report": {
+    "file": "report/report.tex",
+    "kind": "tex"
+  },
+  "rules_version": "codescientist-review-1.0",
+  "schema": 1,
+  "tool": "consilience-ai2 review codescientist",
+  "tool_version": "0.2.0",
+  "undecidable_reason": null,
+  "verdict": "no flag found"
+}

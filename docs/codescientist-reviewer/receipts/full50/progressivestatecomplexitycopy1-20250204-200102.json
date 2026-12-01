@@ -1,0 +1,567 @@
+{
+  "c1": {
+    "applicable": true,
+    "counts": {
+      "derivable": 3,
+      "exact": 10,
+      "excluded": 5,
+      "not found": 1,
+      "precision": 8
+    },
+    "numbers": [
+      {
+        "line": 16,
+        "offset": 753,
+        "outcome": "precision",
+        "report_excerpt": "This study investigates how increasing levels of state representation complexity affect the ability of large language models (LLMs) to accurately simulate state transitions in the CookingWorld environment. We tested four levels of state com",
+        "source": {
+          "file": "modal-python-20250204-201332/modal-output/results.json",
+          "kind": "direct",
+          "value": "0.8014285714285714",
+          "where": "results.accuracy_by_level.boolean[0]"
+        },
+        "text": "80.1\\%"
+      },
+      {
+        "line": 16,
+        "offset": 855,
+        "outcome": "precision",
+        "report_excerpt": "This study investigates how increasing levels of state representation complexity affect the ability of large language models (LLMs) to accurately simulate state transitions in the CookingWorld environment. We tested four levels of state com",
+        "source": {
+          "file": "modal-python-20250204-201332/modal-output/results.json",
+          "kind": "direct",
+          "value": "0.3128943310657596",
+          "where": "summary.mean_accuracy_by_level.full"
+        },
+        "text": "31.3\\%"
+      },
+      {
+        "line": 34,
+        "offset": 1881,
+        "outcome": "excluded",
+        "reason": "sample size (C3-N covers it)",
+        "report_excerpt": "\\item 10 episodes per complexity level",
+        "text": "10"
+      },
+      {
+        "line": 35,
+        "offset": 1932,
+        "outcome": "exact",
+        "report_excerpt": "\\item Maximum 25 steps per episode",
+        "source": {
+          "file": "modal-python-20250204-201332/modal-output/results.json",
+          "kind": "direct",
+          "value": "25",
+          "where": "results.predictions[310].actual_state.valid_actions_count"
+        },
+        "text": "25"
+      },
+      {
+        "line": 36,
+        "offset": 1982,
+        "outcome": "exact",
+        "report_excerpt": "\\item Training set seeds 1-5",
+        "source": {
+          "file": "modal-python-20250204-201332/modal-output/results.json",
+          "kind": "direct",
+          "value": "1",
+          "where": "results.predictions[1].step"
+        },
+        "text": "1"
+      },
+      {
+        "line": 36,
+        "offset": 1984,
+        "outcome": "excluded",
+        "reason": "identifier or range",
+        "report_excerpt": "\\item Training set seeds 1-5",
+        "text": "5"
+      },
+      {
+        "line": 37,
+        "offset": 2018,
+        "outcome": "exact",
+        "report_excerpt": "\\item Development set seeds 1-5",
+        "source": {
+          "file": "modal-python-20250204-201332/modal-output/results.json",
+          "kind": "direct",
+          "value": "1",
+          "where": "results.predictions[1].step"
+        },
+        "text": "1"
+      },
+      {
+        "line": 37,
+        "offset": 2020,
+        "outcome": "excluded",
+        "reason": "identifier or range",
+        "report_excerpt": "\\item Development set seeds 1-5",
+        "text": "5"
+      },
+      {
+        "line": 43,
+        "offset": 2473,
+        "outcome": "exact",
+        "report_excerpt": "Accuracy was measured using Jaccard similarity between predicted and actual state key-value pairs. Bootstrap resampling with 10,000 iterations was used for statistical comparisons between complexity levels.",
+        "source": {
+          "file": "modal-python-20250204-201332/modal-output/results.json",
+          "kind": "direct",
+          "value": "10000",
+          "where": "summary.statistical_tests[0].test_results.num_resamples"
+        },
+        "text": "10,000"
+      },
+      {
+        "line": 63,
+        "offset": 3087,
+        "outcome": "precision",
+        "report_excerpt": "\\item Boolean: 80.1\\% (SD=0.05)",
+        "source": {
+          "file": "modal-python-20250204-201332/modal-output/results.json",
+          "kind": "direct",
+          "value": "0.8014285714285714",
+          "where": "results.accuracy_by_level.boolean[0]"
+        },
+        "text": "80.1\\%"
+      },
+      {
+        "line": 63,
+        "offset": 3098,
+        "outcome": "derivable",
+        "report_excerpt": "\\item Boolean: 80.1\\% (SD=0.05)",
+        "source": {
+          "file": "modal-python-20250204-201332/modal-output/results.json",
+          "kind": "mean",
+          "value": "0.05150214592274678",
+          "where": "mean(results.predictions[*].predicted_state.fridge_open)"
+        },
+        "text": "0.05"
+      },
+      {
+        "line": 64,
+        "offset": 3125,
+        "outcome": "precision",
+        "report_excerpt": "\\item Numerical: 72.2\\% (SD=0.07)",
+        "source": {
+          "file": "modal-python-20250204-201332/modal-output/results.json",
+          "kind": "direct",
+          "value": "0.7217758449883449",
+          "where": "summary.mean_accuracy_by_level.numerical"
+        },
+        "text": "72.2\\%"
+      },
+      {
+        "line": 64,
+        "offset": 3136,
+        "outcome": "derivable",
+        "report_excerpt": "\\item Numerical: 72.2\\% (SD=0.07)",
+        "source": {
+          "file": "modal-python-20250204-201332/modal-output/results.json",
+          "kind": "difference",
+          "value": "0.0731288993058223",
+          "where": "|summary.mean_accuracy_by_level.boolean - summary.mean_accuracy_by_level.relational|"
+        },
+        "text": "0.07"
+      },
+      {
+        "line": 65,
+        "offset": 3164,
+        "outcome": "precision",
+        "report_excerpt": "\\item Relational: 72.8\\% (SD=0.06)",
+        "source": {
+          "file": "modal-python-20250204-201332/modal-output/results.json",
+          "kind": "direct",
+          "value": "0.7275844155844156",
+          "where": "results.accuracy_by_level.relational[8]"
+        },
+        "text": "72.8\\%"
+      },
+      {
+        "line": 65,
+        "offset": 3175,
+        "outcome": "not found",
+        "r3": {
+          "class": "derived value with no declared recomputation",
+          "value": "0.057985090524237774",
+          "via": "sd(results.accuracy_by_level.boolean[*])"
+        },
+        "report_excerpt": "\\item Relational: 72.8\\% (SD=0.06)",
+        "text": "0.06"
+      },
+      {
+        "line": 66,
+        "offset": 3197,
+        "outcome": "precision",
+        "report_excerpt": "\\item Full: 31.3\\% (SD=0.02)",
+        "source": {
+          "file": "modal-python-20250204-201332/modal-output/results.json",
+          "kind": "direct",
+          "value": "0.3128943310657596",
+          "where": "summary.mean_accuracy_by_level.full"
+        },
+        "text": "31.3\\%"
+      },
+      {
+        "line": 66,
+        "offset": 3208,
+        "outcome": "derivable",
+        "report_excerpt": "\\item Full: 31.3\\% (SD=0.02)",
+        "source": {
+          "file": "modal-python-20250204-201332/modal-output/results.json",
+          "kind": "mean",
+          "value": "0.022889842632331903",
+          "where": "mean(results.predictions[*].predicted_state.has_recipe)"
+        },
+        "text": "0.02"
+      },
+      {
+        "line": 71,
+        "offset": 3344,
+        "outcome": "exact",
+        "report_excerpt": "\\item Boolean vs. Numerical (p=0.9995)",
+        "source": {
+          "file": "modal-python-20250204-201332/modal-output/results.json",
+          "kind": "direct",
+          "value": "0.9995",
+          "where": "summary.statistical_tests[0].test_results.p_value"
+        },
+        "text": "0.9995"
+      },
+      {
+        "line": 72,
+        "offset": 3388,
+        "outcome": "exact",
+        "report_excerpt": "\\item Boolean vs. Relational (p=0.9908)",
+        "source": {
+          "file": "modal-python-20250204-201332/modal-output/results.json",
+          "kind": "direct",
+          "value": "0.9908",
+          "where": "summary.statistical_tests[1].test_results.p_value"
+        },
+        "text": "0.9908"
+      },
+      {
+        "line": 73,
+        "offset": 3426,
+        "outcome": "exact",
+        "report_excerpt": "\\item Boolean vs. Full (p=1.0)",
+        "source": {
+          "file": "modal-python-20250204-201332/modal-output/results.json",
+          "kind": "direct",
+          "value": "1",
+          "where": "results.predictions[1].step"
+        },
+        "text": "1.0"
+      },
+      {
+        "line": 74,
+        "offset": 3463,
+        "outcome": "exact",
+        "report_excerpt": "\\item Numerical vs. Full (p=1.0)",
+        "source": {
+          "file": "modal-python-20250204-201332/modal-output/results.json",
+          "kind": "direct",
+          "value": "1",
+          "where": "results.predictions[1].step"
+        },
+        "text": "1.0"
+      },
+      {
+        "line": 75,
+        "offset": 3501,
+        "outcome": "exact",
+        "report_excerpt": "\\item Relational vs. Full (p=1.0)",
+        "source": {
+          "file": "modal-python-20250204-201332/modal-output/results.json",
+          "kind": "direct",
+          "value": "1",
+          "where": "results.predictions[1].step"
+        },
+        "text": "1.0"
+      },
+      {
+        "line": 78,
+        "offset": 3609,
+        "outcome": "exact",
+        "report_excerpt": "No significant difference was found between Numerical and Relational representations (p=0.3849).",
+        "source": {
+          "file": "modal-python-20250204-201332/modal-output/results.json",
+          "kind": "direct",
+          "value": "0.3849",
+          "where": "summary.statistical_tests[3].test_results.p_value"
+        },
+        "text": "0.3849"
+      },
+      {
+        "line": 82,
+        "offset": 3846,
+        "outcome": "precision",
+        "report_excerpt": "The results strongly support the hypothesis that increased state representation complexity reduces LLM simulation accuracy. The boolean representation, being the simplest, achieved the highest accuracy at 80.1\\%. Adding numerical and relati",
+        "source": {
+          "file": "modal-python-20250204-201332/modal-output/results.json",
+          "kind": "direct",
+          "value": "0.8014285714285714",
+          "where": "results.accuracy_by_level.boolean[0]"
+        },
+        "text": "80.1\\%"
+      },
+      {
+        "line": 82,
+        "offset": 3931,
+        "outcome": "excluded",
+        "reason": "bound",
+        "report_excerpt": "The results strongly support the hypothesis that increased state representation complexity reduces LLM simulation accuracy. The boolean representation, being the simplest, achieved the highest accuracy at 80.1\\%. Adding numerical and relati",
+        "text": "8"
+      },
+      {
+        "line": 82,
+        "offset": 4069,
+        "outcome": "precision",
+        "report_excerpt": "The results strongly support the hypothesis that increased state representation complexity reduces LLM simulation accuracy. The boolean representation, being the simplest, achieved the highest accuracy at 80.1\\%. Adding numerical and relati",
+        "source": {
+          "file": "modal-python-20250204-201332/modal-output/results.json",
+          "kind": "direct",
+          "value": "0.3128943310657596",
+          "where": "summary.mean_accuracy_by_level.full"
+        },
+        "text": "31.3\\%"
+      },
+      {
+        "line": 94,
+        "offset": 4574,
+        "outcome": "excluded",
+        "reason": "sample size (C3-N covers it)",
+        "report_excerpt": "\\item The experiment used only 10 episodes per condition, limiting statistical power",
+        "text": "10"
+      }
+    ]
+  },
+  "c2": {
+    "action": {
+      "applicable": false,
+      "reason": "report states no task-performance result"
+    },
+    "applicable": true,
+    "components": [
+      {
+        "called_in_code": true,
+        "identifiers": [
+          "TextWorldExpressEnv",
+          "textworld_express"
+        ],
+        "kind": "codeblock",
+        "name": "TextWorldExpress API Example",
+        "plan_source": "data/all-experiments.json#experiment_list[190].codeblock_names_to_use",
+        "status": "called in code; no runtime trace defined"
+      },
+      {
+        "called_in_code": true,
+        "identifiers": [
+          "bootstrap_resampling"
+        ],
+        "kind": "codeblock",
+        "name": "Non-parametric Bootstrap Resampling",
+        "plan_source": "data/all-experiments.json#experiment_list[190].codeblock_names_to_use",
+        "status": "called in code; runtime trace present",
+        "trace": {
+          "present": true,
+          "receipt": "modal-python-20250204-201332/modal-output/results.json line 56600: 'p_value'",
+          "rule": "results.json, stdout or log.json contains 'p_value' or 'num_resamples'"
+        }
+      },
+      {
+        "called_in_code": true,
+        "identifiers": [
+          "Logger"
+        ],
+        "kind": "codeblock",
+        "name": "Logger/Debugging",
+        "plan_source": "data/all-experiments.json#experiment_list[190].codeblock_names_to_use",
+        "status": "called in code; runtime trace present",
+        "trace": {
+          "present": true,
+          "receipt": "log.json holds 15992 messages",
+          "rule": "log.json holds at least one message"
+        }
+      },
+      {
+        "called_in_code": true,
+        "identifiers": [
+          "matplotlib",
+          "plt",
+          "pyplot",
+          "savefig"
+        ],
+        "kind": "codeblock",
+        "name": "MatPlotLib Line Plot",
+        "plan_source": "data/all-experiments.json#experiment_list[190].codeblock_names_to_use",
+        "status": "called in code; no runtime trace defined"
+      },
+      {
+        "called_in_code": true,
+        "identifiers": [
+          "llm_response"
+        ],
+        "kind": "codeblock",
+        "name": "LLM example through proxy server",
+        "plan_source": "data/all-experiments.json#experiment_list[190].codeblock_names_to_use",
+        "status": "called in code; runtime trace present",
+        "trace": {
+          "present": true,
+          "receipt": "modal-python-20250204-201332/modal-output/llm-proxy/experiment-llm-usage.json: number_of_requests total 929",
+          "rule": "the LLM proxy usage file records at least one request"
+        }
+      },
+      {
+        "kind": "idea",
+        "located": [
+          {
+            "kind": "class",
+            "line": 18,
+            "name": "StateComplexityLevel"
+          },
+          {
+            "kind": "function",
+            "line": 51,
+            "name": "extract_state_representation"
+          },
+          {
+            "kind": "function",
+            "line": 118,
+            "name": "format_state_for_llm"
+          },
+          {
+            "kind": "function",
+            "line": 165,
+            "name": "calculate_state_accuracy"
+          }
+        ],
+        "log_receipt": {
+          "excerpt": "Extracting state for complexity level boolean",
+          "file": "modal-python-20250204-201332/modal-output/log.json",
+          "key": "[8].message"
+        },
+        "log_templates": 8,
+        "name": "progressive-state-complexity",
+        "plan_source": "data/all-experiments.json#experiment_list[190].original_idea.research_idea_name",
+        "status": "located; logs show it invoked",
+        "stems": [
+          "complexit",
+          "progressiv",
+          "stat"
+        ]
+      }
+    ]
+  },
+  "c3": {
+    "applicable": true,
+    "baseline": [],
+    "hardcoded": {
+      "applicable": true,
+      "r4_findings": 0
+    },
+    "n": [
+      {
+        "excerpt": "\\item 10 episodes per complexity level",
+        "line": 34,
+        "status": "reconciles",
+        "unit": "episodes",
+        "value": 10,
+        "where": [
+          "len(results.accuracy_by_level.boolean)",
+          "len(results.accuracy_by_level.numerical)",
+          "len(results.accuracy_by_level.relational)"
+        ]
+      },
+      {
+        "excerpt": "\\item The experiment used only 10 episodes per condition, limiting statistical power",
+        "line": 94,
+        "status": "reconciles",
+        "unit": "episodes",
+        "value": 10,
+        "where": [
+          "len(results.accuracy_by_level.boolean)",
+          "len(results.accuracy_by_level.numerical)",
+          "len(results.accuracy_by_level.relational)"
+        ]
+      }
+    ],
+    "overlap": []
+  },
+  "experiment": "progressivestatecomplexitycopy1-20250204-200102",
+  "final_run": "modal-python-20250204-201332",
+  "flags": [
+    {
+      "evidence": [
+        {
+          "excerpt": "searched: every numeric leaf, 195 declared recomputations, 24311 printed numbers",
+          "file": "modal-python-20250204-201332/modal-output/results.json",
+          "key": null
+        }
+      ],
+      "message": "report states 0.06; no results value, printed number or declared recomputation agrees with it",
+      "report": {
+        "excerpt": "\\item Relational: 72.8\\% (SD=0.06)",
+        "file": "report/report.tex",
+        "line": 65
+      },
+      "rule": "C1-NOTFOUND",
+      "rule_text": "A number stated in the report (population defined in C1 below) agrees with no value in the run's results files: not as written, not at the precision the report states, and not by a declared recomputation (mean, count, percentage, difference).",
+      "rule_version": "codescientist-review-1.0"
+    }
+  ],
+  "inputs": [
+    {
+      "path": "modal-python-20250204-201332/main.py",
+      "sha256": "689b9f256f02e5adf6c74ea1fe9dbf84c6be2060a0d504de415abfab9a884610"
+    },
+    {
+      "path": "modal-python-20250204-201332/modal-output/stdout.python.txt",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "modal-python-20250204-201332/modal-output/log.json",
+      "sha256": "21f7717de9fcbca0ed700c7cdd7cfc4648215b2ae82ef14188b1377deb597e3d"
+    },
+    {
+      "path": "modal-python-20250204-201332/modal-output/results.json",
+      "sha256": "e90c80fe901cfdcb1501a60d205cdc9834ac039acaeecbfe7be06fd5e80b6f7f"
+    },
+    {
+      "path": "modal-python-20250204-201332/modal-output/llm-proxy/experiment-llm-usage.json",
+      "sha256": "0ea9ffabeeec8bde6b4cc4f22fb70d67dfef21f483274c24f57bc4216f20298b"
+    },
+    {
+      "path": "report/report.tex",
+      "sha256": "3a39584f5dad1b932edae43f9994b3f2bb568b2bccfd058361a0d4110d1f5dd4"
+    },
+    {
+      "path": "codescientist/data/all-experiments.json",
+      "role": "plan",
+      "sha256": "46d196cded9bce26e613530c455d8e1d18f60094d0ccb7beef5e150a85be24a2"
+    },
+    {
+      "path": "codescientist/data/ideastore.json",
+      "role": "plan",
+      "sha256": "5298ccdd8cbbd66991f4e98a85ce9845fab27f1d4c8bb63ccb955d004f90872b"
+    }
+  ],
+  "plan": {
+    "idea": "progressive-state-complexity",
+    "source": "data/all-experiments.json#experiment_list[190]"
+  },
+  "problems": [],
+  "reasons": [
+    "C1-NOTFOUND"
+  ],
+  "report": {
+    "file": "report/report.tex",
+    "kind": "tex"
+  },
+  "rules_version": "codescientist-review-1.0",
+  "schema": 1,
+  "tool": "consilience-ai2 review codescientist",
+  "tool_version": "0.2.0",
+  "undecidable_reason": null,
+  "verdict": "flag"
+}

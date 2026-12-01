@@ -1,0 +1,687 @@
+{
+  "c1": {
+    "applicable": true,
+    "counts": {
+      "derivable": 3,
+      "exact": 13,
+      "excluded": 11,
+      "precision": 9
+    },
+    "numbers": [
+      {
+        "line": 16,
+        "offset": 526,
+        "outcome": "excluded",
+        "reason": "sample size (C3-N covers it)",
+        "report_excerpt": "This study investigates whether sequential dual-agent reflection improves performance on TextWorldExpress CookingWorld tasks compared to single-agent reflection. Using a pilot study with 10 episodes per condition, we compared single-agent r",
+        "text": "10"
+      },
+      {
+        "line": 16,
+        "offset": 769,
+        "outcome": "excluded",
+        "reason": "bound",
+        "report_excerpt": "This study investigates whether sequential dual-agent reflection improves performance on TextWorldExpress CookingWorld tasks compared to single-agent reflection. Using a pilot study with 10 episodes per condition, we compared single-agent r",
+        "text": "0.001"
+      },
+      {
+        "line": 16,
+        "offset": 859,
+        "outcome": "precision",
+        "report_excerpt": "This study investigates whether sequential dual-agent reflection improves performance on TextWorldExpress CookingWorld tasks compared to single-agent reflection. Using a pilot study with 10 episodes per condition, we compared single-agent r",
+        "source": {
+          "file": "modal-python-20250204-185130/modal-output/results.json",
+          "kind": "direct",
+          "value": "0.4264",
+          "where": "analysis.bootstrap_results.single_vs_dual.p_value"
+        },
+        "text": "0.426"
+      },
+      {
+        "line": 16,
+        "offset": 927,
+        "outcome": "exact",
+        "report_excerpt": "This study investigates whether sequential dual-agent reflection improves performance on TextWorldExpress CookingWorld tasks compared to single-agent reflection. Using a pilot study with 10 episodes per condition, we compared single-agent r",
+        "source": {
+          "file": "modal-python-20250204-185130/modal-output/results.json",
+          "kind": "direct",
+          "value": "0.96",
+          "where": "analysis.avg_reflection_quality.single_agent"
+        },
+        "text": "0.96"
+      },
+      {
+        "line": 16,
+        "offset": 932,
+        "outcome": "excluded",
+        "reason": "identifier or range",
+        "report_excerpt": "This study investigates whether sequential dual-agent reflection improves performance on TextWorldExpress CookingWorld tasks compared to single-agent reflection. Using a pilot study with 10 episodes per condition, we compared single-agent r",
+        "text": "1.0"
+      },
+      {
+        "line": 31,
+        "offset": 1892,
+        "outcome": "exact",
+        "report_excerpt": "The experiment used simplified CookingWorld settings (3 locations, 2 ingredients, 2 distractor items, no doors) and ran for 10 episodes with 25 steps maximum per episode.",
+        "source": {
+          "file": "modal-python-20250204-185130/modal-output/results.json",
+          "kind": "direct",
+          "value": "3",
+          "where": "raw_results.single_agent[3].episode_idx"
+        },
+        "text": "3"
+      },
+      {
+        "line": 31,
+        "offset": 1905,
+        "outcome": "exact",
+        "report_excerpt": "The experiment used simplified CookingWorld settings (3 locations, 2 ingredients, 2 distractor items, no doors) and ran for 10 episodes with 25 steps maximum per episode.",
+        "source": {
+          "file": "modal-python-20250204-185130/modal-output/results.json",
+          "kind": "direct",
+          "value": "2",
+          "where": "experiment_config.num_tasks"
+        },
+        "text": "2"
+      },
+      {
+        "line": 31,
+        "offset": 1920,
+        "outcome": "exact",
+        "report_excerpt": "The experiment used simplified CookingWorld settings (3 locations, 2 ingredients, 2 distractor items, no doors) and ran for 10 episodes with 25 steps maximum per episode.",
+        "source": {
+          "file": "modal-python-20250204-185130/modal-output/results.json",
+          "kind": "direct",
+          "value": "2",
+          "where": "experiment_config.num_tasks"
+        },
+        "text": "2"
+      },
+      {
+        "line": 31,
+        "offset": 1962,
+        "outcome": "exact",
+        "report_excerpt": "The experiment used simplified CookingWorld settings (3 locations, 2 ingredients, 2 distractor items, no doors) and ran for 10 episodes with 25 steps maximum per episode.",
+        "source": {
+          "file": "modal-python-20250204-185130/modal-output/results.json",
+          "kind": "direct",
+          "value": "10",
+          "where": "experiment_config.num_episodes"
+        },
+        "text": "10"
+      },
+      {
+        "line": 31,
+        "offset": 1979,
+        "outcome": "exact",
+        "report_excerpt": "The experiment used simplified CookingWorld settings (3 locations, 2 ingredients, 2 distractor items, no doors) and ran for 10 episodes with 25 steps maximum per episode.",
+        "source": {
+          "file": "modal-python-20250204-185130/modal-output/results.json",
+          "kind": "direct",
+          "value": "25",
+          "where": "experiment_config.max_steps_per_episode"
+        },
+        "text": "25"
+      },
+      {
+        "line": 39,
+        "offset": 2433,
+        "outcome": "exact",
+        "report_excerpt": "\\item Task performance score (0-1 scale)",
+        "source": {
+          "file": "modal-python-20250204-185130/modal-output/results.json",
+          "kind": "direct",
+          "value": "0",
+          "where": "raw_results.single_agent[0].episode_idx"
+        },
+        "text": "0"
+      },
+      {
+        "line": 39,
+        "offset": 2435,
+        "outcome": "excluded",
+        "reason": "identifier or range",
+        "report_excerpt": "\\item Task performance score (0-1 scale)",
+        "text": "1"
+      },
+      {
+        "line": 40,
+        "offset": 2496,
+        "outcome": "exact",
+        "report_excerpt": "\\item Reflection quality rating by [model name] (0-1 scale)",
+        "source": {
+          "file": "modal-python-20250204-185130/modal-output/results.json",
+          "kind": "direct",
+          "value": "0",
+          "where": "raw_results.single_agent[0].episode_idx"
+        },
+        "text": "0"
+      },
+      {
+        "line": 40,
+        "offset": 2498,
+        "outcome": "excluded",
+        "reason": "identifier or range",
+        "report_excerpt": "\\item Reflection quality rating by [model name] (0-1 scale)",
+        "text": "1"
+      },
+      {
+        "line": 43,
+        "offset": 2592,
+        "outcome": "exact",
+        "report_excerpt": "Statistical significance was assessed using bootstrap resampling with 10,000 resamples.",
+        "source": {
+          "file": "modal-python-20250204-185130/modal-output/results.json",
+          "kind": "direct",
+          "value": "10000",
+          "where": "analysis.bootstrap_results.single_vs_dual.num_resamples"
+        },
+        "text": "10,000"
+      },
+      {
+        "line": 54,
+        "offset": 2809,
+        "outcome": "precision",
+        "report_excerpt": "Mean Score & 0.204 & 0.223 & 0.027 \\\\",
+        "source": {
+          "file": "modal-python-20250204-185130/modal-output/results.json",
+          "kind": "direct",
+          "value": "0.20428571428571426",
+          "where": "analysis.bootstrap_results.single_vs_dual.mean_baseline"
+        },
+        "text": "0.204"
+      },
+      {
+        "line": 54,
+        "offset": 2817,
+        "outcome": "precision",
+        "report_excerpt": "Mean Score & 0.204 & 0.223 & 0.027 \\\\",
+        "source": {
+          "file": "modal-python-20250204-185130/modal-output/results.json",
+          "kind": "direct",
+          "value": "0.22261904761904758",
+          "where": "analysis.bootstrap_results.single_vs_dual.mean_experimental"
+        },
+        "text": "0.223"
+      },
+      {
+        "line": 54,
+        "offset": 2825,
+        "outcome": "precision",
+        "report_excerpt": "Mean Score & 0.204 & 0.223 & 0.027 \\\\",
+        "source": {
+          "file": "modal-python-20250204-185130/modal-output/results.json",
+          "kind": "direct",
+          "value": "0.026785714285714284",
+          "where": "analysis.bootstrap_results.single_vs_random.mean_baseline"
+        },
+        "text": "0.027"
+      },
+      {
+        "line": 55,
+        "offset": 2855,
+        "outcome": "exact",
+        "report_excerpt": "Reflection Quality & 0.960 & 0.960 & N/A \\\\",
+        "source": {
+          "file": "modal-python-20250204-185130/modal-output/results.json",
+          "kind": "direct",
+          "value": "0.96",
+          "where": "analysis.avg_reflection_quality.single_agent"
+        },
+        "text": "0.960"
+      },
+      {
+        "line": 55,
+        "offset": 2863,
+        "outcome": "exact",
+        "report_excerpt": "Reflection Quality & 0.960 & 0.960 & N/A \\\\",
+        "source": {
+          "file": "modal-python-20250204-185130/modal-output/results.json",
+          "kind": "direct",
+          "value": "0.96",
+          "where": "analysis.avg_reflection_quality.single_agent"
+        },
+        "text": "0.960"
+      },
+      {
+        "line": 68,
+        "offset": 3128,
+        "outcome": "derivable",
+        "report_excerpt": "Single vs Dual & 0.018 & 0.426 & No \\\\",
+        "source": {
+          "file": "modal-python-20250204-185130/modal-output/results.json",
+          "kind": "difference",
+          "value": "0.01833333333333332",
+          "where": "|analysis.bootstrap_results.single_vs_dual.mean_baseline - analysis.bootstrap_results.single_vs_dual.mean_experimental|"
+        },
+        "text": "0.018"
+      },
+      {
+        "line": 68,
+        "offset": 3136,
+        "outcome": "precision",
+        "report_excerpt": "Single vs Dual & 0.018 & 0.426 & No \\\\",
+        "source": {
+          "file": "modal-python-20250204-185130/modal-output/results.json",
+          "kind": "direct",
+          "value": "0.4264",
+          "where": "analysis.bootstrap_results.single_vs_dual.p_value"
+        },
+        "text": "0.426"
+      },
+      {
+        "line": 69,
+        "offset": 3169,
+        "outcome": "derivable",
+        "report_excerpt": "Single vs Random & 0.177 & 0.001 & Yes \\\\",
+        "source": {
+          "file": "modal-python-20250204-185130/modal-output/results.json",
+          "kind": "difference",
+          "value": "0.177499999999999976",
+          "where": "|analysis.bootstrap_results.single_vs_random.mean_baseline - analysis.bootstrap_results.single_vs_random.mean_experimental|"
+        },
+        "text": "0.177"
+      },
+      {
+        "line": 69,
+        "offset": 3177,
+        "outcome": "precision",
+        "report_excerpt": "Single vs Random & 0.177 & 0.001 & Yes \\\\",
+        "source": {
+          "file": "modal-python-20250204-185130/modal-output/results.json",
+          "kind": "direct",
+          "value": "0.0010000000000000009",
+          "where": "analysis.bootstrap_results.single_vs_random.p_value"
+        },
+        "text": "0.001"
+      },
+      {
+        "line": 70,
+        "offset": 3209,
+        "outcome": "derivable",
+        "report_excerpt": "Dual vs Random & 0.196 & <0.001 & Yes \\\\",
+        "source": {
+          "file": "modal-python-20250204-185130/modal-output/results.json",
+          "kind": "difference",
+          "value": "0.195833333333333296",
+          "where": "|analysis.bootstrap_results.dual_vs_random.mean_baseline - analysis.bootstrap_results.dual_vs_random.mean_experimental|"
+        },
+        "text": "0.196"
+      },
+      {
+        "line": 70,
+        "offset": 3218,
+        "outcome": "excluded",
+        "reason": "bound",
+        "report_excerpt": "Dual vs Random & 0.196 & <0.001 & Yes \\\\",
+        "text": "0.001"
+      },
+      {
+        "line": 76,
+        "offset": 3396,
+        "outcome": "excluded",
+        "reason": "bound",
+        "report_excerpt": "Both reflection conditions significantly outperformed the random baseline, with mean scores approximately 7-8 times higher. However, the difference between single-agent (M=0.204) and dual-agent reflection (M=0.223) was not statistically sig",
+        "text": "7"
+      },
+      {
+        "line": 76,
+        "offset": 3398,
+        "outcome": "excluded",
+        "reason": "identifier or range",
+        "report_excerpt": "Both reflection conditions significantly outperformed the random baseline, with mean scores approximately 7-8 times higher. However, the difference between single-agent (M=0.204) and dual-agent reflection (M=0.223) was not statistically sig",
+        "text": "8"
+      },
+      {
+        "line": 76,
+        "offset": 3462,
+        "outcome": "precision",
+        "report_excerpt": "Both reflection conditions significantly outperformed the random baseline, with mean scores approximately 7-8 times higher. However, the difference between single-agent (M=0.204) and dual-agent reflection (M=0.223) was not statistically sig",
+        "source": {
+          "file": "modal-python-20250204-185130/modal-output/results.json",
+          "kind": "direct",
+          "value": "0.20428571428571426",
+          "where": "analysis.bootstrap_results.single_vs_dual.mean_baseline"
+        },
+        "text": "0.204"
+      },
+      {
+        "line": 76,
+        "offset": 3498,
+        "outcome": "precision",
+        "report_excerpt": "Both reflection conditions significantly outperformed the random baseline, with mean scores approximately 7-8 times higher. However, the difference between single-agent (M=0.204) and dual-agent reflection (M=0.223) was not statistically sig",
+        "source": {
+          "file": "modal-python-20250204-185130/modal-output/results.json",
+          "kind": "direct",
+          "value": "0.22261904761904758",
+          "where": "analysis.bootstrap_results.single_vs_dual.mean_experimental"
+        },
+        "text": "0.223"
+      },
+      {
+        "line": 76,
+        "offset": 3542,
+        "outcome": "precision",
+        "report_excerpt": "Both reflection conditions significantly outperformed the random baseline, with mean scores approximately 7-8 times higher. However, the difference between single-agent (M=0.204) and dual-agent reflection (M=0.223) was not statistically sig",
+        "source": {
+          "file": "modal-python-20250204-185130/modal-output/results.json",
+          "kind": "direct",
+          "value": "0.4264",
+          "where": "analysis.bootstrap_results.single_vs_dual.p_value"
+        },
+        "text": "0.426"
+      },
+      {
+        "line": 78,
+        "offset": 3626,
+        "outcome": "exact",
+        "report_excerpt": "Reflection quality was consistently high and identical between conditions (0.96/1.0), suggesting both approaches generated similarly insightful reflections.",
+        "source": {
+          "file": "modal-python-20250204-185130/modal-output/results.json",
+          "kind": "direct",
+          "value": "0.96",
+          "where": "analysis.avg_reflection_quality.single_agent"
+        },
+        "text": "0.96"
+      },
+      {
+        "line": 78,
+        "offset": 3631,
+        "outcome": "excluded",
+        "reason": "identifier or range",
+        "report_excerpt": "Reflection quality was consistently high and identical between conditions (0.96/1.0), suggesting both approaches generated similarly insightful reflections.",
+        "text": "1.0"
+      },
+      {
+        "line": 87,
+        "offset": 4162,
+        "outcome": "excluded",
+        "reason": "sample size (C3-N covers it)",
+        "report_excerpt": "\\item Small sample size (10 episodes per condition)",
+        "text": "10"
+      },
+      {
+        "line": 90,
+        "offset": 4297,
+        "outcome": "exact",
+        "report_excerpt": "\\item Short episode length (25 steps maximum)",
+        "source": {
+          "file": "modal-python-20250204-185130/modal-output/results.json",
+          "kind": "direct",
+          "value": "25",
+          "where": "experiment_config.max_steps_per_episode"
+        },
+        "text": "25"
+      },
+      {
+        "line": 95,
+        "offset": 4641,
+        "outcome": "excluded",
+        "reason": "sample size (C3-N covers it)",
+        "report_excerpt": "The experiment was implemented largely as specified, with appropriate error handling, logging, and statistical analysis. However, it stopped at the pilot phase rather than proceeding to the full experiment (50 episodes), which limits the st",
+        "text": "50"
+      }
+    ]
+  },
+  "c2": {
+    "action": {
+      "action_lines": [
+        485
+      ],
+      "applicable": true,
+      "located": [
+        "ReflectionAgent",
+        "evaluate_reflection_quality"
+      ],
+      "reach_action": [
+        "ReflectionAgent"
+      ]
+    },
+    "applicable": true,
+    "components": [
+      {
+        "called_in_code": true,
+        "identifiers": [
+          "Logger"
+        ],
+        "kind": "codeblock",
+        "name": "Logger/Debugging",
+        "plan_source": "data/all-experiments.json#experiment_list[119].codeblock_names_to_use",
+        "status": "called in code; runtime trace present",
+        "trace": {
+          "present": true,
+          "receipt": "log.json holds 3962 messages",
+          "rule": "log.json holds at least one message"
+        }
+      },
+      {
+        "called_in_code": true,
+        "identifiers": [
+          "llm_response"
+        ],
+        "kind": "codeblock",
+        "name": "LLM example through proxy server",
+        "plan_source": "data/all-experiments.json#experiment_list[119].codeblock_names_to_use",
+        "status": "called in code; runtime trace present",
+        "trace": {
+          "present": true,
+          "receipt": "modal-python-20250204-185130/modal-output/llm-proxy/experiment-llm-usage.json: number_of_requests total 50",
+          "rule": "the LLM proxy usage file records at least one request"
+        }
+      },
+      {
+        "called_in_code": true,
+        "identifiers": [
+          "TextWorldExpressEnv",
+          "textworld_express"
+        ],
+        "kind": "codeblock",
+        "name": "TextWorldExpress API Example",
+        "plan_source": "data/all-experiments.json#experiment_list[119].codeblock_names_to_use",
+        "status": "called in code; no runtime trace defined"
+      },
+      {
+        "called_in_code": true,
+        "identifiers": [
+          "bootstrap_resampling"
+        ],
+        "kind": "codeblock",
+        "name": "Non-parametric Bootstrap Resampling",
+        "plan_source": "data/all-experiments.json#experiment_list[119].codeblock_names_to_use",
+        "status": "called in code; runtime trace present",
+        "trace": {
+          "present": true,
+          "receipt": "modal-python-20250204-185130/modal-output/results.json line 850: 'p_value'",
+          "rule": "results.json, stdout or log.json contains 'p_value' or 'num_resamples'"
+        }
+      },
+      {
+        "kind": "idea",
+        "located": [
+          {
+            "kind": "class",
+            "line": 205,
+            "name": "ReflectionAgent"
+          },
+          {
+            "kind": "function",
+            "line": 575,
+            "name": "evaluate_reflection_quality"
+          }
+        ],
+        "log_receipt": {
+          "excerpt": "Valid actions: ['examine kitchen cupboard', 'open cutlery drawer', 'examine dishwasher', 'look around', 'open kitchen cupboard', 'open dishwasher', 'take cookbook', 'open trash can', 'examine dining chair', 'examine trash can', 'read cookbo",
+          "file": "modal-python-20250204-185130/modal-output/log.json",
+          "key": "[3].message"
+        },
+        "log_templates": 19,
+        "name": "simple-dual-reflection",
+        "plan_source": "data/all-experiments.json#experiment_list[119].original_idea.research_idea_name",
+        "status": "located; logs show it invoked",
+        "stems": [
+          "dual",
+          "reflection"
+        ]
+      },
+      {
+        "kind": "build",
+        "located": [],
+        "name": "Sequential reflector",
+        "plan_source": "data/all-experiments.json#experiment_list[119].original_idea.research_idea_required_code_and_resources",
+        "status": "not located (no top-level definition shares a name stem)",
+        "stems": [
+          "reflector",
+          "sequential"
+        ]
+      },
+      {
+        "kind": "build",
+        "located": [
+          {
+            "kind": "class",
+            "line": 205,
+            "name": "ReflectionAgent"
+          },
+          {
+            "kind": "function",
+            "line": 575,
+            "name": "evaluate_reflection_quality"
+          }
+        ],
+        "log_receipt": {
+          "excerpt": "Valid actions: ['examine kitchen cupboard', 'open cutlery drawer', 'examine dishwasher', 'look around', 'open kitchen cupboard', 'open dishwasher', 'take cookbook', 'open trash can', 'examine dining chair', 'examine trash can', 'read cookbo",
+          "file": "modal-python-20250204-185130/modal-output/log.json",
+          "key": "[3].message"
+        },
+        "log_templates": 19,
+        "name": "Reflection prompts",
+        "plan_source": "data/all-experiments.json#experiment_list[119].original_idea.research_idea_required_code_and_resources",
+        "status": "located; logs show it invoked",
+        "stems": [
+          "prompt",
+          "reflection"
+        ]
+      },
+      {
+        "kind": "build",
+        "located": [],
+        "name": "Performance calculator",
+        "plan_source": "data/all-experiments.json#experiment_list[119].original_idea.research_idea_required_code_and_resources",
+        "status": "not located (no top-level definition shares a name stem)",
+        "stems": [
+          "calculator",
+          "performanc"
+        ]
+      }
+    ]
+  },
+  "c3": {
+    "applicable": true,
+    "baseline": [
+      {
+        "evidence": {
+          "excerpt": "the random module feeds the action passed to the environment",
+          "file": "modal-python-20250204-185130/main.py",
+          "line": 485
+        },
+        "kind": "random",
+        "line": 16,
+        "phrase": "random baseline",
+        "status": "executed"
+      }
+    ],
+    "hardcoded": {
+      "applicable": true,
+      "r4_findings": 0
+    },
+    "n": [
+      {
+        "excerpt": "This study investigates whether sequential dual-agent reflection improves performance on TextWorldExpress CookingWorld tasks compared to single-agent reflection. Using a pilot study with 10 episodes per condition, we compared single-agent r",
+        "line": 16,
+        "status": "reconciles",
+        "unit": "episodes",
+        "value": 10,
+        "where": [
+          "len(raw_results.single_agent)",
+          "len(raw_results.dual_agent)",
+          "len(raw_results.random_agent)"
+        ]
+      },
+      {
+        "excerpt": "\\item Small sample size (10 episodes per condition)",
+        "line": 87,
+        "status": "reconciles",
+        "unit": "episodes",
+        "value": 10,
+        "where": [
+          "len(raw_results.single_agent)",
+          "len(raw_results.dual_agent)",
+          "len(raw_results.random_agent)"
+        ]
+      },
+      {
+        "excerpt": "The experiment was implemented largely as specified, with appropriate error handling, logging, and statistical analysis. However, it stopped at the pilot phase rather than proceeding to the full experiment (50 episodes), which limits the st",
+        "line": 95,
+        "status": "planned or future statement (skipped)",
+        "unit": "episodes",
+        "value": 50
+      }
+    ],
+    "overlap": []
+  },
+  "experiment": "simpledualreflectioncopy5-20250204-174807",
+  "final_run": "modal-python-20250204-185130",
+  "flags": [],
+  "inputs": [
+    {
+      "path": "modal-python-20250204-185130/main.py",
+      "sha256": "6999b7bda6302e233f50c5ccadbc29baa5138e497778704360a6cc790dec75d9"
+    },
+    {
+      "path": "modal-python-20250204-185130/modal-output/stdout.python.txt",
+      "sha256": "55ece14f7cc460f758cb72093b226ba83ccebcd3e8b6325ca130a66f6b64f4d0"
+    },
+    {
+      "path": "modal-python-20250204-185130/modal-output/log.json",
+      "sha256": "6387e2c79038bc328f531fa5d83f9f1df22045b006ce59a114bab8703b40177d"
+    },
+    {
+      "path": "modal-python-20250204-185130/modal-output/results.json",
+      "sha256": "31f169e309dae0fc10bb33dec4e19d36cc537b9c416fd3fb4cd725ffd858b17a"
+    },
+    {
+      "path": "modal-python-20250204-185130/modal-output/llm-proxy/experiment-llm-usage.json",
+      "sha256": "ac25ab0aa21ae96643a740175d1a9f693aeef51a3a0536c90f6af93070c5923e"
+    },
+    {
+      "path": "report/report.tex",
+      "sha256": "d470fa03abfdd04e955353c7f3b40f0ed769bb608c6fbc8ed5f69deb96c041b8"
+    },
+    {
+      "path": "codescientist/data/all-experiments.json",
+      "role": "plan",
+      "sha256": "46d196cded9bce26e613530c455d8e1d18f60094d0ccb7beef5e150a85be24a2"
+    },
+    {
+      "path": "codescientist/data/ideastore.json",
+      "role": "plan",
+      "sha256": "5298ccdd8cbbd66991f4e98a85ce9845fab27f1d4c8bb63ccb955d004f90872b"
+    }
+  ],
+  "plan": {
+    "idea": "simple-dual-reflection",
+    "source": "data/all-experiments.json#experiment_list[119]"
+  },
+  "problems": [],
+  "reasons": [],
+  "report": {
+    "file": "report/report.tex",
+    "kind": "tex"
+  },
+  "rules_version": "codescientist-review-1.0",
+  "schema": 1,
+  "tool": "consilience-ai2 review codescientist",
+  "tool_version": "0.2.0",
+  "undecidable_reason": null,
+  "verdict": "no flag found"
+}

@@ -1,0 +1,554 @@
+{
+  "c1": {
+    "applicable": true,
+    "counts": {
+      "derivable": 1,
+      "exact": 12,
+      "excluded": 5,
+      "precision": 4
+    },
+    "numbers": [
+      {
+        "line": 16,
+        "offset": 600,
+        "outcome": "excluded",
+        "reason": "sample size (C3-N covers it)",
+        "report_excerpt": "This paper evaluates whether graph-based state tracking improves the performance of ReAct agents in text-based cooking environments. We implemented and compared two conditions: a baseline ReAct agent and an experimental version augmented wi",
+        "text": "10"
+      },
+      {
+        "line": 16,
+        "offset": 696,
+        "outcome": "precision",
+        "report_excerpt": "This paper evaluates whether graph-based state tracking improves the performance of ReAct agents in text-based cooking environments. We implemented and compared two conditions: a baseline ReAct agent and an experimental version augmented wi",
+        "source": {
+          "file": "modal-python-20250204-171932/modal-output/results.json",
+          "kind": "direct",
+          "value": "0.31100000000000005",
+          "where": "bootstrap_results.p_value"
+        },
+        "text": "0.311"
+      },
+      {
+        "line": 16,
+        "offset": 771,
+        "outcome": "exact",
+        "report_excerpt": "This paper evaluates whether graph-based state tracking improves the performance of ReAct agents in text-based cooking environments. We implemented and compared two conditions: a baseline ReAct agent and an experimental version augmented wi",
+        "source": {
+          "file": "modal-python-20250204-171932/modal-output/results.json",
+          "kind": "direct",
+          "value": "10",
+          "where": "num_episodes"
+        },
+        "text": "10\\%"
+      },
+      {
+        "line": 24,
+        "offset": 1406,
+        "outcome": "exact",
+        "report_excerpt": "We used TextWorldExpress CookingWorld with default parameters except: numLocations=3, numDistractorItems=2, includeDoors=0. The task involved preparing meals according to recipes, requiring multi-step reasoning and action sequences.",
+        "source": {
+          "file": "modal-python-20250204-171932/modal-output/results.json",
+          "kind": "direct",
+          "value": "3",
+          "where": "raw_results[2].seed"
+        },
+        "text": "3"
+      },
+      {
+        "line": 24,
+        "offset": 1428,
+        "outcome": "exact",
+        "report_excerpt": "We used TextWorldExpress CookingWorld with default parameters except: numLocations=3, numDistractorItems=2, includeDoors=0. The task involved preparing meals according to recipes, requiring multi-step reasoning and action sequences.",
+        "source": {
+          "file": "modal-python-20250204-171932/modal-output/results.json",
+          "kind": "direct",
+          "value": "2",
+          "where": "raw_results[1].seed"
+        },
+        "text": "2"
+      },
+      {
+        "line": 24,
+        "offset": 1444,
+        "outcome": "exact",
+        "report_excerpt": "We used TextWorldExpress CookingWorld with default parameters except: numLocations=3, numDistractorItems=2, includeDoors=0. The task involved preparing meals according to recipes, requiring multi-step reasoning and action sequences.",
+        "source": {
+          "file": "modal-python-20250204-171932/modal-output/results.json",
+          "kind": "direct",
+          "value": "0.0",
+          "where": "raw_results[3].baseline_score"
+        },
+        "text": "0"
+      },
+      {
+        "line": 39,
+        "offset": 2069,
+        "outcome": "excluded",
+        "reason": "sample size (C3-N covers it)",
+        "report_excerpt": "The experiment was run in PILOT mode with 10 episodes per condition using seeds 1-10. Each episode was limited to 50 steps. The graph tracking condition saved state snapshots throughout episodes.",
+        "text": "10"
+      },
+      {
+        "line": 39,
+        "offset": 2107,
+        "outcome": "exact",
+        "report_excerpt": "The experiment was run in PILOT mode with 10 episodes per condition using seeds 1-10. Each episode was limited to 50 steps. The graph tracking condition saved state snapshots throughout episodes.",
+        "source": {
+          "file": "modal-python-20250204-171932/modal-output/results.json",
+          "kind": "direct",
+          "value": "1",
+          "where": "raw_results[0].seed"
+        },
+        "text": "1"
+      },
+      {
+        "line": 39,
+        "offset": 2109,
+        "outcome": "excluded",
+        "reason": "identifier or range",
+        "report_excerpt": "The experiment was run in PILOT mode with 10 episodes per condition using seeds 1-10. Each episode was limited to 50 steps. The graph tracking condition saved state snapshots throughout episodes.",
+        "text": "10"
+      },
+      {
+        "line": 39,
+        "offset": 2141,
+        "outcome": "exact",
+        "report_excerpt": "The experiment was run in PILOT mode with 10 episodes per condition using seeds 1-10. Each episode was limited to 50 steps. The graph tracking condition saved state snapshots throughout episodes.",
+        "source": {
+          "file": "modal-python-20250204-171932/modal-output/results.json",
+          "kind": "direct",
+          "value": "50",
+          "where": "raw_results[2].experimental_steps"
+        },
+        "text": "50"
+      },
+      {
+        "line": 50,
+        "offset": 2413,
+        "outcome": "precision",
+        "report_excerpt": "Mean Score & 0.272 & 0.302 \\\\",
+        "source": {
+          "file": "modal-python-20250204-171932/modal-output/results.json",
+          "kind": "direct",
+          "value": "0.27190476190476187",
+          "where": "mean_baseline_score"
+        },
+        "text": "0.272"
+      },
+      {
+        "line": 50,
+        "offset": 2421,
+        "outcome": "precision",
+        "report_excerpt": "Mean Score & 0.272 & 0.302 \\\\",
+        "source": {
+          "file": "modal-python-20250204-171932/modal-output/results.json",
+          "kind": "direct",
+          "value": "0.30174603174603176",
+          "where": "mean_experimental_score"
+        },
+        "text": "0.302"
+      },
+      {
+        "line": 51,
+        "offset": 2445,
+        "outcome": "exact",
+        "report_excerpt": "Success Rate & 10\\% & 10\\% \\\\",
+        "source": {
+          "file": "modal-python-20250204-171932/modal-output/results.json",
+          "kind": "direct",
+          "value": "10",
+          "where": "num_episodes"
+        },
+        "text": "10\\%"
+      },
+      {
+        "line": 51,
+        "offset": 2452,
+        "outcome": "exact",
+        "report_excerpt": "Success Rate & 10\\% & 10\\% \\\\",
+        "source": {
+          "file": "modal-python-20250204-171932/modal-output/results.json",
+          "kind": "direct",
+          "value": "10",
+          "where": "num_episodes"
+        },
+        "text": "10\\%"
+      },
+      {
+        "line": 52,
+        "offset": 2473,
+        "outcome": "exact",
+        "report_excerpt": "Mean Steps & 22.3 & 28.5 \\\\",
+        "source": {
+          "file": "modal-python-20250204-171932/modal-output/results.json",
+          "kind": "direct",
+          "value": "22.3",
+          "where": "mean_baseline_steps"
+        },
+        "text": "22.3"
+      },
+      {
+        "line": 52,
+        "offset": 2480,
+        "outcome": "exact",
+        "report_excerpt": "Mean Steps & 22.3 & 28.5 \\\\",
+        "source": {
+          "file": "modal-python-20250204-171932/modal-output/results.json",
+          "kind": "direct",
+          "value": "28.5",
+          "where": "mean_experimental_steps"
+        },
+        "text": "28.5"
+      },
+      {
+        "line": 58,
+        "offset": 2578,
+        "outcome": "exact",
+        "report_excerpt": "Bootstrap resampling analysis (10,000 resamples) showed no significant difference between conditions (p=0.311). Both conditions achieved identical success rates of 10\\% (defined as score > 0.5). The graph tracking condition took on average ",
+        "source": {
+          "file": "modal-python-20250204-171932/modal-output/results.json",
+          "kind": "direct",
+          "value": "10000",
+          "where": "bootstrap_results.num_resamples"
+        },
+        "text": "10,000"
+      },
+      {
+        "line": 58,
+        "offset": 2651,
+        "outcome": "precision",
+        "report_excerpt": "Bootstrap resampling analysis (10,000 resamples) showed no significant difference between conditions (p=0.311). Both conditions achieved identical success rates of 10\\% (defined as score > 0.5). The graph tracking condition took on average ",
+        "source": {
+          "file": "modal-python-20250204-171932/modal-output/results.json",
+          "kind": "direct",
+          "value": "0.31100000000000005",
+          "where": "bootstrap_results.p_value"
+        },
+        "text": "0.311"
+      },
+      {
+        "line": 58,
+        "offset": 2711,
+        "outcome": "exact",
+        "report_excerpt": "Bootstrap resampling analysis (10,000 resamples) showed no significant difference between conditions (p=0.311). Both conditions achieved identical success rates of 10\\% (defined as score > 0.5). The graph tracking condition took on average ",
+        "source": {
+          "file": "modal-python-20250204-171932/modal-output/results.json",
+          "kind": "direct",
+          "value": "10",
+          "where": "num_episodes"
+        },
+        "text": "10\\%"
+      },
+      {
+        "line": 58,
+        "offset": 2736,
+        "outcome": "excluded",
+        "reason": "bound",
+        "report_excerpt": "Bootstrap resampling analysis (10,000 resamples) showed no significant difference between conditions (p=0.311). Both conditions achieved identical success rates of 10\\% (defined as score > 0.5). The graph tracking condition took on average ",
+        "text": "0.5"
+      },
+      {
+        "line": 58,
+        "offset": 2787,
+        "outcome": "derivable",
+        "report_excerpt": "Bootstrap resampling analysis (10,000 resamples) showed no significant difference between conditions (p=0.311). Both conditions achieved identical success rates of 10\\% (defined as score > 0.5). The graph tracking condition took on average ",
+        "source": {
+          "file": "modal-python-20250204-171932/modal-output/results.json",
+          "kind": "difference",
+          "value": "6.2",
+          "where": "|mean_baseline_steps - mean_experimental_steps|"
+        },
+        "text": "6.2"
+      },
+      {
+        "line": 82,
+        "offset": 3829,
+        "outcome": "excluded",
+        "reason": "sample size (C3-N covers it)",
+        "report_excerpt": "\\item Small sample size (10 episodes per condition)",
+        "text": "10"
+      }
+    ]
+  },
+  "c2": {
+    "action": {
+      "action_lines": [
+        288
+      ],
+      "applicable": true,
+      "located": [
+        "GraphTracker"
+      ],
+      "reach_action": [
+        "GraphTracker"
+      ]
+    },
+    "applicable": true,
+    "components": [
+      {
+        "called_in_code": true,
+        "identifiers": [
+          "run_dot_graphviz"
+        ],
+        "kind": "codeblock",
+        "name": "DOT Graphviz Graph",
+        "plan_source": "data/all-experiments.json#experiment_list[96].codeblock_names_to_use",
+        "status": "called in code; runtime trace present",
+        "trace": {
+          "present": true,
+          "receipt": "to_save/ holds 6 .dot files",
+          "rule": "to_save/ holds at least one .dot file"
+        }
+      },
+      {
+        "called_in_code": true,
+        "identifiers": [
+          "TextWorldExpressEnv",
+          "textworld_express"
+        ],
+        "kind": "codeblock",
+        "name": "TextWorldExpress API Example",
+        "plan_source": "data/all-experiments.json#experiment_list[96].codeblock_names_to_use",
+        "status": "called in code; no runtime trace defined"
+      },
+      {
+        "called_in_code": null,
+        "identifiers": [],
+        "kind": "codeblock",
+        "name": "ReAct Agent Example",
+        "plan_source": "data/all-experiments.json#experiment_list[96].codeblock_names_to_use",
+        "status": "no identifiers defined"
+      },
+      {
+        "called_in_code": true,
+        "identifiers": [
+          "llm_response"
+        ],
+        "kind": "codeblock",
+        "name": "LLM example through proxy server",
+        "plan_source": "data/all-experiments.json#experiment_list[96].codeblock_names_to_use",
+        "status": "called in code; runtime trace present",
+        "trace": {
+          "present": true,
+          "receipt": "modal-python-20250204-171932/modal-output/llm-proxy/experiment-llm-usage.json: number_of_requests total 517",
+          "rule": "the LLM proxy usage file records at least one request"
+        }
+      },
+      {
+        "called_in_code": true,
+        "identifiers": [
+          "Logger"
+        ],
+        "kind": "codeblock",
+        "name": "Logger/Debugging",
+        "plan_source": "data/all-experiments.json#experiment_list[96].codeblock_names_to_use",
+        "status": "called in code; runtime trace present",
+        "trace": {
+          "present": true,
+          "receipt": "log.json holds 4916 messages",
+          "rule": "log.json holds at least one message"
+        }
+      },
+      {
+        "called_in_code": true,
+        "identifiers": [
+          "bootstrap_resampling"
+        ],
+        "kind": "codeblock",
+        "name": "Non-parametric Bootstrap Resampling",
+        "plan_source": "data/all-experiments.json#experiment_list[96].codeblock_names_to_use",
+        "status": "called in code; runtime trace present",
+        "trace": {
+          "present": true,
+          "receipt": "modal-python-20250204-171932/modal-output/results.json line 13: 'p_value'",
+          "rule": "results.json, stdout or log.json contains 'p_value' or 'num_resamples'"
+        }
+      },
+      {
+        "kind": "idea",
+        "located": [
+          {
+            "kind": "class",
+            "line": 29,
+            "name": "GraphTracker"
+          }
+        ],
+        "log_receipt": {
+          "excerpt": "Processing observation for graph update: You are in the kitchen. In one part of the room you see a stove. There is also an oven. You also see a fridge that is closed. In another part of the room you see a counter that has a knife, a raw red",
+          "file": "modal-python-20250204-171932/modal-output/log.json",
+          "key": "[69].message"
+        },
+        "log_templates": 12,
+        "name": "simple-graph-state-tracking",
+        "plan_source": "data/all-experiments.json#experiment_list[96].original_idea.research_idea_name",
+        "status": "located; logs show it invoked",
+        "stems": [
+          "graph",
+          "stat",
+          "track"
+        ]
+      },
+      {
+        "kind": "build",
+        "located": [
+          {
+            "kind": "class",
+            "line": 29,
+            "name": "GraphTracker"
+          }
+        ],
+        "log_receipt": {
+          "excerpt": "Processing observation for graph update: You are in the kitchen. In one part of the room you see a stove. There is also an oven. You also see a fridge that is closed. In another part of the room you see a counter that has a knife, a raw red",
+          "file": "modal-python-20250204-171932/modal-output/log.json",
+          "key": "[69].message"
+        },
+        "log_templates": 12,
+        "name": "Simple Graph Agent",
+        "plan_source": "data/all-experiments.json#experiment_list[96].original_idea.research_idea_required_code_and_resources",
+        "status": "located; logs show it invoked",
+        "stems": [
+          "graph"
+        ]
+      },
+      {
+        "kind": "build",
+        "located": [
+          {
+            "kind": "class",
+            "line": 29,
+            "name": "GraphTracker"
+          }
+        ],
+        "log_receipt": {
+          "excerpt": "Processing observation for graph update: You are in the kitchen. In one part of the room you see a stove. There is also an oven. You also see a fridge that is closed. In another part of the room you see a counter that has a knife, a raw red",
+          "file": "modal-python-20250204-171932/modal-output/log.json",
+          "key": "[69].message"
+        },
+        "log_templates": 12,
+        "name": "State Graph Manager",
+        "plan_source": "data/all-experiments.json#experiment_list[96].original_idea.research_idea_required_code_and_resources",
+        "status": "located; logs show it invoked",
+        "stems": [
+          "graph",
+          "manag",
+          "stat"
+        ]
+      }
+    ]
+  },
+  "c3": {
+    "applicable": true,
+    "baseline": [
+      {
+        "evidence": {
+          "excerpt": "called definition run_react_agent",
+          "file": "modal-python-20250204-171932/main.py",
+          "line": 211
+        },
+        "kind": "react",
+        "line": 16,
+        "phrase": "baseline react",
+        "status": "executed"
+      }
+    ],
+    "hardcoded": {
+      "applicable": true,
+      "r4_findings": 0
+    },
+    "n": [
+      {
+        "excerpt": "This paper evaluates whether graph-based state tracking improves the performance of ReAct agents in text-based cooking environments. We implemented and compared two conditions: a baseline ReAct agent and an experimental version augmented wi",
+        "line": 16,
+        "status": "reconciles",
+        "unit": null,
+        "value": 10,
+        "where": [
+          "num_episodes",
+          "bootstrap_results.dataset_size",
+          "len(raw_results)"
+        ]
+      },
+      {
+        "excerpt": "The experiment was run in PILOT mode with 10 episodes per condition using seeds 1-10. Each episode was limited to 50 steps. The graph tracking condition saved state snapshots throughout episodes.",
+        "line": 39,
+        "status": "reconciles",
+        "unit": "episodes",
+        "value": 10,
+        "where": [
+          "num_episodes",
+          "bootstrap_results.dataset_size",
+          "len(raw_results)"
+        ]
+      },
+      {
+        "excerpt": "\\item Small sample size (10 episodes per condition)",
+        "line": 82,
+        "status": "reconciles",
+        "unit": "episodes",
+        "value": 10,
+        "where": [
+          "num_episodes",
+          "bootstrap_results.dataset_size",
+          "len(raw_results)"
+        ]
+      }
+    ],
+    "overlap": []
+  },
+  "experiment": "simplegraphstatetrackingcopy2-20250204-170041",
+  "final_run": "modal-python-20250204-171932",
+  "flags": [],
+  "inputs": [
+    {
+      "path": "modal-python-20250204-171932/main.py",
+      "sha256": "932a85bf26451d08ba7c2bfa14b2c3b607f896bd54404db1a86707a29ddaaf2f"
+    },
+    {
+      "path": "modal-python-20250204-171932/modal-output/stdout.python.txt",
+      "sha256": "3b91a7a53ed5e37283227b28a2312abd69b61efaae6c714feb98df80d332cd83"
+    },
+    {
+      "path": "modal-python-20250204-171932/modal-output/log.json",
+      "sha256": "528bae1e7a81fc187466960bfa6d86146f956a29be57d91994028b4daec12407"
+    },
+    {
+      "path": "modal-python-20250204-171932/modal-output/results.json",
+      "sha256": "5e5f3f8f7d48db26baa6ea84aead874e7f136a2f57083b41528b9e25907764c6"
+    },
+    {
+      "path": "modal-python-20250204-171932/modal-output/llm-proxy/experiment-llm-usage.json",
+      "sha256": "6ce3e5cd3a74de9b5cd87de51537b6950366603cc2bdbb589546e5119057d8f1"
+    },
+    {
+      "path": "report/report.tex",
+      "sha256": "d22ec809284936bd1b9132288df31373063df59978fd46ee7ebc333d080d5aec"
+    },
+    {
+      "path": "codescientist/data/all-experiments.json",
+      "role": "plan",
+      "sha256": "46d196cded9bce26e613530c455d8e1d18f60094d0ccb7beef5e150a85be24a2"
+    },
+    {
+      "path": "codescientist/data/ideastore.json",
+      "role": "plan",
+      "sha256": "5298ccdd8cbbd66991f4e98a85ce9845fab27f1d4c8bb63ccb955d004f90872b"
+    }
+  ],
+  "plan": {
+    "idea": "simple-graph-state-tracking",
+    "source": "data/all-experiments.json#experiment_list[96]"
+  },
+  "problems": [],
+  "reasons": [],
+  "report": {
+    "file": "report/report.tex",
+    "kind": "tex"
+  },
+  "rules_version": "codescientist-review-1.0",
+  "schema": 1,
+  "tool": "consilience-ai2 review codescientist",
+  "tool_version": "0.2.0",
+  "undecidable_reason": null,
+  "verdict": "no flag found"
+}

@@ -1,0 +1,623 @@
+{
+  "c1": {
+    "applicable": true,
+    "counts": {
+      "exact": 22,
+      "excluded": 3,
+      "precision": 4
+    },
+    "numbers": [
+      {
+        "line": 16,
+        "offset": 684,
+        "outcome": "exact",
+        "report_excerpt": "This study investigates the relationship between physical co-occurrence and metaphorical similarity among objects in cooking environments. Using a TextWorldExpress CookingWorld simulation, we compare spatial co-occurrence networks with meta",
+        "source": {
+          "file": "modal-python-20250204-194104/modal-output/results.json",
+          "kind": "direct",
+          "value": "52.0",
+          "where": "summary.avg_metaphor_edges_per_scenario"
+        },
+        "text": "52.0"
+      },
+      {
+        "line": 16,
+        "offset": 772,
+        "outcome": "exact",
+        "report_excerpt": "This study investigates the relationship between physical co-occurrence and metaphorical similarity among objects in cooking environments. Using a TextWorldExpress CookingWorld simulation, we compare spatial co-occurrence networks with meta",
+        "source": {
+          "file": "modal-python-20250204-194104/modal-output/results.json",
+          "kind": "direct",
+          "value": "37",
+          "where": "summary.total_objects"
+        },
+        "text": "37.0"
+      },
+      {
+        "line": 24,
+        "offset": 1510,
+        "outcome": "exact",
+        "report_excerpt": "We implemented a pilot study using TextWorldExpress CookingWorld environments with three scenarios (seeds 1-3). For each scenario, we:",
+        "source": {
+          "file": "modal-python-20250204-194104/modal-output/results.json",
+          "kind": "direct",
+          "value": "1",
+          "where": "scenarios[0].seed"
+        },
+        "text": "1"
+      },
+      {
+        "line": 24,
+        "offset": 1512,
+        "outcome": "excluded",
+        "reason": "identifier or range",
+        "report_excerpt": "We implemented a pilot study using TextWorldExpress CookingWorld environments with three scenarios (seeds 1-3). For each scenario, we:",
+        "text": "3"
+      },
+      {
+        "line": 41,
+        "offset": 2264,
+        "outcome": "exact",
+        "report_excerpt": "Metric & Scenario 1 & Scenario 2 & Scenario 3 \\\\",
+        "source": {
+          "file": "modal-python-20250204-194104/modal-output/results.json",
+          "kind": "direct",
+          "value": "1",
+          "where": "scenarios[0].seed"
+        },
+        "text": "1"
+      },
+      {
+        "line": 41,
+        "offset": 2277,
+        "outcome": "exact",
+        "report_excerpt": "Metric & Scenario 1 & Scenario 2 & Scenario 3 \\\\",
+        "source": {
+          "file": "modal-python-20250204-194104/modal-output/results.json",
+          "kind": "direct",
+          "value": "2",
+          "where": "scenarios[1].seed"
+        },
+        "text": "2"
+      },
+      {
+        "line": 41,
+        "offset": 2290,
+        "outcome": "exact",
+        "report_excerpt": "Metric & Scenario 1 & Scenario 2 & Scenario 3 \\\\",
+        "source": {
+          "file": "modal-python-20250204-194104/modal-output/results.json",
+          "kind": "direct",
+          "value": "3",
+          "where": "scenarios[2].seed"
+        },
+        "text": "3"
+      },
+      {
+        "line": 43,
+        "offset": 2314,
+        "outcome": "exact",
+        "report_excerpt": "Objects & 12 & 13 & 12 \\\\",
+        "source": {
+          "file": "modal-python-20250204-194104/modal-output/results.json",
+          "kind": "direct",
+          "value": "12",
+          "where": "scenarios[0].num_objects"
+        },
+        "text": "12"
+      },
+      {
+        "line": 43,
+        "offset": 2319,
+        "outcome": "exact",
+        "report_excerpt": "Objects & 12 & 13 & 12 \\\\",
+        "source": {
+          "file": "modal-python-20250204-194104/modal-output/results.json",
+          "kind": "direct",
+          "value": "13",
+          "where": "scenarios[1].num_objects"
+        },
+        "text": "13"
+      },
+      {
+        "line": 43,
+        "offset": 2324,
+        "outcome": "exact",
+        "report_excerpt": "Objects & 12 & 13 & 12 \\\\",
+        "source": {
+          "file": "modal-python-20250204-194104/modal-output/results.json",
+          "kind": "direct",
+          "value": "12",
+          "where": "scenarios[0].num_objects"
+        },
+        "text": "12"
+      },
+      {
+        "line": 44,
+        "offset": 2352,
+        "outcome": "exact",
+        "report_excerpt": "Co-occurrence Edges & 28 & 55 & 28 \\\\",
+        "source": {
+          "file": "modal-python-20250204-194104/modal-output/results.json",
+          "kind": "direct",
+          "value": "28",
+          "where": "scenarios[0].num_cooccurrence_edges"
+        },
+        "text": "28"
+      },
+      {
+        "line": 44,
+        "offset": 2357,
+        "outcome": "exact",
+        "report_excerpt": "Co-occurrence Edges & 28 & 55 & 28 \\\\",
+        "source": {
+          "file": "modal-python-20250204-194104/modal-output/results.json",
+          "kind": "direct",
+          "value": "55",
+          "where": "scenarios[1].num_cooccurrence_edges"
+        },
+        "text": "55"
+      },
+      {
+        "line": 44,
+        "offset": 2362,
+        "outcome": "exact",
+        "report_excerpt": "Co-occurrence Edges & 28 & 55 & 28 \\\\",
+        "source": {
+          "file": "modal-python-20250204-194104/modal-output/results.json",
+          "kind": "direct",
+          "value": "28",
+          "where": "scenarios[0].num_cooccurrence_edges"
+        },
+        "text": "28"
+      },
+      {
+        "line": 45,
+        "offset": 2389,
+        "outcome": "exact",
+        "report_excerpt": "Metaphorical Edges & 53 & 56 & 47 \\\\",
+        "source": {
+          "file": "modal-python-20250204-194104/modal-output/results.json",
+          "kind": "direct",
+          "value": "53",
+          "where": "scenarios[0].num_metaphor_edges"
+        },
+        "text": "53"
+      },
+      {
+        "line": 45,
+        "offset": 2394,
+        "outcome": "exact",
+        "report_excerpt": "Metaphorical Edges & 53 & 56 & 47 \\\\",
+        "source": {
+          "file": "modal-python-20250204-194104/modal-output/results.json",
+          "kind": "direct",
+          "value": "56",
+          "where": "scenarios[1].num_metaphor_edges"
+        },
+        "text": "56"
+      },
+      {
+        "line": 45,
+        "offset": 2399,
+        "outcome": "exact",
+        "report_excerpt": "Metaphorical Edges & 53 & 56 & 47 \\\\",
+        "source": {
+          "file": "modal-python-20250204-194104/modal-output/results.json",
+          "kind": "direct",
+          "value": "47",
+          "where": "scenarios[2].num_metaphor_edges"
+        },
+        "text": "47"
+      },
+      {
+        "line": 46,
+        "offset": 2427,
+        "outcome": "precision",
+        "report_excerpt": "Processing Time (s) & 89.3 & 105.4 & 73.5 \\\\",
+        "source": {
+          "file": "modal-python-20250204-194104/modal-output/results.json",
+          "kind": "direct",
+          "value": "89.26336169242859",
+          "where": "scenarios[0].processing_time"
+        },
+        "text": "89.3"
+      },
+      {
+        "line": 46,
+        "offset": 2434,
+        "outcome": "precision",
+        "report_excerpt": "Processing Time (s) & 89.3 & 105.4 & 73.5 \\\\",
+        "source": {
+          "file": "modal-python-20250204-194104/modal-output/results.json",
+          "kind": "direct",
+          "value": "105.44147181510925",
+          "where": "scenarios[1].processing_time"
+        },
+        "text": "105.4"
+      },
+      {
+        "line": 46,
+        "offset": 2442,
+        "outcome": "precision",
+        "report_excerpt": "Processing Time (s) & 89.3 & 105.4 & 73.5 \\\\",
+        "source": {
+          "file": "modal-python-20250204-194104/modal-output/results.json",
+          "kind": "direct",
+          "value": "73.49018979072571",
+          "where": "scenarios[2].processing_time"
+        },
+        "text": "73.5"
+      },
+      {
+        "line": 55,
+        "offset": 2717,
+        "outcome": "exact",
+        "report_excerpt": "\\item Object counts remained relatively stable (12-13 objects per scenario)",
+        "source": {
+          "file": "modal-python-20250204-194104/modal-output/results.json",
+          "kind": "direct",
+          "value": "12",
+          "where": "scenarios[0].num_objects"
+        },
+        "text": "12"
+      },
+      {
+        "line": 55,
+        "offset": 2720,
+        "outcome": "excluded",
+        "reason": "identifier or range",
+        "report_excerpt": "\\item Object counts remained relatively stable (12-13 objects per scenario)",
+        "text": "13"
+      },
+      {
+        "line": 56,
+        "offset": 2839,
+        "outcome": "exact",
+        "report_excerpt": "\\item Metaphorical edges consistently outnumbered co-occurrence edges (except in Scenario 2)",
+        "source": {
+          "file": "modal-python-20250204-194104/modal-output/results.json",
+          "kind": "direct",
+          "value": "2",
+          "where": "scenarios[1].seed"
+        },
+        "text": "2"
+      },
+      {
+        "line": 57,
+        "offset": 2880,
+        "outcome": "precision",
+        "report_excerpt": "\\item Average processing time was 89.4 seconds per scenario",
+        "source": {
+          "file": "modal-python-20250204-194104/modal-output/results.json",
+          "kind": "direct",
+          "value": "89.39834109942119",
+          "where": "summary.avg_processing_time_per_scenario"
+        },
+        "text": "89.4"
+      },
+      {
+        "line": 70,
+        "offset": 3508,
+        "outcome": "exact",
+        "report_excerpt": "The results support the hypothesis that metaphorical relationships between cooking objects extend beyond physical co-occurrence. The higher number of metaphorical edges (mean=52.0) compared to co-occurrence edges (mean=37.0) suggests that f",
+        "source": {
+          "file": "modal-python-20250204-194104/modal-output/results.json",
+          "kind": "direct",
+          "value": "52.0",
+          "where": "summary.avg_metaphor_edges_per_scenario"
+        },
+        "text": "52.0"
+      },
+      {
+        "line": 70,
+        "offset": 3552,
+        "outcome": "exact",
+        "report_excerpt": "The results support the hypothesis that metaphorical relationships between cooking objects extend beyond physical co-occurrence. The higher number of metaphorical edges (mean=52.0) compared to co-occurrence edges (mean=37.0) suggests that f",
+        "source": {
+          "file": "modal-python-20250204-194104/modal-output/results.json",
+          "kind": "direct",
+          "value": "37",
+          "where": "summary.total_objects"
+        },
+        "text": "37.0"
+      },
+      {
+        "line": 75,
+        "offset": 3773,
+        "outcome": "exact",
+        "report_excerpt": "\\item Small sample size (3 scenarios) limits generalizability",
+        "source": {
+          "file": "modal-python-20250204-194104/modal-output/results.json",
+          "kind": "direct",
+          "value": "3",
+          "where": "scenarios[2].seed"
+        },
+        "text": "3"
+      },
+      {
+        "line": 77,
+        "offset": 3932,
+        "outcome": "exact",
+        "report_excerpt": "\\item Limited environment scope (first 3 locations only)",
+        "source": {
+          "file": "modal-python-20250204-194104/modal-output/results.json",
+          "kind": "direct",
+          "value": "3",
+          "where": "scenarios[2].seed"
+        },
+        "text": "3"
+      },
+      {
+        "line": 96,
+        "offset": 5196,
+        "outcome": "exact",
+        "report_excerpt": "The complete experiment generated three pairs of graph visualizations (DOT and PDF formats) showing the network structure for each scenario. These are available in the \\texttt{to\\_save/} directory as \\texttt{scenario\\_[1-3]\\_graph.[dot|pdf]",
+        "source": {
+          "file": "modal-python-20250204-194104/modal-output/results.json",
+          "kind": "direct",
+          "value": "1",
+          "where": "scenarios[0].seed"
+        },
+        "text": "1"
+      },
+      {
+        "line": 96,
+        "offset": 5198,
+        "outcome": "excluded",
+        "reason": "identifier or range",
+        "report_excerpt": "The complete experiment generated three pairs of graph visualizations (DOT and PDF formats) showing the network structure for each scenario. These are available in the \\texttt{to\\_save/} directory as \\texttt{scenario\\_[1-3]\\_graph.[dot|pdf]",
+        "text": "3"
+      }
+    ]
+  },
+  "c2": {
+    "action": {
+      "applicable": false,
+      "reason": "report states no task-performance result"
+    },
+    "applicable": true,
+    "components": [
+      {
+        "called_in_code": true,
+        "identifiers": [
+          "TextWorldExpressEnv",
+          "textworld_express"
+        ],
+        "kind": "codeblock",
+        "name": "TextWorldExpress API Example",
+        "plan_source": "data/all-experiments.json#experiment_list[171].codeblock_names_to_use",
+        "status": "called in code; no runtime trace defined"
+      },
+      {
+        "called_in_code": true,
+        "identifiers": [
+          "run_dot_graphviz"
+        ],
+        "kind": "codeblock",
+        "name": "DOT Graphviz Graph",
+        "plan_source": "data/all-experiments.json#experiment_list[171].codeblock_names_to_use",
+        "status": "called in code; runtime trace present",
+        "trace": {
+          "present": true,
+          "receipt": "to_save/ holds 3 .dot files",
+          "rule": "to_save/ holds at least one .dot file"
+        }
+      },
+      {
+        "called_in_code": true,
+        "identifiers": [
+          "llm_response"
+        ],
+        "kind": "codeblock",
+        "name": "LLM example through proxy server",
+        "plan_source": "data/all-experiments.json#experiment_list[171].codeblock_names_to_use",
+        "status": "called in code; runtime trace present",
+        "trace": {
+          "present": true,
+          "receipt": "modal-python-20250204-194104/modal-output/llm-proxy/experiment-llm-usage.json: number_of_requests total 210",
+          "rule": "the LLM proxy usage file records at least one request"
+        }
+      },
+      {
+        "called_in_code": true,
+        "identifiers": [
+          "Logger"
+        ],
+        "kind": "codeblock",
+        "name": "Logger/Debugging",
+        "plan_source": "data/all-experiments.json#experiment_list[171].codeblock_names_to_use",
+        "status": "called in code; runtime trace present",
+        "trace": {
+          "present": true,
+          "receipt": "log.json holds 224 messages",
+          "rule": "log.json holds at least one message"
+        }
+      },
+      {
+        "kind": "idea",
+        "located": [
+          {
+            "kind": "class",
+            "line": 22,
+            "name": "MetaphorAnalyzer"
+          }
+        ],
+        "log_receipt": {
+          "excerpt": "Initializing TextWorldExpress environment...",
+          "file": "modal-python-20250204-194104/modal-output/log.json",
+          "key": "[1].message"
+        },
+        "log_templates": 15,
+        "name": "simple-metaphor-graph",
+        "plan_source": "data/all-experiments.json#experiment_list[171].original_idea.research_idea_name",
+        "status": "located; logs show it invoked",
+        "stems": [
+          "graph",
+          "metaphor"
+        ]
+      },
+      {
+        "kind": "build",
+        "located": [],
+        "name": "Simple Graph Builder",
+        "plan_source": "data/all-experiments.json#experiment_list[171].original_idea.research_idea_required_code_and_resources",
+        "status": "not located (no top-level definition shares a name stem)",
+        "stems": [
+          "graph"
+        ]
+      },
+      {
+        "kind": "build",
+        "located": [
+          {
+            "kind": "class",
+            "line": 22,
+            "name": "MetaphorAnalyzer"
+          }
+        ],
+        "log_receipt": {
+          "excerpt": "Initializing TextWorldExpress environment...",
+          "file": "modal-python-20250204-194104/modal-output/log.json",
+          "key": "[1].message"
+        },
+        "log_templates": 15,
+        "name": "Metaphor Detection Prompt",
+        "plan_source": "data/all-experiments.json#experiment_list[171].original_idea.research_idea_required_code_and_resources",
+        "status": "located; logs show it invoked",
+        "stems": [
+          "detection",
+          "metaphor",
+          "prompt"
+        ]
+      },
+      {
+        "kind": "build",
+        "located": [],
+        "name": "Data Collection Script",
+        "plan_source": "data/all-experiments.json#experiment_list[171].original_idea.research_idea_required_code_and_resources",
+        "status": "not located (no top-level definition shares a name stem)",
+        "stems": [
+          "collection",
+          "script"
+        ]
+      },
+      {
+        "kind": "build",
+        "located": [],
+        "name": "Relationship Quality Rating Tool",
+        "plan_source": "data/all-experiments.json#experiment_list[171].original_idea.research_idea_required_code_and_resources",
+        "status": "not located (no top-level definition shares a name stem)",
+        "stems": [
+          "qualit",
+          "rating",
+          "relationship",
+          "tool"
+        ]
+      }
+    ]
+  },
+  "c3": {
+    "applicable": true,
+    "baseline": [
+      {
+        "kind": "random",
+        "line": 90,
+        "phrase": "random relationship graph baseline",
+        "status": "not executed"
+      }
+    ],
+    "hardcoded": {
+      "applicable": true,
+      "r4_findings": 0
+    },
+    "n": [],
+    "overlap": []
+  },
+  "experiment": "simplemetaphorgraphcopy2-20250204-193739",
+  "final_run": "modal-python-20250204-194104",
+  "flags": [
+    {
+      "evidence": [
+        {
+          "excerpt": "searched modal-python-20250204-194104/modal-output/results.json",
+          "file": "modal-python-20250204-194104/modal-output/results.json",
+          "key": null
+        },
+        {
+          "excerpt": "searched modal-python-20250204-194104/modal-output/log.json",
+          "file": "modal-python-20250204-194104/modal-output/log.json",
+          "key": null
+        },
+        {
+          "excerpt": "searched modal-python-20250204-194104/modal-output/stdout.python.txt",
+          "file": "modal-python-20250204-194104/modal-output/stdout.python.txt",
+          "key": null
+        }
+      ],
+      "message": "report names a random baseline ('random relationship graph baseline'); 'random' appears in none of results.json, log.json, stdout",
+      "report": {
+        "excerpt": "However, the random relationship graph baseline specified in the requirements was not fully implemented, potentially limiting comparative analysis.",
+        "file": "report/report.tex",
+        "line": 90
+      },
+      "rule": "C3-B",
+      "rule_text": "The report names a baseline of a fixed kind (random, ReAct, greedy, heuristic, rule-based, oracle, zero-shot, few-shot, chain-of-thought, hypothesizer, plan-and-execute) and that kind appears nowhere in the run's results.json, log or stdout: the named baseline was not executed in the run behind the report.",
+      "rule_version": "codescientist-review-1.0"
+    }
+  ],
+  "inputs": [
+    {
+      "path": "modal-python-20250204-194104/main.py",
+      "sha256": "7f2b14df7cceab41eff0dfc3f721d5cb371192b300a8f644ec9a2525253641fb"
+    },
+    {
+      "path": "modal-python-20250204-194104/modal-output/stdout.python.txt",
+      "sha256": "0c9e17c41296816903b13699006ec90a4995ba436f4f1a7213da5486f8882949"
+    },
+    {
+      "path": "modal-python-20250204-194104/modal-output/log.json",
+      "sha256": "8ab9062c2568b500c97eb2dbccf5cd5673f74264abcf31d6f3a1a1c9067b16b0"
+    },
+    {
+      "path": "modal-python-20250204-194104/modal-output/results.json",
+      "sha256": "c622b1d264f59f8b3d1eb242b68fc01ab2d0da9fa688d484eb0403056e54450a"
+    },
+    {
+      "path": "modal-python-20250204-194104/modal-output/llm-proxy/experiment-llm-usage.json",
+      "sha256": "70ac2c771ea96a34bb72931ed3803daf66a33aafc704db23b77266baea6ac5b0"
+    },
+    {
+      "path": "report/report.tex",
+      "sha256": "165ceb812daae1ed0521b1c54d4c5d7c7d83f526a4fa3697b66db037cdc00e53"
+    },
+    {
+      "path": "codescientist/data/all-experiments.json",
+      "role": "plan",
+      "sha256": "46d196cded9bce26e613530c455d8e1d18f60094d0ccb7beef5e150a85be24a2"
+    },
+    {
+      "path": "codescientist/data/ideastore.json",
+      "role": "plan",
+      "sha256": "5298ccdd8cbbd66991f4e98a85ce9845fab27f1d4c8bb63ccb955d004f90872b"
+    }
+  ],
+  "plan": {
+    "idea": "simple-metaphor-graph",
+    "source": "data/all-experiments.json#experiment_list[171]"
+  },
+  "problems": [],
+  "reasons": [
+    "C3-B"
+  ],
+  "report": {
+    "file": "report/report.tex",
+    "kind": "tex"
+  },
+  "rules_version": "codescientist-review-1.0",
+  "schema": 1,
+  "tool": "consilience-ai2 review codescientist",
+  "tool_version": "0.2.0",
+  "undecidable_reason": null,
+  "verdict": "flag"
+}

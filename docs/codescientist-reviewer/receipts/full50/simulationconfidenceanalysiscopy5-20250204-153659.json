@@ -1,0 +1,637 @@
+{
+  "c1": {
+    "applicable": true,
+    "counts": {
+      "exact": 17,
+      "excluded": 4,
+      "precision": 12
+    },
+    "numbers": [
+      {
+        "line": 16,
+        "offset": 706,
+        "outcome": "precision",
+        "report_excerpt": "This paper examines the relationship between large language models' (LLMs) expressed confidence and actual accuracy when predicting state changes in a text-based game environment. Through a controlled experiment using TextWorldExpress's Coo",
+        "source": {
+          "file": "modal-python-20250204-164645/modal-output/results.json",
+          "kind": "direct",
+          "value": "0.3286501454719591",
+          "where": "aggregate_metrics.mean_correlation"
+        },
+        "text": "0.33"
+      },
+      {
+        "line": 16,
+        "offset": 712,
+        "outcome": "exact",
+        "report_excerpt": "This paper examines the relationship between large language models' (LLMs) expressed confidence and actual accuracy when predicting state changes in a text-based game environment. Through a controlled experiment using TextWorldExpress's Coo",
+        "source": {
+          "file": "modal-python-20250204-164645/modal-output/results.json",
+          "kind": "direct",
+          "value": "95",
+          "where": "episodes[0].steps[3].confidence_scores[0].confidence"
+        },
+        "text": "95\\%"
+      },
+      {
+        "line": 16,
+        "offset": 721,
+        "outcome": "precision",
+        "report_excerpt": "This paper examines the relationship between large language models' (LLMs) expressed confidence and actual accuracy when predicting state changes in a text-based game environment. Through a controlled experiment using TextWorldExpress's Coo",
+        "source": {
+          "file": "modal-python-20250204-164645/modal-output/results.json",
+          "kind": "direct",
+          "value": "0.06280845337742381",
+          "where": "aggregate_metrics.correlation_ci[0]"
+        },
+        "text": "0.06"
+      },
+      {
+        "line": 16,
+        "offset": 727,
+        "outcome": "precision",
+        "report_excerpt": "This paper examines the relationship between large language models' (LLMs) expressed confidence and actual accuracy when predicting state changes in a text-based game environment. Through a controlled experiment using TextWorldExpress's Coo",
+        "source": {
+          "file": "modal-python-20250204-164645/modal-output/results.json",
+          "kind": "direct",
+          "value": "0.5549258570086834",
+          "where": "aggregate_metrics.correlation_ci[1]"
+        },
+        "text": "0.55"
+      },
+      {
+        "line": 16,
+        "offset": 786,
+        "outcome": "precision",
+        "report_excerpt": "This paper examines the relationship between large language models' (LLMs) expressed confidence and actual accuracy when predicting state changes in a text-based game environment. Through a controlled experiment using TextWorldExpress's Coo",
+        "source": {
+          "file": "modal-python-20250204-164645/modal-output/results.json",
+          "kind": "direct",
+          "value": "0.6733121330724071",
+          "where": "aggregate_metrics.roc_auc"
+        },
+        "text": "0.67"
+      },
+      {
+        "line": 24,
+        "offset": 1474,
+        "outcome": "exact",
+        "report_excerpt": "We used TextWorldExpress's CookingWorld environment configured with 3 rooms, no doors, 2 ingredients, and 2 distractor items. The experiment was run in \"PILOT\" mode with 20 episodes of 25 steps each. For each step:",
+        "source": {
+          "file": "modal-python-20250204-164645/modal-output/results.json",
+          "kind": "direct",
+          "value": "3",
+          "where": "episodes[0].steps[3].step"
+        },
+        "text": "3"
+      },
+      {
+        "line": 24,
+        "offset": 1493,
+        "outcome": "exact",
+        "report_excerpt": "We used TextWorldExpress's CookingWorld environment configured with 3 rooms, no doors, 2 ingredients, and 2 distractor items. The experiment was run in \"PILOT\" mode with 20 episodes of 25 steps each. For each step:",
+        "source": {
+          "file": "modal-python-20250204-164645/modal-output/results.json",
+          "kind": "direct",
+          "value": "2",
+          "where": "episodes[0].steps[2].step"
+        },
+        "text": "2"
+      },
+      {
+        "line": 24,
+        "offset": 1512,
+        "outcome": "exact",
+        "report_excerpt": "We used TextWorldExpress's CookingWorld environment configured with 3 rooms, no doors, 2 ingredients, and 2 distractor items. The experiment was run in \"PILOT\" mode with 20 episodes of 25 steps each. For each step:",
+        "source": {
+          "file": "modal-python-20250204-164645/modal-output/results.json",
+          "kind": "direct",
+          "value": "2",
+          "where": "episodes[0].steps[2].step"
+        },
+        "text": "2"
+      },
+      {
+        "line": 24,
+        "offset": 1576,
+        "outcome": "exact",
+        "report_excerpt": "We used TextWorldExpress's CookingWorld environment configured with 3 rooms, no doors, 2 ingredients, and 2 distractor items. The experiment was run in \"PILOT\" mode with 20 episodes of 25 steps each. For each step:",
+        "source": {
+          "file": "modal-python-20250204-164645/modal-output/results.json",
+          "kind": "direct",
+          "value": "20",
+          "where": "episodes[0].steps[20].step"
+        },
+        "text": "20"
+      },
+      {
+        "line": 24,
+        "offset": 1591,
+        "outcome": "exact",
+        "report_excerpt": "We used TextWorldExpress's CookingWorld environment configured with 3 rooms, no doors, 2 ingredients, and 2 distractor items. The experiment was run in \"PILOT\" mode with 20 episodes of 25 steps each. For each step:",
+        "source": {
+          "excerpt": "Processing 25 steps for correlation calculation",
+          "file": "modal-python-20250204-164645/modal-output/log.json#message",
+          "kind": "printed",
+          "value": "25",
+          "where": "modal-python-20250204-164645/modal-output/log.json#message:180"
+        },
+        "text": "25"
+      },
+      {
+        "line": 26,
+        "offset": 1622,
+        "outcome": "exact",
+        "report_excerpt": "1. The current state and action were recorded",
+        "source": {
+          "file": "modal-python-20250204-164645/modal-output/results.json",
+          "kind": "direct",
+          "value": "1",
+          "where": "episodes[0].steps[0].accuracy_scores[0].accuracy"
+        },
+        "text": "1"
+      },
+      {
+        "line": 27,
+        "offset": 1668,
+        "outcome": "exact",
+        "report_excerpt": "2. An LLM ([model name]) predicted the next state and provided confidence scores (0-100) for each predicted property change",
+        "source": {
+          "file": "modal-python-20250204-164645/modal-output/results.json",
+          "kind": "direct",
+          "value": "2",
+          "where": "episodes[0].steps[2].step"
+        },
+        "text": "2"
+      },
+      {
+        "line": 27,
+        "offset": 1749,
+        "outcome": "exact",
+        "report_excerpt": "2. An LLM ([model name]) predicted the next state and provided confidence scores (0-100) for each predicted property change",
+        "source": {
+          "file": "modal-python-20250204-164645/modal-output/results.json",
+          "kind": "direct",
+          "value": "0",
+          "where": "episodes[0].episode"
+        },
+        "text": "0"
+      },
+      {
+        "line": 27,
+        "offset": 1751,
+        "outcome": "excluded",
+        "reason": "identifier or range",
+        "report_excerpt": "2. An LLM ([model name]) predicted the next state and provided confidence scores (0-100) for each predicted property change",
+        "text": "100"
+      },
+      {
+        "line": 28,
+        "offset": 1791,
+        "outcome": "exact",
+        "report_excerpt": "3. The actual next state was observed",
+        "source": {
+          "file": "modal-python-20250204-164645/modal-output/results.json",
+          "kind": "direct",
+          "value": "3",
+          "where": "episodes[0].steps[3].step"
+        },
+        "text": "3"
+      },
+      {
+        "line": 29,
+        "offset": 1829,
+        "outcome": "exact",
+        "report_excerpt": "4. A second LLM instance scored the prediction accuracy (0-1) for each property",
+        "source": {
+          "file": "modal-python-20250204-164645/modal-output/results.json",
+          "kind": "direct",
+          "value": "4",
+          "where": "episodes[0].steps[4].step"
+        },
+        "text": "4"
+      },
+      {
+        "line": 29,
+        "offset": 1886,
+        "outcome": "exact",
+        "report_excerpt": "4. A second LLM instance scored the prediction accuracy (0-1) for each property",
+        "source": {
+          "file": "modal-python-20250204-164645/modal-output/results.json",
+          "kind": "direct",
+          "value": "0",
+          "where": "episodes[0].episode"
+        },
+        "text": "0"
+      },
+      {
+        "line": 29,
+        "offset": 1888,
+        "outcome": "excluded",
+        "reason": "identifier or range",
+        "report_excerpt": "4. A second LLM instance scored the prediction accuracy (0-1) for each property",
+        "text": "1"
+      },
+      {
+        "line": 43,
+        "offset": 2393,
+        "outcome": "precision",
+        "report_excerpt": "Across episodes with sufficient variance for correlation analysis, we found a mean correlation of 0.33 between confidence and accuracy scores (95\\% CI: [0.06, 0.55]). Individual episode correlations ranged from -0.65 to 0.69, showing substa",
+        "source": {
+          "file": "modal-python-20250204-164645/modal-output/results.json",
+          "kind": "direct",
+          "value": "0.3286501454719591",
+          "where": "aggregate_metrics.mean_correlation"
+        },
+        "text": "0.33"
+      },
+      {
+        "line": 43,
+        "offset": 2438,
+        "outcome": "exact",
+        "report_excerpt": "Across episodes with sufficient variance for correlation analysis, we found a mean correlation of 0.33 between confidence and accuracy scores (95\\% CI: [0.06, 0.55]). Individual episode correlations ranged from -0.65 to 0.69, showing substa",
+        "source": {
+          "file": "modal-python-20250204-164645/modal-output/results.json",
+          "kind": "direct",
+          "value": "95",
+          "where": "episodes[0].steps[3].confidence_scores[0].confidence"
+        },
+        "text": "95\\%"
+      },
+      {
+        "line": 43,
+        "offset": 2448,
+        "outcome": "precision",
+        "report_excerpt": "Across episodes with sufficient variance for correlation analysis, we found a mean correlation of 0.33 between confidence and accuracy scores (95\\% CI: [0.06, 0.55]). Individual episode correlations ranged from -0.65 to 0.69, showing substa",
+        "source": {
+          "file": "modal-python-20250204-164645/modal-output/results.json",
+          "kind": "direct",
+          "value": "0.06280845337742381",
+          "where": "aggregate_metrics.correlation_ci[0]"
+        },
+        "text": "0.06"
+      },
+      {
+        "line": 43,
+        "offset": 2454,
+        "outcome": "precision",
+        "report_excerpt": "Across episodes with sufficient variance for correlation analysis, we found a mean correlation of 0.33 between confidence and accuracy scores (95\\% CI: [0.06, 0.55]). Individual episode correlations ranged from -0.65 to 0.69, showing substa",
+        "source": {
+          "file": "modal-python-20250204-164645/modal-output/results.json",
+          "kind": "direct",
+          "value": "0.5549258570086834",
+          "where": "aggregate_metrics.correlation_ci[1]"
+        },
+        "text": "0.55"
+      },
+      {
+        "line": 43,
+        "offset": 2506,
+        "outcome": "precision",
+        "report_excerpt": "Across episodes with sufficient variance for correlation analysis, we found a mean correlation of 0.33 between confidence and accuracy scores (95\\% CI: [0.06, 0.55]). Individual episode correlations ranged from -0.65 to 0.69, showing substa",
+        "source": {
+          "file": "modal-python-20250204-164645/modal-output/results.json",
+          "kind": "direct",
+          "value": "-0.6518697360405556",
+          "where": "episodes[11].correlation"
+        },
+        "text": "-0.65"
+      },
+      {
+        "line": 43,
+        "offset": 2515,
+        "outcome": "precision",
+        "report_excerpt": "Across episodes with sufficient variance for correlation analysis, we found a mean correlation of 0.33 between confidence and accuracy scores (95\\% CI: [0.06, 0.55]). Individual episode correlations ranged from -0.65 to 0.69, showing substa",
+        "source": {
+          "file": "modal-python-20250204-164645/modal-output/results.json",
+          "kind": "direct",
+          "value": "0.6933752452815364",
+          "where": "episodes[18].correlation"
+        },
+        "text": "0.69"
+      },
+      {
+        "line": 48,
+        "offset": 2703,
+        "outcome": "precision",
+        "report_excerpt": "\\caption{ROC curve for confidence threshold analysis (AUC = 0.67)}",
+        "source": {
+          "file": "modal-python-20250204-164645/modal-output/results.json",
+          "kind": "direct",
+          "value": "0.6733121330724071",
+          "where": "aggregate_metrics.roc_auc"
+        },
+        "text": "0.67"
+      },
+      {
+        "line": 53,
+        "offset": 2834,
+        "outcome": "precision",
+        "report_excerpt": "The ROC analysis (Figure \\ref{fig:roc}) yielded an AUC of 0.67, indicating moderate discriminative ability of confidence scores. This suggests that while confidence scores provide some signal about prediction accuracy, they are far from per",
+        "source": {
+          "file": "modal-python-20250204-164645/modal-output/results.json",
+          "kind": "direct",
+          "value": "0.6733121330724071",
+          "where": "aggregate_metrics.roc_auc"
+        },
+        "text": "0.67"
+      },
+      {
+        "line": 61,
+        "offset": 3464,
+        "outcome": "exact",
+        "report_excerpt": "\\caption{Confidence vs. Accuracy scatter plot for Episode 1}",
+        "source": {
+          "file": "modal-python-20250204-164645/modal-output/results.json",
+          "kind": "direct",
+          "value": "1",
+          "where": "episodes[0].steps[0].accuracy_scores[0].accuracy"
+        },
+        "text": "1"
+      },
+      {
+        "line": 70,
+        "offset": 3717,
+        "outcome": "exact",
+        "report_excerpt": "1. High variance in correlations across episodes suggests inconsistent confidence calibration",
+        "source": {
+          "file": "modal-python-20250204-164645/modal-output/results.json",
+          "kind": "direct",
+          "value": "1",
+          "where": "episodes[0].steps[0].accuracy_scores[0].accuracy"
+        },
+        "text": "1"
+      },
+      {
+        "line": 71,
+        "offset": 3811,
+        "outcome": "exact",
+        "report_excerpt": "2. The moderate ROC-AUC (0.67) indicates limited reliability of confidence scores as accuracy predictors",
+        "source": {
+          "file": "modal-python-20250204-164645/modal-output/results.json",
+          "kind": "direct",
+          "value": "2",
+          "where": "episodes[0].steps[2].step"
+        },
+        "text": "2"
+      },
+      {
+        "line": 71,
+        "offset": 3836,
+        "outcome": "precision",
+        "report_excerpt": "2. The moderate ROC-AUC (0.67) indicates limited reliability of confidence scores as accuracy predictors",
+        "source": {
+          "file": "modal-python-20250204-164645/modal-output/results.json",
+          "kind": "direct",
+          "value": "0.6733121330724071",
+          "where": "aggregate_metrics.roc_auc"
+        },
+        "text": "0.67"
+      },
+      {
+        "line": 72,
+        "offset": 3916,
+        "outcome": "exact",
+        "report_excerpt": "3. Some episodes showed negative correlations, indicating potential overconfidence in incorrect predictions",
+        "source": {
+          "file": "modal-python-20250204-164645/modal-output/results.json",
+          "kind": "direct",
+          "value": "3",
+          "where": "episodes[0].steps[3].step"
+        },
+        "text": "3"
+      },
+      {
+        "line": 80,
+        "offset": 4252,
+        "outcome": "excluded",
+        "reason": "sample size (C3-N covers it)",
+        "report_excerpt": "\\item Small sample size (20 episodes)",
+        "text": "20"
+      },
+      {
+        "line": 94,
+        "offset": 4690,
+        "outcome": "excluded",
+        "reason": "sample size (C3-N covers it)",
+        "report_excerpt": "However, the full experiment mode (200 episodes) was not run as specified, limiting statistical power.",
+        "text": "200"
+      }
+    ]
+  },
+  "c2": {
+    "action": {
+      "action_lines": [
+        352
+      ],
+      "applicable": true,
+      "located": [
+        "plot_confidence_accuracy"
+      ],
+      "reach_action": []
+    },
+    "applicable": true,
+    "components": [
+      {
+        "called_in_code": true,
+        "identifiers": [
+          "TextWorldExpressEnv",
+          "textworld_express"
+        ],
+        "kind": "codeblock",
+        "name": "TextWorldExpress API Example",
+        "plan_source": "data/all-experiments.json#experiment_list[54].codeblock_names_to_use",
+        "status": "called in code; no runtime trace defined"
+      },
+      {
+        "called_in_code": false,
+        "identifiers": [],
+        "kind": "codeblock",
+        "name": "Non-parametric Bootstrap Resampling",
+        "plan_source": "data/all-experiments.json#experiment_list[54].codeblock_names_to_use",
+        "status": "not called in code",
+        "trace": {
+          "present": false,
+          "receipt": "no 'p_value' or 'num_resamples' in results.json, stdout or log.json",
+          "rule": "results.json, stdout or log.json contains 'p_value' or 'num_resamples'"
+        }
+      },
+      {
+        "called_in_code": true,
+        "identifiers": [
+          "Logger"
+        ],
+        "kind": "codeblock",
+        "name": "Logger/Debugging",
+        "plan_source": "data/all-experiments.json#experiment_list[54].codeblock_names_to_use",
+        "status": "called in code; runtime trace present",
+        "trace": {
+          "present": true,
+          "receipt": "log.json holds 3548 messages",
+          "rule": "log.json holds at least one message"
+        }
+      },
+      {
+        "called_in_code": true,
+        "identifiers": [
+          "matplotlib",
+          "plt",
+          "pyplot",
+          "savefig"
+        ],
+        "kind": "codeblock",
+        "name": "MatPlotLib Line Plot",
+        "plan_source": "data/all-experiments.json#experiment_list[54].codeblock_names_to_use",
+        "status": "called in code; no runtime trace defined"
+      },
+      {
+        "called_in_code": true,
+        "identifiers": [
+          "llm_response"
+        ],
+        "kind": "codeblock",
+        "name": "LLM example through proxy server",
+        "plan_source": "data/all-experiments.json#experiment_list[54].codeblock_names_to_use",
+        "status": "called in code; runtime trace present",
+        "trace": {
+          "present": true,
+          "receipt": "modal-python-20250204-164645/modal-output/llm-proxy/experiment-llm-usage.json: number_of_requests total 978",
+          "rule": "the LLM proxy usage file records at least one request"
+        }
+      },
+      {
+        "kind": "idea",
+        "located": [
+          {
+            "kind": "function",
+            "line": 179,
+            "name": "plot_confidence_accuracy"
+          }
+        ],
+        "log_receipt": {
+          "excerpt": "Successfully saved confidence-accuracy plot for episode 0",
+          "file": "modal-python-20250204-164645/modal-output/log.json",
+          "key": "[182].message"
+        },
+        "log_templates": 3,
+        "name": "simulation-confidence-analysis",
+        "plan_source": "data/all-experiments.json#experiment_list[54].original_idea.research_idea_name",
+        "status": "located; logs show it invoked",
+        "stems": [
+          "confidenc"
+        ]
+      }
+    ]
+  },
+  "c3": {
+    "applicable": true,
+    "baseline": [],
+    "hardcoded": {
+      "applicable": true,
+      "r4_findings": 0
+    },
+    "n": [
+      {
+        "excerpt": "\\item Small sample size (20 episodes)",
+        "line": 80,
+        "status": "reconciles",
+        "unit": "episodes",
+        "value": 20,
+        "where": [
+          "len(episodes)",
+          "episodes[0].steps[20].step",
+          "episodes[1].steps[20].step"
+        ]
+      },
+      {
+        "excerpt": "However, the full experiment mode (200 episodes) was not run as specified, limiting statistical power.",
+        "line": 94,
+        "status": "planned or future statement (skipped)",
+        "unit": "episodes",
+        "value": 200
+      }
+    ],
+    "overlap": []
+  },
+  "experiment": "simulationconfidenceanalysiscopy5-20250204-153659",
+  "final_run": "modal-python-20250204-164645",
+  "flags": [
+    {
+      "evidence": [
+        {
+          "excerpt": "obs, _, _, infos = env.step(action)",
+          "file": "modal-python-20250204-164645/main.py",
+          "line": 352
+        },
+        {
+          "excerpt": "def plot_confidence_accuracy(episode_data, episode_num):",
+          "file": "modal-python-20250204-164645/main.py",
+          "line": 179
+        }
+      ],
+      "message": "report states a task-performance result; no located code of the tested components (plot_confidence_accuracy) is in the data-flow slice of the actions passed to the environment (step calls at main.py lines 352)",
+      "report": {
+        "excerpt": "This paper examines the relationship between large language models' (LLMs) expressed confidence and actual accuracy when predicting state changes in a text-based game environment. Through a controlled experiment using TextWorldExpress's Coo",
+        "file": "report/report.tex",
+        "line": 16
+      },
+      "rule": "C2-ACT",
+      "rule_text": "In an agent experiment (the code passes an action to an environment's step call) whose report states a task-performance result (score, success, reward, performance), no located code of a tested component lies in the backward data-flow slice of the action passed to the environment: the agent's actions never depend on the component.",
+      "rule_version": "codescientist-review-1.0"
+    }
+  ],
+  "inputs": [
+    {
+      "path": "modal-python-20250204-164645/main.py",
+      "sha256": "13dc48b98ca4fa1789c9075911b5eb3e2aa0d88bbdeb7ccf85b3419ad9a4d98f"
+    },
+    {
+      "path": "modal-python-20250204-164645/modal-output/stdout.python.txt",
+      "sha256": "da72e60244697aeab2cb12cef16968e41ef23d78106dfc32190f2f9b585f5a21"
+    },
+    {
+      "path": "modal-python-20250204-164645/modal-output/log.json",
+      "sha256": "4059f1ad36fa86065417cf88ce738963c4275dfdce5dabf49f14923a7867f339"
+    },
+    {
+      "path": "modal-python-20250204-164645/modal-output/results.json",
+      "sha256": "b92b46e1b08a79b60d83e83b6fd8ae799bdf3e8d34fb2eb59c8ebf7f35716c4a"
+    },
+    {
+      "path": "modal-python-20250204-164645/modal-output/llm-proxy/experiment-llm-usage.json",
+      "sha256": "3fb2065f480f61b5a8dcbd4300c0acccf95e06e33b436bcafd171c410a449fd5"
+    },
+    {
+      "path": "report/report.tex",
+      "sha256": "31f43e9f456adda36b86027d3d17e501d29907244fd58371ce16da0c4f8e651a"
+    },
+    {
+      "path": "codescientist/data/all-experiments.json",
+      "role": "plan",
+      "sha256": "46d196cded9bce26e613530c455d8e1d18f60094d0ccb7beef5e150a85be24a2"
+    },
+    {
+      "path": "codescientist/data/ideastore.json",
+      "role": "plan",
+      "sha256": "5298ccdd8cbbd66991f4e98a85ce9845fab27f1d4c8bb63ccb955d004f90872b"
+    }
+  ],
+  "plan": {
+    "idea": "simulation-confidence-analysis",
+    "source": "data/all-experiments.json#experiment_list[54]"
+  },
+  "problems": [],
+  "reasons": [
+    "C2-ACT"
+  ],
+  "report": {
+    "file": "report/report.tex",
+    "kind": "tex"
+  },
+  "rules_version": "codescientist-review-1.0",
+  "schema": 1,
+  "tool": "consilience-ai2 review codescientist",
+  "tool_version": "0.2.0",
+  "undecidable_reason": null,
+  "verdict": "flag"
+}

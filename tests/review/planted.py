@@ -50,7 +50,7 @@ def run_episode(env, use_graph, seed):
         obs, score, done, info = env.step(action)
         if done:
             break
-    ok, text = llm_response("Summarise the episode", "gpt-4o-mini")
+    ok, text = llm_response("Summarise the episode", "test-model")
     return score
 
 
@@ -170,7 +170,7 @@ def build(root: Path, name: str) -> Path:
         stdout += "{'p_value': 0.0012, 'num_resamples': 10000}\n"
     (out / "stdout.python.txt").write_text(stdout)
     (out / "llm-proxy" / "experiment-llm-usage.json").write_text(json.dumps(
-        {"usage": {"gpt-4o-mini": {"number_of_requests": requests}}}))
+        {"usage": {"test-model": {"number_of_requests": requests}}}))
     (d / "report" / "report.tex").write_text(report)
     return d
 

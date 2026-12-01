@@ -1,0 +1,624 @@
+{
+  "c1": {
+    "applicable": true,
+    "counts": {
+      "exact": 6,
+      "excluded": 15,
+      "not found": 2,
+      "precision": 4
+    },
+    "numbers": [
+      {
+        "line": 17,
+        "offset": 602,
+        "outcome": "excluded",
+        "reason": "sample size (C3-N covers it)",
+        "report_excerpt": "This paper evaluates the effectiveness of a goal-tracking ReAct agent compared to a random baseline in TextWorldExpress cooking games. The agent combines ReAct's think-then-act architecture with explicit goal confidence tracking across four",
+        "text": "5"
+      },
+      {
+        "line": 17,
+        "offset": 614,
+        "outcome": "excluded",
+        "reason": "sample size (C3-N covers it)",
+        "report_excerpt": "This paper evaluates the effectiveness of a goal-tracking ReAct agent compared to a random baseline in TextWorldExpress cooking games. The agent combines ReAct's think-then-act architecture with explicit goal confidence tracking across four",
+        "text": "25"
+      },
+      {
+        "line": 17,
+        "offset": 748,
+        "outcome": "precision",
+        "report_excerpt": "This paper evaluates the effectiveness of a goal-tracking ReAct agent compared to a random baseline in TextWorldExpress cooking games. The agent combines ReAct's think-then-act architecture with explicit goal confidence tracking across four",
+        "source": {
+          "file": "modal-python-20250204-153122/modal-output/results.json",
+          "kind": "direct",
+          "value": "0.3225",
+          "where": "statistical_analysis.p_value"
+        },
+        "text": "0.32"
+      },
+      {
+        "line": 28,
+        "offset": 1833,
+        "outcome": "exact",
+        "report_excerpt": "\\item A goal tracking module that maintains confidence scores (0-1) for four cooking-related goals: cook meal, prepare breakfast, make dinner, and cook recipe",
+        "source": {
+          "file": "modal-python-20250204-153122/modal-output/results.json",
+          "kind": "direct",
+          "value": "0.0",
+          "where": "raw_results.random_agent[3].score"
+        },
+        "text": "0"
+      },
+      {
+        "line": 28,
+        "offset": 1835,
+        "outcome": "excluded",
+        "reason": "identifier or range",
+        "report_excerpt": "\\item A goal tracking module that maintains confidence scores (0-1) for four cooking-related goals: cook meal, prepare breakfast, make dinner, and cook recipe",
+        "text": "1"
+      },
+      {
+        "line": 35,
+        "offset": 2151,
+        "outcome": "excluded",
+        "reason": "reference",
+        "report_excerpt": "\\item 3 locations, 2 ingredients, 2 distractor items, no doors",
+        "text": "3"
+      },
+      {
+        "line": 35,
+        "offset": 2164,
+        "outcome": "excluded",
+        "reason": "setup constant (equals a code literal; C3 covers setup)",
+        "report_excerpt": "\\item 3 locations, 2 ingredients, 2 distractor items, no doors",
+        "text": "2"
+      },
+      {
+        "line": 35,
+        "offset": 2179,
+        "outcome": "excluded",
+        "reason": "setup constant (equals a code literal; C3 covers setup)",
+        "report_excerpt": "\\item 3 locations, 2 ingredients, 2 distractor items, no doors",
+        "text": "2"
+      },
+      {
+        "line": 36,
+        "offset": 2218,
+        "outcome": "excluded",
+        "reason": "sample size (C3-N covers it)",
+        "report_excerpt": "\\item 5 unique games with 5 episodes each (25 total episodes)",
+        "text": "5"
+      },
+      {
+        "line": 36,
+        "offset": 2238,
+        "outcome": "excluded",
+        "reason": "sample size (C3-N covers it)",
+        "report_excerpt": "\\item 5 unique games with 5 episodes each (25 total episodes)",
+        "text": "5"
+      },
+      {
+        "line": 36,
+        "offset": 2255,
+        "outcome": "excluded",
+        "reason": "sample size (C3-N covers it)",
+        "report_excerpt": "\\item 5 unique games with 5 episodes each (25 total episodes)",
+        "text": "25"
+      },
+      {
+        "line": 37,
+        "offset": 2292,
+        "outcome": "exact",
+        "report_excerpt": "\\item Maximum 30 steps per episode",
+        "source": {
+          "file": "modal-python-20250204-153122/modal-output/results.json",
+          "kind": "direct",
+          "value": "30",
+          "where": "config.max_steps"
+        },
+        "text": "30"
+      },
+      {
+        "line": 47,
+        "offset": 2634,
+        "outcome": "exact",
+        "report_excerpt": "Primary metrics included game score and goal confidence evolution. Statistical comparison used bootstrap resampling with 10,000 samples.",
+        "source": {
+          "file": "modal-python-20250204-153122/modal-output/results.json",
+          "kind": "direct",
+          "value": "10000",
+          "where": "statistical_analysis.num_resamples"
+        },
+        "text": "10,000"
+      },
+      {
+        "line": 52,
+        "offset": 2752,
+        "outcome": "precision",
+        "report_excerpt": "The goal-tracking agent achieved a mean score of 0.147 (SD=0.083) compared to 0.134 (SD=0.116) for random actions. Bootstrap analysis found no significant difference between conditions (p=0.323).",
+        "source": {
+          "file": "modal-python-20250204-153122/modal-output/results.json",
+          "kind": "direct",
+          "value": "0.14738095238095236",
+          "where": "statistical_analysis.mean_experimental"
+        },
+        "text": "0.147"
+      },
+      {
+        "line": 52,
+        "offset": 2762,
+        "outcome": "not found",
+        "r3": {
+          "class": "true mismatch"
+        },
+        "report_excerpt": "The goal-tracking agent achieved a mean score of 0.147 (SD=0.083) compared to 0.134 (SD=0.116) for random actions. Bootstrap analysis found no significant difference between conditions (p=0.323).",
+        "text": "0.083"
+      },
+      {
+        "line": 52,
+        "offset": 2781,
+        "outcome": "precision",
+        "report_excerpt": "The goal-tracking agent achieved a mean score of 0.147 (SD=0.083) compared to 0.134 (SD=0.116) for random actions. Bootstrap analysis found no significant difference between conditions (p=0.323).",
+        "source": {
+          "file": "modal-python-20250204-153122/modal-output/results.json",
+          "kind": "direct",
+          "value": "0.13423809523809524",
+          "where": "statistical_analysis.mean_baseline"
+        },
+        "text": "0.134"
+      },
+      {
+        "line": 52,
+        "offset": 2791,
+        "outcome": "not found",
+        "r3": {
+          "class": "true mismatch"
+        },
+        "report_excerpt": "The goal-tracking agent achieved a mean score of 0.147 (SD=0.083) compared to 0.134 (SD=0.116) for random actions. Bootstrap analysis found no significant difference between conditions (p=0.323).",
+        "text": "0.116"
+      },
+      {
+        "line": 52,
+        "offset": 2891,
+        "outcome": "precision",
+        "report_excerpt": "The goal-tracking agent achieved a mean score of 0.147 (SD=0.083) compared to 0.134 (SD=0.116) for random actions. Bootstrap analysis found no significant difference between conditions (p=0.323).",
+        "source": {
+          "file": "modal-python-20250204-153122/modal-output/results.json",
+          "kind": "direct",
+          "value": "0.3225",
+          "where": "statistical_analysis.p_value"
+        },
+        "text": "0.323"
+      },
+      {
+        "line": 57,
+        "offset": 3103,
+        "outcome": "exact",
+        "report_excerpt": "\\item \"Cook recipe\" consistently emerged as the highest confidence goal, typically ranging from 0.7-0.9",
+        "source": {
+          "file": "modal-python-20250204-153122/modal-output/results.json",
+          "kind": "direct",
+          "value": "0.7",
+          "where": "raw_results.goal_confidence_histories[0][2].cook meal"
+        },
+        "text": "0.7"
+      },
+      {
+        "line": 57,
+        "offset": 3107,
+        "outcome": "excluded",
+        "reason": "identifier or range",
+        "report_excerpt": "\\item \"Cook recipe\" consistently emerged as the highest confidence goal, typically ranging from 0.7-0.9",
+        "text": "0.9"
+      },
+      {
+        "line": 58,
+        "offset": 3165,
+        "outcome": "exact",
+        "report_excerpt": "\\item \"Cook meal\" maintained moderate confidence (0.6-0.7)",
+        "source": {
+          "file": "modal-python-20250204-153122/modal-output/results.json",
+          "kind": "direct",
+          "value": "0.6",
+          "where": "raw_results.goal_confidence_histories[0][1].cook meal"
+        },
+        "text": "0.6"
+      },
+      {
+        "line": 58,
+        "offset": 3169,
+        "outcome": "excluded",
+        "reason": "identifier or range",
+        "report_excerpt": "\\item \"Cook meal\" maintained moderate confidence (0.6-0.7)",
+        "text": "0.7"
+      },
+      {
+        "line": 59,
+        "offset": 3247,
+        "outcome": "exact",
+        "report_excerpt": "\\item \"Make dinner\" and \"prepare breakfast\" showed lower confidence (0.2-0.5)",
+        "source": {
+          "file": "modal-python-20250204-153122/modal-output/results.json",
+          "kind": "direct",
+          "value": "0.2",
+          "where": "raw_results.random_agent[7].score"
+        },
+        "text": "0.2"
+      },
+      {
+        "line": 59,
+        "offset": 3251,
+        "outcome": "excluded",
+        "reason": "identifier or range",
+        "report_excerpt": "\\item \"Make dinner\" and \"prepare breakfast\" showed lower confidence (0.2-0.5)",
+        "text": "0.5"
+      },
+      {
+        "line": 60,
+        "offset": 3311,
+        "outcome": "excluded",
+        "reason": "setup constant (equals a code literal; C3 covers setup)",
+        "report_excerpt": "\\item Goal confidences typically stabilized within 2-3 steps and remained relatively static",
+        "text": "2"
+      },
+      {
+        "line": 60,
+        "offset": 3313,
+        "outcome": "excluded",
+        "reason": "identifier or range",
+        "report_excerpt": "\\item Goal confidences typically stabilized within 2-3 steps and remained relatively static",
+        "text": "3"
+      },
+      {
+        "line": 78,
+        "offset": 4105,
+        "outcome": "excluded",
+        "reason": "sample size (C3-N covers it)",
+        "report_excerpt": "\\item Small sample size (25 episodes)",
+        "text": "25"
+      }
+    ]
+  },
+  "c2": {
+    "action": {
+      "action_lines": [
+        170,
+        199
+      ],
+      "applicable": true,
+      "located": [
+        "GoalTrackingReActAgent",
+        "plot_goal_confidences"
+      ],
+      "reach_action": [
+        "GoalTrackingReActAgent"
+      ]
+    },
+    "applicable": true,
+    "components": [
+      {
+        "called_in_code": true,
+        "identifiers": [
+          "TextWorldExpressEnv",
+          "textworld_express"
+        ],
+        "kind": "codeblock",
+        "name": "TextWorldExpress API Example",
+        "plan_source": "data/all-experiments.json#experiment_list[32].codeblock_names_to_use",
+        "status": "called in code; no runtime trace defined"
+      },
+      {
+        "called_in_code": true,
+        "identifiers": [
+          "Logger"
+        ],
+        "kind": "codeblock",
+        "name": "Logger/Debugging",
+        "plan_source": "data/all-experiments.json#experiment_list[32].codeblock_names_to_use",
+        "status": "called in code; runtime trace present",
+        "trace": {
+          "present": true,
+          "receipt": "log.json holds 1967 messages",
+          "rule": "log.json holds at least one message"
+        }
+      },
+      {
+        "called_in_code": true,
+        "identifiers": [
+          "bootstrap_resampling"
+        ],
+        "kind": "codeblock",
+        "name": "Non-parametric Bootstrap Resampling",
+        "plan_source": "data/all-experiments.json#experiment_list[32].codeblock_names_to_use",
+        "status": "called in code; runtime trace present",
+        "trace": {
+          "present": true,
+          "receipt": "modal-python-20250204-153122/modal-output/results.json line 3060: 'p_value'",
+          "rule": "results.json, stdout or log.json contains 'p_value' or 'num_resamples'"
+        }
+      },
+      {
+        "called_in_code": true,
+        "identifiers": [
+          "matplotlib",
+          "plt",
+          "pyplot",
+          "savefig"
+        ],
+        "kind": "codeblock",
+        "name": "MatPlotLib Line Plot",
+        "plan_source": "data/all-experiments.json#experiment_list[32].codeblock_names_to_use",
+        "status": "called in code; no runtime trace defined"
+      },
+      {
+        "called_in_code": null,
+        "identifiers": [],
+        "kind": "codeblock",
+        "name": "ReAct Agent Example",
+        "plan_source": "data/all-experiments.json#experiment_list[32].codeblock_names_to_use",
+        "status": "no identifiers defined"
+      },
+      {
+        "called_in_code": true,
+        "identifiers": [
+          "llm_response"
+        ],
+        "kind": "codeblock",
+        "name": "LLM example through proxy server",
+        "plan_source": "data/all-experiments.json#experiment_list[32].codeblock_names_to_use",
+        "status": "called in code; runtime trace present",
+        "trace": {
+          "present": true,
+          "receipt": "modal-python-20250204-153122/modal-output/llm-proxy/experiment-llm-usage.json: number_of_requests total 1395",
+          "rule": "the LLM proxy usage file records at least one request"
+        }
+      },
+      {
+        "kind": "idea",
+        "located": [
+          {
+            "kind": "class",
+            "line": 42,
+            "name": "GoalTrackingReActAgent"
+          },
+          {
+            "kind": "function",
+            "line": 207,
+            "name": "plot_goal_confidences"
+          }
+        ],
+        "log_receipt": {
+          "excerpt": "Updating goal confidences based on observation: You are in the kitchen. In one part of the room you see a stove. There is also an oven. You also see a fridge that is closed. In another part of the room you see a counter that has a knife, an",
+          "file": "modal-python-20250204-153122/modal-output/log.json",
+          "key": "[5].message"
+        },
+        "log_templates": 13,
+        "name": "simple-goal-explorer",
+        "plan_source": "data/all-experiments.json#experiment_list[32].original_idea.research_idea_name",
+        "status": "located; logs show it invoked",
+        "stems": [
+          "explor",
+          "goal"
+        ]
+      },
+      {
+        "kind": "build",
+        "located": [
+          {
+            "kind": "class",
+            "line": 42,
+            "name": "GoalTrackingReActAgent"
+          },
+          {
+            "kind": "function",
+            "line": 207,
+            "name": "plot_goal_confidences"
+          }
+        ],
+        "log_receipt": {
+          "excerpt": "Updating goal confidences based on observation: You are in the kitchen. In one part of the room you see a stove. There is also an oven. You also see a fridge that is closed. In another part of the room you see a counter that has a knife, an",
+          "file": "modal-python-20250204-153122/modal-output/log.json",
+          "key": "[5].message"
+        },
+        "log_templates": 13,
+        "name": "Simple Goal Tracker",
+        "plan_source": "data/all-experiments.json#experiment_list[32].original_idea.research_idea_required_code_and_resources",
+        "status": "located; logs show it invoked",
+        "stems": [
+          "goal",
+          "track"
+        ]
+      }
+    ]
+  },
+  "c3": {
+    "applicable": true,
+    "baseline": [
+      {
+        "evidence": {
+          "excerpt": "the random module feeds the action passed to the environment",
+          "file": "modal-python-20250204-153122/main.py",
+          "line": 170
+        },
+        "kind": "random",
+        "line": 17,
+        "phrase": "random baseline",
+        "status": "executed"
+      }
+    ],
+    "hardcoded": {
+      "applicable": true,
+      "r4_findings": 0
+    },
+    "n": [
+      {
+        "excerpt": "This paper evaluates the effectiveness of a goal-tracking ReAct agent compared to a random baseline in TextWorldExpress cooking games. The agent combines ReAct's think-then-act architecture with explicit goal confidence tracking across four",
+        "line": 17,
+        "status": "reconciles",
+        "unit": "games",
+        "value": 5,
+        "where": [
+          "distinct(raw_results.random_agent[*].steps)",
+          "raw_results.react_agent[2].steps",
+          "raw_results.react_agent[5].steps"
+        ]
+      },
+      {
+        "excerpt": "This paper evaluates the effectiveness of a goal-tracking ReAct agent compared to a random baseline in TextWorldExpress cooking games. The agent combines ReAct's think-then-act architecture with explicit goal confidence tracking across four",
+        "line": 17,
+        "status": "reconciles",
+        "unit": "episodes",
+        "value": 25,
+        "where": [
+          "len(raw_results.random_agent)",
+          "len(raw_results.react_agent)",
+          "len(raw_results.goal_confidence_histories)"
+        ]
+      },
+      {
+        "excerpt": "\\item 5 unique games with 5 episodes each (25 total episodes)",
+        "line": 36,
+        "status": "reconciles",
+        "unit": "games",
+        "value": 5,
+        "where": [
+          "distinct(raw_results.random_agent[*].steps)",
+          "raw_results.react_agent[2].steps",
+          "raw_results.react_agent[5].steps"
+        ]
+      },
+      {
+        "excerpt": "\\item 5 unique games with 5 episodes each (25 total episodes)",
+        "line": 36,
+        "status": "reconciles",
+        "unit": "episodes",
+        "value": 5,
+        "where": [
+          "distinct(raw_results.random_agent[*].steps)",
+          "raw_results.react_agent[2].steps",
+          "raw_results.react_agent[5].steps"
+        ]
+      },
+      {
+        "excerpt": "\\item 5 unique games with 5 episodes each (25 total episodes)",
+        "line": 36,
+        "status": "reconciles",
+        "unit": "episodes",
+        "value": 25,
+        "where": [
+          "len(raw_results.random_agent)",
+          "len(raw_results.react_agent)",
+          "len(raw_results.goal_confidence_histories)"
+        ]
+      },
+      {
+        "excerpt": "\\item Small sample size (25 episodes)",
+        "line": 78,
+        "status": "reconciles",
+        "unit": "episodes",
+        "value": 25,
+        "where": [
+          "len(raw_results.random_agent)",
+          "len(raw_results.react_agent)",
+          "len(raw_results.goal_confidence_histories)"
+        ]
+      }
+    ],
+    "overlap": []
+  },
+  "experiment": "simplegoalexplorercopy3-20250204-151108",
+  "final_run": "modal-python-20250204-153122",
+  "flags": [
+    {
+      "evidence": [
+        {
+          "excerpt": "searched: every numeric leaf, 60 declared recomputations, 2011 printed numbers",
+          "file": "modal-python-20250204-153122/modal-output/results.json",
+          "key": null
+        }
+      ],
+      "message": "report states 0.083; no results value, printed number or declared recomputation agrees with it",
+      "report": {
+        "excerpt": "The goal-tracking agent achieved a mean score of 0.147 (SD=0.083) compared to 0.134 (SD=0.116) for random actions. Bootstrap analysis found no significant difference between conditions (p=0.323).",
+        "file": "report/report.tex",
+        "line": 52
+      },
+      "rule": "C1-NOTFOUND",
+      "rule_text": "A number stated in the report (population defined in C1 below) agrees with no value in the run's results files: not as written, not at the precision the report states, and not by a declared recomputation (mean, count, percentage, difference).",
+      "rule_version": "codescientist-review-1.0"
+    },
+    {
+      "evidence": [
+        {
+          "excerpt": "searched: every numeric leaf, 60 declared recomputations, 2011 printed numbers",
+          "file": "modal-python-20250204-153122/modal-output/results.json",
+          "key": null
+        }
+      ],
+      "message": "report states 0.116; no results value, printed number or declared recomputation agrees with it",
+      "report": {
+        "excerpt": "The goal-tracking agent achieved a mean score of 0.147 (SD=0.083) compared to 0.134 (SD=0.116) for random actions. Bootstrap analysis found no significant difference between conditions (p=0.323).",
+        "file": "report/report.tex",
+        "line": 52
+      },
+      "rule": "C1-NOTFOUND",
+      "rule_text": "A number stated in the report (population defined in C1 below) agrees with no value in the run's results files: not as written, not at the precision the report states, and not by a declared recomputation (mean, count, percentage, difference).",
+      "rule_version": "codescientist-review-1.0"
+    }
+  ],
+  "inputs": [
+    {
+      "path": "modal-python-20250204-153122/main.py",
+      "sha256": "dd22677b4edc9b67f386239d81e23fdc19ec3dd8a1654f116d0d1025c4ec420a"
+    },
+    {
+      "path": "modal-python-20250204-153122/modal-output/stdout.python.txt",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "modal-python-20250204-153122/modal-output/log.json",
+      "sha256": "1aa6454eb877ace93a7979190a8cb5b51b172a728169b314ef353340f420e803"
+    },
+    {
+      "path": "modal-python-20250204-153122/modal-output/results.json",
+      "sha256": "b319d0d4fc8125059e5ae5366d56bcd5d115f11453f75bf5e64e340d98aaa978"
+    },
+    {
+      "path": "modal-python-20250204-153122/modal-output/llm-proxy/experiment-llm-usage.json",
+      "sha256": "53cf4a2ba5506b69082df254f37ea3ab0055511f1746a0fb89fa1467b58b51ce"
+    },
+    {
+      "path": "report/report.tex",
+      "sha256": "c52a5d5d5873d0d695adeae1959f329537c3d97ad6ead2e87d50d91c875dda49"
+    },
+    {
+      "path": "codescientist/data/all-experiments.json",
+      "role": "plan",
+      "sha256": "46d196cded9bce26e613530c455d8e1d18f60094d0ccb7beef5e150a85be24a2"
+    },
+    {
+      "path": "codescientist/data/ideastore.json",
+      "role": "plan",
+      "sha256": "5298ccdd8cbbd66991f4e98a85ce9845fab27f1d4c8bb63ccb955d004f90872b"
+    }
+  ],
+  "plan": {
+    "idea": "simple-goal-explorer",
+    "source": "data/all-experiments.json#experiment_list[32]"
+  },
+  "problems": [],
+  "reasons": [
+    "C1-NOTFOUND"
+  ],
+  "report": {
+    "file": "report/report.tex",
+    "kind": "tex"
+  },
+  "rules_version": "codescientist-review-1.0",
+  "schema": 1,
+  "tool": "consilience-ai2 review codescientist",
+  "tool_version": "0.2.0",
+  "undecidable_reason": null,
+  "verdict": "flag"
+}
