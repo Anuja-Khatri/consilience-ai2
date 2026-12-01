@@ -1,6 +1,6 @@
 """CLI auto-discovery: core finds each component's subcommands; no edit when one is added.
 
-The component list is fixed: ``COMPONENTS = ("receipts", "audit", "reproduce", "fetch")``.
+The component list is fixed: ``COMPONENTS = ("receipts", "audit", "reproduce", "fetch", "review")``.
 For each name, ``discover`` imports ``consilience_ai2.<name>.cli`` and calls its
 ``register(subparsers)``. A component that is not there yet (no subpackage, or no
 ``cli.py``) is skipped quietly, so the skeleton and every partial branch still run. Any
@@ -21,7 +21,7 @@ import argparse
 import importlib
 from collections.abc import Sequence
 
-COMPONENTS: tuple[str, ...] = ("receipts", "audit", "reproduce", "fetch")
+COMPONENTS: tuple[str, ...] = ("receipts", "audit", "reproduce", "fetch", "review")
 PACKAGE = "consilience_ai2"
 
 
