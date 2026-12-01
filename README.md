@@ -8,13 +8,14 @@ released.
 
 ## At a glance
 
-- **What it checks:** three things in the outputs of AI research agents: whether each quote is word for word in its source, whether the numbers in a write-up appear in the run's own output, and whether a reproduction actually decides anything.
+- **What it checks:** the outputs of AI research agents: whether each quote is word for word in its source, whether the numbers in a write-up appear in the run's own output, whether a report matches its own code and logs, and whether a reproduction actually decides anything.
 - **Why it matters:** research agents write fluent reports full of citations and numbers. Checking them by hand does not scale, and a model reviewer can share the blind spots of the model it reviews. These checks give the same answer every time and show what they looked at.
 - **Who it is for:** people using or building AI research agents, especially Ai2's Asta tools, Theorizer, AutoDiscovery and CodeScientist.
 - **Tested on:** data that Ai2 and its collaborators released openly. In Theorizer's released export, 195 of 14,343 cited evidence links point to no evidence record.
+- **Latest test:** CodeScientist's released experiments, each report compared with its own results files, code and logs. What I found is in [docs/codescientist-reviewer/REPORT.md](docs/codescientist-reviewer/REPORT.md).
 - **Try it:** `pip install "git+https://github.com/Anuja-Khatri/consilience-ai2"`, then the commands in the table below.
 
-Part of [The Consilience](https://theconsilience.io), a verification layer for AI-for-science. All public repos: [github.com/Anuja-Khatri](https://github.com/Anuja-Khatri).
+Part of [The Consilience](https://theconsilience.io), a scientific AI verifier and cross-field discovery research platform. All public repos: [github.com/Anuja-Khatri](https://github.com/Anuja-Khatri).
 
 ## What this is
 
@@ -28,16 +29,17 @@ reviewers already in these tools**. They give the same answer every time, call n
 model, and show exactly what they checked, in a *receipt*. They are meant to help, not to
 replace any existing step or to grade anyone's work.
 
-Asta is Ai2's set of agents and research skills for science. The three tools here read
+Asta is Ai2's set of agents and research skills for science. The tools here read
 Asta's file formats as they are.
 
-## The three tools at a glance
+## The tools at a glance
 
 | Command | The question it helps answer | You give it | You get back |
 |---|---|---|---|
 | `consilience-ai2 receipts check` | Is each quoted piece of evidence word for word in its source, and does the claim stay within it in number and in certainty? | an Asta workspace (`evidence.yml`, `.qmd` files, `references.bib`) and, if you have them, the source texts | one note per item to look at, a receipt for every quote checked, a JSON report |
 | `consilience-ai2 audit run` | Do the numbers in an experiment's write-up appear in the run's output, and are the basic statistical checks in place: the n, a test, a baseline, control for many tests? | an AutoDiscovery run directory or a CodeScientist experiment directory | a result per experiment (`pass`, `flag` or `refuse`) with receipts, in `validity_audit.json` |
 | `consilience-ai2 reproduce check` | Does a reproduction measure the same thing as the original, could it decide at all, and do its numbers meet thresholds fixed in advance? | a reproduction record (YAML or JSON) | `reproduced`, `not reproduced` or `inconclusive`, with the reason, in `reproduction_verdict.json` |
+| `consilience-ai2 review codescientist` | Does a CodeScientist report match its own results files, code and logs? | a CodeScientist experiment directory | `flag` (with receipts), `no flag found` or `undecidable` per experiment, as JSON and markdown |
 
 AutoDiscovery is Ai2's agent that explores a dataset by proposing and testing hypotheses.
 
@@ -117,7 +119,7 @@ What the output means:
    as fixed first. `python examples/reproduce/demo_commit_order.py` shows the passing
    case.
 
-Each tool is explained in detail [below](#the-three-tools-in-detail).
+Each tool is explained in detail [below](#the-tools-in-detail).
 
 ## How to read the results
 
@@ -162,7 +164,7 @@ a clone of the repository.
 The design and every check code are in [docs/SPEC.md](docs/SPEC.md). Hook points and JSON
 schemas are in [docs/INTEGRATION.md](docs/INTEGRATION.md).
 
-## The three tools in detail
+## The tools in detail
 
 Each check has a short code, such as `E6` or `A1`. The code appears in every finding, so
 a finding can be looked up in the tool's document.
