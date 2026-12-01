@@ -180,3 +180,23 @@ Rules v1.0 are frozen from here. The next commit holds the preregistration.
   are in NUMBERS.md. No person reviewed the classes.
 - The planted-defect results (synthetic) are registered from the same fixtures as the
   tests.
+
+## 1 Dec 2026: summary
+
+- Built `consilience-ai2 review codescientist <dir>` (rules `codescientist-review-1.0`):
+  C1 number reconciliation, C2 component usage from the structured plans, and C3 setup
+  reconciliation. All checks are deterministic. Verdicts are kill-only, and every flag
+  has a receipt.
+- Tests: 9 planted defects, one per rule, each caught by exactly that rule, plus 2 clean
+  controls with no flag (synthetic). The full suite, lint, numbers lock, marketplace
+  check and secret scan pass (`make ci`, strict).
+- The preregistration was committed and pushed (`43d8cf6`) before R2. The rules package
+  is byte-identical between that commit and the results commit.
+- R1 (development): the paper's own graph example is flagged by C2-ACT.
+- R2 (frozen rules, unseen data, descriptive): 93 raw runs, with a receipt for each.
+  The counts are in NUMBERS.md. Some flags are parser limits, and REPORT.md names them.
+- R3: the unreconciled numbers were classified mechanically, with no manual review.
+- `audit run`, its rules and its published results are unchanged.
+- The open item is the ask to the CodeScientist authors: internal review notes for runs
+  outside Table 4, so that a blind test can be run.
+- `codescientist-reviewer` is merged into `main` and pushed.
