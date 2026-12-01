@@ -9,7 +9,7 @@ from consilience_ai2.core.registry import COMPONENTS, discover
 
 
 def test_component_list_is_fixed():
-    assert COMPONENTS == ("receipts", "audit", "reproduce", "fetch")
+    assert COMPONENTS == ("receipts", "audit", "reproduce", "fetch", "review")
 
 
 @pytest.fixture

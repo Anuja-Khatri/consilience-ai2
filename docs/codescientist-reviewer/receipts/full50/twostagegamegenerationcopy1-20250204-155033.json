@@ -1,0 +1,528 @@
+{
+  "c1": {
+    "applicable": true,
+    "counts": {
+      "derivable": 1,
+      "exact": 15,
+      "excluded": 6,
+      "precision": 4
+    },
+    "numbers": [
+      {
+        "line": 16,
+        "offset": 631,
+        "outcome": "exact",
+        "report_excerpt": "This paper investigates the effectiveness of single-stage versus two-stage approaches in generating text-based games using large language models. We conducted a controlled experiment comparing the generation of simple grid-world games with ",
+        "source": {
+          "file": "modal-python-20250204-203330/modal-output/results.json",
+          "kind": "direct",
+          "value": "1",
+          "where": "[2].generation_id"
+        },
+        "text": "100\\%"
+      },
+      {
+        "line": 27,
+        "offset": 1639,
+        "outcome": "exact",
+        "report_excerpt": "\\item \\textbf{Two-stage}: Sequential generation of (1) movement/inventory mechanics followed by (2) scoring/win conditions",
+        "source": {
+          "file": "modal-python-20250204-203330/modal-output/results.json",
+          "kind": "direct",
+          "value": "1",
+          "where": "[2].generation_id"
+        },
+        "text": "1"
+      },
+      {
+        "line": 27,
+        "offset": 1684,
+        "outcome": "exact",
+        "report_excerpt": "\\item \\textbf{Two-stage}: Sequential generation of (1) movement/inventory mechanics followed by (2) scoring/win conditions",
+        "source": {
+          "file": "modal-python-20250204-203330/modal-output/results.json",
+          "kind": "direct",
+          "value": "2",
+          "where": "[4].generation_id"
+        },
+        "text": "2"
+      },
+      {
+        "line": 33,
+        "offset": 1858,
+        "outcome": "excluded",
+        "reason": "ambiguous",
+        "report_excerpt": "\\item Player starting position at (1,1)",
+        "text": "1,1"
+      },
+      {
+        "line": 34,
+        "offset": 1873,
+        "outcome": "excluded",
+        "reason": "reference",
+        "report_excerpt": "\\item 2-3 randomly placed items",
+        "text": "2"
+      },
+      {
+        "line": 34,
+        "offset": 1875,
+        "outcome": "excluded",
+        "reason": "identifier or range",
+        "report_excerpt": "\\item 2-3 randomly placed items",
+        "text": "3"
+      },
+      {
+        "line": 37,
+        "offset": 2013,
+        "outcome": "exact",
+        "report_excerpt": "\\item Scoring (+1 per item)",
+        "source": {
+          "file": "modal-python-20250204-203330/modal-output/results.json",
+          "kind": "direct",
+          "value": "1",
+          "where": "[2].generation_id"
+        },
+        "text": "+1"
+      },
+      {
+        "line": 42,
+        "offset": 2127,
+        "outcome": "exact",
+        "report_excerpt": "We conducted 30 total generations (15 per method) across 5 games with 3 generations each. For each generation, we measured:",
+        "source": {
+          "excerpt": "Progress: 1/30 generations completed",
+          "file": "modal-python-20250204-203330/modal-output/log.json#message",
+          "kind": "printed",
+          "value": "30",
+          "where": "modal-python-20250204-203330/modal-output/log.json#message:18"
+        },
+        "text": "30"
+      },
+      {
+        "line": 42,
+        "offset": 2149,
+        "outcome": "exact",
+        "report_excerpt": "We conducted 30 total generations (15 per method) across 5 games with 3 generations each. For each generation, we measured:",
+        "source": {
+          "excerpt": "Progress: 15/30 generations completed",
+          "file": "modal-python-20250204-203330/modal-output/log.json#message",
+          "kind": "printed",
+          "value": "15",
+          "where": "modal-python-20250204-203330/modal-output/log.json#message:272"
+        },
+        "text": "15"
+      },
+      {
+        "line": 42,
+        "offset": 2171,
+        "outcome": "excluded",
+        "reason": "sample size (C3-N covers it)",
+        "report_excerpt": "We conducted 30 total generations (15 per method) across 5 games with 3 generations each. For each generation, we measured:",
+        "text": "5"
+      },
+      {
+        "line": 42,
+        "offset": 2184,
+        "outcome": "derivable",
+        "report_excerpt": "We conducted 30 total generations (15 per method) across 5 games with 3 generations each. For each generation, we measured:",
+        "source": {
+          "file": "modal-python-20250204-203330/modal-output/results.json",
+          "kind": "difference",
+          "value": "3.365524649620056",
+          "where": "|mean([game_id=game_0].generation_time_sec) - mean([game_id=game_2].generation_time_sec)|"
+        },
+        "text": "3"
+      },
+      {
+        "line": 55,
+        "offset": 2521,
+        "outcome": "exact",
+        "report_excerpt": "\\item Single-stage: 15/15 successful generations (100\\%)",
+        "source": {
+          "excerpt": "Progress: 15/30 generations completed",
+          "file": "modal-python-20250204-203330/modal-output/log.json#message",
+          "kind": "printed",
+          "value": "15",
+          "where": "modal-python-20250204-203330/modal-output/log.json#message:272"
+        },
+        "text": "15"
+      },
+      {
+        "line": 55,
+        "offset": 2524,
+        "outcome": "excluded",
+        "reason": "identifier or range",
+        "report_excerpt": "\\item Single-stage: 15/15 successful generations (100\\%)",
+        "text": "15"
+      },
+      {
+        "line": 55,
+        "offset": 2551,
+        "outcome": "exact",
+        "report_excerpt": "\\item Single-stage: 15/15 successful generations (100\\%)",
+        "source": {
+          "file": "modal-python-20250204-203330/modal-output/results.json",
+          "kind": "direct",
+          "value": "1",
+          "where": "[2].generation_id"
+        },
+        "text": "100\\%"
+      },
+      {
+        "line": 56,
+        "offset": 2579,
+        "outcome": "exact",
+        "report_excerpt": "\\item Two-stage: 15/15 successful generations (100\\%)",
+        "source": {
+          "excerpt": "Progress: 15/30 generations completed",
+          "file": "modal-python-20250204-203330/modal-output/log.json#message",
+          "kind": "printed",
+          "value": "15",
+          "where": "modal-python-20250204-203330/modal-output/log.json#message:272"
+        },
+        "text": "15"
+      },
+      {
+        "line": 56,
+        "offset": 2582,
+        "outcome": "excluded",
+        "reason": "identifier or range",
+        "report_excerpt": "\\item Two-stage: 15/15 successful generations (100\\%)",
+        "text": "15"
+      },
+      {
+        "line": 56,
+        "offset": 2609,
+        "outcome": "exact",
+        "report_excerpt": "\\item Two-stage: 15/15 successful generations (100\\%)",
+        "source": {
+          "file": "modal-python-20250204-203330/modal-output/results.json",
+          "kind": "direct",
+          "value": "1",
+          "where": "[2].generation_id"
+        },
+        "text": "100\\%"
+      },
+      {
+        "line": 67,
+        "offset": 2846,
+        "outcome": "precision",
+        "report_excerpt": "Average Generation Time (s) & 9.92 & 19.25 \\\\",
+        "source": {
+          "excerpt": "Calculated metrics for visualization: {\n  \"single\": {\n    \"success_rate\": 1.0,\n    \"mechanics_rate\": 1.0,\n    \"avg_time\": 9.922496032714843\n  },\n  \"two-stage\": {\n    \"success_rate\": 1.0,\n    \"mechanics_rate\": 1.0,\n    \"avg_time\": 19.2538268",
+          "file": "modal-python-20250204-203330/modal-output/log.json#message",
+          "kind": "printed",
+          "value": "9.922496032714843",
+          "where": "modal-python-20250204-203330/modal-output/log.json#message:556"
+        },
+        "text": "9.92"
+      },
+      {
+        "line": 67,
+        "offset": 2853,
+        "outcome": "precision",
+        "report_excerpt": "Average Generation Time (s) & 9.92 & 19.25 \\\\",
+        "source": {
+          "excerpt": "Calculated metrics for visualization: {\n  \"single\": {\n    \"success_rate\": 1.0,\n    \"mechanics_rate\": 1.0,\n    \"avg_time\": 9.922496032714843\n  },\n  \"two-stage\": {\n    \"success_rate\": 1.0,\n    \"mechanics_rate\": 1.0,\n    \"avg_time\": 19.2538268",
+          "file": "modal-python-20250204-203330/modal-output/log.json#message",
+          "kind": "printed",
+          "value": "19.253826840718588",
+          "where": "modal-python-20250204-203330/modal-output/log.json#message:556"
+        },
+        "text": "19.25"
+      },
+      {
+        "line": 68,
+        "offset": 2877,
+        "outcome": "exact",
+        "report_excerpt": "Success Rate & 100\\% & 100\\% \\\\",
+        "source": {
+          "file": "modal-python-20250204-203330/modal-output/results.json",
+          "kind": "direct",
+          "value": "1",
+          "where": "[2].generation_id"
+        },
+        "text": "100\\%"
+      },
+      {
+        "line": 68,
+        "offset": 2885,
+        "outcome": "exact",
+        "report_excerpt": "Success Rate & 100\\% & 100\\% \\\\",
+        "source": {
+          "file": "modal-python-20250204-203330/modal-output/results.json",
+          "kind": "direct",
+          "value": "1",
+          "where": "[2].generation_id"
+        },
+        "text": "100\\%"
+      },
+      {
+        "line": 69,
+        "offset": 2917,
+        "outcome": "exact",
+        "report_excerpt": "Mechanics Completion & 100\\% & 100\\% \\\\",
+        "source": {
+          "file": "modal-python-20250204-203330/modal-output/results.json",
+          "kind": "direct",
+          "value": "1",
+          "where": "[2].generation_id"
+        },
+        "text": "100\\%"
+      },
+      {
+        "line": 69,
+        "offset": 2925,
+        "outcome": "exact",
+        "report_excerpt": "Mechanics Completion & 100\\% & 100\\% \\\\",
+        "source": {
+          "file": "modal-python-20250204-203330/modal-output/results.json",
+          "kind": "direct",
+          "value": "1",
+          "where": "[2].generation_id"
+        },
+        "text": "100\\%"
+      },
+      {
+        "line": 86,
+        "offset": 3629,
+        "outcome": "precision",
+        "report_excerpt": "The results challenge the implicit hypothesis that a two-stage generation approach might produce more reliable or complete game implementations. Both methods achieved perfect success rates in generating functional games with all required me",
+        "source": {
+          "excerpt": "Calculated metrics for visualization: {\n  \"single\": {\n    \"success_rate\": 1.0,\n    \"mechanics_rate\": 1.0,\n    \"avg_time\": 9.922496032714843\n  },\n  \"two-stage\": {\n    \"success_rate\": 1.0,\n    \"mechanics_rate\": 1.0,\n    \"avg_time\": 19.2538268",
+          "file": "modal-python-20250204-203330/modal-output/log.json#message",
+          "kind": "printed",
+          "value": "19.253826840718588",
+          "where": "modal-python-20250204-203330/modal-output/log.json#message:556"
+        },
+        "text": "19.25"
+      },
+      {
+        "line": 86,
+        "offset": 3639,
+        "outcome": "precision",
+        "report_excerpt": "The results challenge the implicit hypothesis that a two-stage generation approach might produce more reliable or complete game implementations. Both methods achieved perfect success rates in generating functional games with all required me",
+        "source": {
+          "excerpt": "Calculated metrics for visualization: {\n  \"single\": {\n    \"success_rate\": 1.0,\n    \"mechanics_rate\": 1.0,\n    \"avg_time\": 9.922496032714843\n  },\n  \"two-stage\": {\n    \"success_rate\": 1.0,\n    \"mechanics_rate\": 1.0,\n    \"avg_time\": 19.2538268",
+          "file": "modal-python-20250204-203330/modal-output/log.json#message",
+          "kind": "printed",
+          "value": "9.922496032714843",
+          "where": "modal-python-20250204-203330/modal-output/log.json#message:556"
+        },
+        "text": "9.92"
+      },
+      {
+        "line": 92,
+        "offset": 3856,
+        "outcome": "exact",
+        "report_excerpt": "\\item Small sample size: 30 total generations may not be representative of larger-scale generation tasks",
+        "source": {
+          "excerpt": "Progress: 1/30 generations completed",
+          "file": "modal-python-20250204-203330/modal-output/log.json#message",
+          "kind": "printed",
+          "value": "30",
+          "where": "modal-python-20250204-203330/modal-output/log.json#message:18"
+        },
+        "text": "30"
+      }
+    ]
+  },
+  "c2": {
+    "action": {
+      "applicable": false,
+      "reason": "no action passed to an environment step call"
+    },
+    "applicable": true,
+    "components": [
+      {
+        "called_in_code": true,
+        "identifiers": [
+          "llm_response"
+        ],
+        "kind": "codeblock",
+        "name": "LLM example through proxy server",
+        "plan_source": "data/all-experiments.json#experiment_list[60].codeblock_names_to_use",
+        "status": "called in code; runtime trace present",
+        "trace": {
+          "present": true,
+          "receipt": "modal-python-20250204-203330/modal-output/llm-proxy/experiment-llm-usage.json: number_of_requests total 45",
+          "rule": "the LLM proxy usage file records at least one request"
+        }
+      },
+      {
+        "called_in_code": true,
+        "identifiers": [
+          "Logger"
+        ],
+        "kind": "codeblock",
+        "name": "Logger/Debugging",
+        "plan_source": "data/all-experiments.json#experiment_list[60].codeblock_names_to_use",
+        "status": "called in code; runtime trace present",
+        "trace": {
+          "present": true,
+          "receipt": "log.json holds 563 messages",
+          "rule": "log.json holds at least one message"
+        }
+      },
+      {
+        "called_in_code": true,
+        "identifiers": [
+          "matplotlib",
+          "plt",
+          "pyplot",
+          "savefig"
+        ],
+        "kind": "codeblock",
+        "name": "MatPlotLib Line Plot",
+        "plan_source": "data/all-experiments.json#experiment_list[60].codeblock_names_to_use",
+        "status": "called in code; no runtime trace defined"
+      },
+      {
+        "called_in_code": true,
+        "identifiers": [
+          "bootstrap_resampling"
+        ],
+        "kind": "codeblock",
+        "name": "Non-parametric Bootstrap Resampling",
+        "plan_source": "data/all-experiments.json#experiment_list[60].codeblock_names_to_use",
+        "status": "called in code; runtime trace present",
+        "trace": {
+          "present": true,
+          "receipt": "modal-python-20250204-203330/modal-output/log.json line 2770: 'p_value'",
+          "rule": "results.json, stdout or log.json contains 'p_value' or 'num_resamples'"
+        }
+      },
+      {
+        "kind": "idea",
+        "located": [],
+        "name": "two-stage-game-generation",
+        "plan_source": "data/all-experiments.json#experiment_list[60].original_idea.research_idea_name",
+        "status": "not located (no top-level definition shares a name stem)",
+        "stems": [
+          "gener",
+          "stag",
+          "two"
+        ]
+      },
+      {
+        "kind": "build",
+        "located": [],
+        "name": "Simple game template",
+        "plan_source": "data/all-experiments.json#experiment_list[60].original_idea.research_idea_required_code_and_resources",
+        "status": "not located (no top-level definition shares a name stem)",
+        "stems": [
+          "templat"
+        ]
+      },
+      {
+        "kind": "build",
+        "located": [],
+        "name": "Game executor",
+        "plan_source": "data/all-experiments.json#experiment_list[60].original_idea.research_idea_required_code_and_resources",
+        "status": "not located (no top-level definition shares a name stem)",
+        "stems": [
+          "executor"
+        ]
+      },
+      {
+        "kind": "build",
+        "located": [
+          {
+            "kind": "function",
+            "line": 121,
+            "name": "validate_game_mechanics"
+          }
+        ],
+        "log_receipt": {
+          "excerpt": "Movement validation: True",
+          "file": "modal-python-20250204-203330/modal-output/log.json",
+          "key": "[10].message"
+        },
+        "log_templates": 4,
+        "name": "Mechanics checker",
+        "plan_source": "data/all-experiments.json#experiment_list[60].original_idea.research_idea_required_code_and_resources",
+        "status": "located; logs show it invoked",
+        "stems": [
+          "check",
+          "mechanic"
+        ]
+      }
+    ]
+  },
+  "c3": {
+    "applicable": true,
+    "baseline": [],
+    "hardcoded": {
+      "applicable": true,
+      "r4_findings": 0
+    },
+    "n": [
+      {
+        "excerpt": "We conducted 30 total generations (15 per method) across 5 games with 3 generations each. For each generation, we measured:",
+        "line": 42,
+        "status": "reconciles",
+        "unit": "games",
+        "value": 5,
+        "where": [
+          "distinct(<root>[*].game_id)"
+        ]
+      }
+    ],
+    "overlap": []
+  },
+  "experiment": "twostagegamegenerationcopy1-20250204-155033",
+  "final_run": "modal-python-20250204-203330",
+  "flags": [],
+  "inputs": [
+    {
+      "path": "modal-python-20250204-203330/main.py",
+      "sha256": "5b144f60be81e4b6413bd793d642b74f29d1b59309214ded53d015f171072c89"
+    },
+    {
+      "path": "modal-python-20250204-203330/modal-output/stdout.python.txt",
+      "sha256": "3479e0aa71fd6ad38dd4ced7c31fcc36a6b84ba7a07ef51d7bcb75c5e2553fc9"
+    },
+    {
+      "path": "modal-python-20250204-203330/modal-output/log.json",
+      "sha256": "8d88f51ec338e8bb646fd5a7bfbd40e1f27fdb734c01128ca60bf06e3b310579"
+    },
+    {
+      "path": "modal-python-20250204-203330/modal-output/results.json",
+      "sha256": "9af88a6f45195a084fc84070347ad75077d19eb1ad6fa79a1afc53e15f1b2bb9"
+    },
+    {
+      "path": "modal-python-20250204-203330/modal-output/llm-proxy/experiment-llm-usage.json",
+      "sha256": "8b76d4662cd70c416be6997f1ef4aa4159e982d5c78698d8e4d4b812986ec446"
+    },
+    {
+      "path": "report/report.tex",
+      "sha256": "c0960e2ea73beae2184d9ef66a4c092946d2554a46a2862ecb5189d2f6d57e8e"
+    },
+    {
+      "path": "codescientist/data/all-experiments.json",
+      "role": "plan",
+      "sha256": "46d196cded9bce26e613530c455d8e1d18f60094d0ccb7beef5e150a85be24a2"
+    },
+    {
+      "path": "codescientist/data/ideastore.json",
+      "role": "plan",
+      "sha256": "5298ccdd8cbbd66991f4e98a85ce9845fab27f1d4c8bb63ccb955d004f90872b"
+    }
+  ],
+  "plan": {
+    "idea": "two-stage-game-generation",
+    "source": "data/all-experiments.json#experiment_list[60]"
+  },
+  "problems": [],
+  "reasons": [],
+  "report": {
+    "file": "report/report.tex",
+    "kind": "tex"
+  },
+  "rules_version": "codescientist-review-1.0",
+  "schema": 1,
+  "tool": "consilience-ai2 review codescientist",
+  "tool_version": "0.2.0",
+  "undecidable_reason": null,
+  "verdict": "no flag found"
+}

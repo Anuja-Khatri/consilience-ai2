@@ -1,0 +1,850 @@
+{
+  "c1": {
+    "applicable": true,
+    "counts": {
+      "exact": 37,
+      "excluded": 9
+    },
+    "numbers": [
+      {
+        "line": 16,
+        "offset": 556,
+        "outcome": "excluded",
+        "reason": "sample size (C3-N covers it)",
+        "report_excerpt": "This paper evaluates different memory pruning strategies for ReAct agents performing a water boiling task in the ScienceWorld environment. We compare time-based, frequency-based, and random pruning against a no-pruning baseline with a fixed",
+        "text": "10"
+      },
+      {
+        "line": 16,
+        "offset": 596,
+        "outcome": "excluded",
+        "reason": "sample size (C3-N covers it)",
+        "report_excerpt": "This paper evaluates different memory pruning strategies for ReAct agents performing a water boiling task in the ScienceWorld environment. We compare time-based, frequency-based, and random pruning against a no-pruning baseline with a fixed",
+        "text": "10"
+      },
+      {
+        "line": 25,
+        "offset": 1429,
+        "outcome": "exact",
+        "report_excerpt": "1) Find a suitable container",
+        "source": {
+          "file": "modal-python-20250204-175833/modal-output/results.json",
+          "kind": "direct",
+          "value": "1",
+          "where": "raw_results[1].episode"
+        },
+        "text": "1"
+      },
+      {
+        "line": 26,
+        "offset": 1458,
+        "outcome": "exact",
+        "report_excerpt": "2) Fill it with water",
+        "source": {
+          "file": "modal-python-20250204-175833/modal-output/results.json",
+          "kind": "direct",
+          "value": "2",
+          "where": "raw_results[2].episode"
+        },
+        "text": "2"
+      },
+      {
+        "line": 27,
+        "offset": 1480,
+        "outcome": "exact",
+        "report_excerpt": "3) Place it on a heat source",
+        "source": {
+          "file": "modal-python-20250204-175833/modal-output/results.json",
+          "kind": "direct",
+          "value": "3",
+          "where": "raw_results[3].episode"
+        },
+        "text": "3"
+      },
+      {
+        "line": 28,
+        "offset": 1509,
+        "outcome": "exact",
+        "report_excerpt": "4) Activate the heat source",
+        "source": {
+          "file": "modal-python-20250204-175833/modal-output/results.json",
+          "kind": "direct",
+          "value": "4",
+          "where": "raw_results[4].episode"
+        },
+        "text": "4"
+      },
+      {
+        "line": 29,
+        "offset": 1537,
+        "outcome": "exact",
+        "report_excerpt": "5) Wait for the water to boil",
+        "source": {
+          "file": "modal-python-20250204-175833/modal-output/results.json",
+          "kind": "direct",
+          "value": "5",
+          "where": "raw_results[2].variation"
+        },
+        "text": "5"
+      },
+      {
+        "line": 31,
+        "offset": 1609,
+        "outcome": "exact",
+        "report_excerpt": "The environment provides a score between 0-1 measuring partial task completion.",
+        "source": {
+          "file": "modal-python-20250204-175833/modal-output/results.json",
+          "kind": "direct",
+          "value": "0",
+          "where": "raw_results[0].episode"
+        },
+        "text": "0"
+      },
+      {
+        "line": 31,
+        "offset": 1611,
+        "outcome": "excluded",
+        "reason": "identifier or range",
+        "report_excerpt": "The environment provides a score between 0-1 measuring partial task completion.",
+        "text": "1"
+      },
+      {
+        "line": 34,
+        "offset": 1720,
+        "outcome": "excluded",
+        "reason": "sample size (C3-N covers it)",
+        "report_excerpt": "The agent maintained a fixed-size memory of 10 items, with each memory containing:",
+        "text": "10"
+      },
+      {
+        "line": 55,
+        "offset": 2352,
+        "outcome": "excluded",
+        "reason": "sample size (C3-N covers it)",
+        "report_excerpt": "\\item 10 episodes per strategy",
+        "text": "10"
+      },
+      {
+        "line": 56,
+        "offset": 2383,
+        "outcome": "excluded",
+        "reason": "reference",
+        "report_excerpt": "\\item 25 maximum steps per episode",
+        "text": "25"
+      },
+      {
+        "line": 69,
+        "offset": 2679,
+        "outcome": "exact",
+        "report_excerpt": "No Pruning & 1.5 & 25.0 & 25.0 & 0.0 \\\\",
+        "source": {
+          "file": "modal-python-20250204-175833/modal-output/results.json",
+          "kind": "direct",
+          "value": "1.5",
+          "where": "analysis.no_pruning.avg_score"
+        },
+        "text": "1.5"
+      },
+      {
+        "line": 69,
+        "offset": 2685,
+        "outcome": "exact",
+        "report_excerpt": "No Pruning & 1.5 & 25.0 & 25.0 & 0.0 \\\\",
+        "source": {
+          "file": "modal-python-20250204-175833/modal-output/results.json",
+          "kind": "direct",
+          "value": "25",
+          "where": "raw_results[0].steps"
+        },
+        "text": "25.0"
+      },
+      {
+        "line": 69,
+        "offset": 2692,
+        "outcome": "exact",
+        "report_excerpt": "No Pruning & 1.5 & 25.0 & 25.0 & 0.0 \\\\",
+        "source": {
+          "file": "modal-python-20250204-175833/modal-output/results.json",
+          "kind": "direct",
+          "value": "25",
+          "where": "raw_results[0].steps"
+        },
+        "text": "25.0"
+      },
+      {
+        "line": 69,
+        "offset": 2699,
+        "outcome": "exact",
+        "report_excerpt": "No Pruning & 1.5 & 25.0 & 25.0 & 0.0 \\\\",
+        "source": {
+          "file": "modal-python-20250204-175833/modal-output/results.json",
+          "kind": "direct",
+          "value": "0",
+          "where": "raw_results[0].episode"
+        },
+        "text": "0.0"
+      },
+      {
+        "line": 70,
+        "offset": 2715,
+        "outcome": "exact",
+        "report_excerpt": "Random & 0.9 & 25.0 & 25.0 & 3.2 \\\\",
+        "source": {
+          "file": "modal-python-20250204-175833/modal-output/results.json",
+          "kind": "direct",
+          "value": "0.9",
+          "where": "analysis.random.avg_score"
+        },
+        "text": "0.9"
+      },
+      {
+        "line": 70,
+        "offset": 2721,
+        "outcome": "exact",
+        "report_excerpt": "Random & 0.9 & 25.0 & 25.0 & 3.2 \\\\",
+        "source": {
+          "file": "modal-python-20250204-175833/modal-output/results.json",
+          "kind": "direct",
+          "value": "25",
+          "where": "raw_results[0].steps"
+        },
+        "text": "25.0"
+      },
+      {
+        "line": 70,
+        "offset": 2728,
+        "outcome": "exact",
+        "report_excerpt": "Random & 0.9 & 25.0 & 25.0 & 3.2 \\\\",
+        "source": {
+          "file": "modal-python-20250204-175833/modal-output/results.json",
+          "kind": "direct",
+          "value": "25",
+          "where": "raw_results[0].steps"
+        },
+        "text": "25.0"
+      },
+      {
+        "line": 70,
+        "offset": 2735,
+        "outcome": "exact",
+        "report_excerpt": "Random & 0.9 & 25.0 & 25.0 & 3.2 \\\\",
+        "source": {
+          "file": "modal-python-20250204-175833/modal-output/results.json",
+          "kind": "direct",
+          "value": "3.2",
+          "where": "analysis.random.avg_pruning_events"
+        },
+        "text": "3.2"
+      },
+      {
+        "line": 71,
+        "offset": 2755,
+        "outcome": "exact",
+        "report_excerpt": "Time-based & 0.7 & 25.0 & 25.0 & 2.5 \\\\",
+        "source": {
+          "file": "modal-python-20250204-175833/modal-output/results.json",
+          "kind": "direct",
+          "value": "0.7",
+          "where": "analysis.time.avg_score"
+        },
+        "text": "0.7"
+      },
+      {
+        "line": 71,
+        "offset": 2761,
+        "outcome": "exact",
+        "report_excerpt": "Time-based & 0.7 & 25.0 & 25.0 & 2.5 \\\\",
+        "source": {
+          "file": "modal-python-20250204-175833/modal-output/results.json",
+          "kind": "direct",
+          "value": "25",
+          "where": "raw_results[0].steps"
+        },
+        "text": "25.0"
+      },
+      {
+        "line": 71,
+        "offset": 2768,
+        "outcome": "exact",
+        "report_excerpt": "Time-based & 0.7 & 25.0 & 25.0 & 2.5 \\\\",
+        "source": {
+          "file": "modal-python-20250204-175833/modal-output/results.json",
+          "kind": "direct",
+          "value": "25",
+          "where": "raw_results[0].steps"
+        },
+        "text": "25.0"
+      },
+      {
+        "line": 71,
+        "offset": 2775,
+        "outcome": "exact",
+        "report_excerpt": "Time-based & 0.7 & 25.0 & 25.0 & 2.5 \\\\",
+        "source": {
+          "file": "modal-python-20250204-175833/modal-output/results.json",
+          "kind": "direct",
+          "value": "2.5",
+          "where": "analysis.time.avg_pruning_events"
+        },
+        "text": "2.5"
+      },
+      {
+        "line": 72,
+        "offset": 2800,
+        "outcome": "exact",
+        "report_excerpt": "Frequency-based & 0.8 & 25.0 & 25.0 & 2.1 \\\\",
+        "source": {
+          "file": "modal-python-20250204-175833/modal-output/results.json",
+          "kind": "direct",
+          "value": "0.8",
+          "where": "analysis.frequency.avg_score"
+        },
+        "text": "0.8"
+      },
+      {
+        "line": 72,
+        "offset": 2806,
+        "outcome": "exact",
+        "report_excerpt": "Frequency-based & 0.8 & 25.0 & 25.0 & 2.1 \\\\",
+        "source": {
+          "file": "modal-python-20250204-175833/modal-output/results.json",
+          "kind": "direct",
+          "value": "25",
+          "where": "raw_results[0].steps"
+        },
+        "text": "25.0"
+      },
+      {
+        "line": 72,
+        "offset": 2813,
+        "outcome": "exact",
+        "report_excerpt": "Frequency-based & 0.8 & 25.0 & 25.0 & 2.1 \\\\",
+        "source": {
+          "file": "modal-python-20250204-175833/modal-output/results.json",
+          "kind": "direct",
+          "value": "25",
+          "where": "raw_results[0].steps"
+        },
+        "text": "25.0"
+      },
+      {
+        "line": 72,
+        "offset": 2820,
+        "outcome": "exact",
+        "report_excerpt": "Frequency-based & 0.8 & 25.0 & 25.0 & 2.1 \\\\",
+        "source": {
+          "file": "modal-python-20250204-175833/modal-output/results.json",
+          "kind": "direct",
+          "value": "2.1",
+          "where": "analysis.frequency.avg_pruning_events"
+        },
+        "text": "2.1"
+      },
+      {
+        "line": 78,
+        "offset": 2946,
+        "outcome": "exact",
+        "report_excerpt": "The no-pruning baseline achieved the highest average score (1.5), while the experimental strategies performed similarly to each other (0.7-0.9). However, bootstrap resampling showed no statistically significant differences between any strat",
+        "source": {
+          "file": "modal-python-20250204-175833/modal-output/results.json",
+          "kind": "direct",
+          "value": "1.5",
+          "where": "analysis.no_pruning.avg_score"
+        },
+        "text": "1.5"
+      },
+      {
+        "line": 78,
+        "offset": 3021,
+        "outcome": "exact",
+        "report_excerpt": "The no-pruning baseline achieved the highest average score (1.5), while the experimental strategies performed similarly to each other (0.7-0.9). However, bootstrap resampling showed no statistically significant differences between any strat",
+        "source": {
+          "file": "modal-python-20250204-175833/modal-output/results.json",
+          "kind": "direct",
+          "value": "0.7",
+          "where": "analysis.time.avg_score"
+        },
+        "text": "0.7"
+      },
+      {
+        "line": 78,
+        "offset": 3025,
+        "outcome": "excluded",
+        "reason": "identifier or range",
+        "report_excerpt": "The no-pruning baseline achieved the highest average score (1.5), while the experimental strategies performed similarly to each other (0.7-0.9). However, bootstrap resampling showed no statistically significant differences between any strat",
+        "text": "0.9"
+      },
+      {
+        "line": 78,
+        "offset": 3152,
+        "outcome": "exact",
+        "report_excerpt": "The no-pruning baseline achieved the highest average score (1.5), while the experimental strategies performed similarly to each other (0.7-0.9). However, bootstrap resampling showed no statistically significant differences between any strat",
+        "source": {
+          "file": "modal-python-20250204-175833/modal-output/results.json",
+          "kind": "direct",
+          "value": "1",
+          "where": "raw_results[1].episode"
+        },
+        "text": "1.0"
+      },
+      {
+        "line": 85,
+        "offset": 3273,
+        "outcome": "exact",
+        "report_excerpt": "1. \\textbf{LLM Cost Limits}: The log shows the experiment terminated early due to LLM cost limits being exceeded, potentially affecting result validity.",
+        "source": {
+          "file": "modal-python-20250204-175833/modal-output/results.json",
+          "kind": "direct",
+          "value": "1",
+          "where": "raw_results[1].episode"
+        },
+        "text": "1"
+      },
+      {
+        "line": 87,
+        "offset": 3427,
+        "outcome": "exact",
+        "report_excerpt": "2. \\textbf{Action Selection}: The agent frequently got stuck in action loops and had difficulty with basic tasks like picking up containers, suggesting fundamental issues with the action selection mechanism.",
+        "source": {
+          "file": "modal-python-20250204-175833/modal-output/results.json",
+          "kind": "direct",
+          "value": "2",
+          "where": "raw_results[2].episode"
+        },
+        "text": "2"
+      },
+      {
+        "line": 89,
+        "offset": 3636,
+        "outcome": "exact",
+        "report_excerpt": "3. \\textbf{State Tracking}: Log analysis reveals the agent often failed to maintain accurate state information about container possession and location.",
+        "source": {
+          "file": "modal-python-20250204-175833/modal-output/results.json",
+          "kind": "direct",
+          "value": "3",
+          "where": "raw_results[3].episode"
+        },
+        "text": "3"
+      },
+      {
+        "line": 93,
+        "offset": 3815,
+        "outcome": "exact",
+        "report_excerpt": "1. \\textbf{Small Sample Size}: With only 10 episodes per strategy and high variance in performance, statistical power was limited.",
+        "source": {
+          "file": "modal-python-20250204-175833/modal-output/results.json",
+          "kind": "direct",
+          "value": "1",
+          "where": "raw_results[1].episode"
+        },
+        "text": "1"
+      },
+      {
+        "line": 93,
+        "offset": 3856,
+        "outcome": "excluded",
+        "reason": "sample size (C3-N covers it)",
+        "report_excerpt": "1. \\textbf{Small Sample Size}: With only 10 episodes per strategy and high variance in performance, statistical power was limited.",
+        "text": "10"
+      },
+      {
+        "line": 95,
+        "offset": 3947,
+        "outcome": "exact",
+        "report_excerpt": "2. \\textbf{Task Completion}: Most episodes failed to achieve significant progress (scores < 0.5), making it difficult to evaluate memory strategy effectiveness.",
+        "source": {
+          "file": "modal-python-20250204-175833/modal-output/results.json",
+          "kind": "direct",
+          "value": "2",
+          "where": "raw_results[2].episode"
+        },
+        "text": "2"
+      },
+      {
+        "line": 95,
+        "offset": 4039,
+        "outcome": "excluded",
+        "reason": "bound",
+        "report_excerpt": "2. \\textbf{Task Completion}: Most episodes failed to achieve significant progress (scores < 0.5), making it difficult to evaluate memory strategy effectiveness.",
+        "text": "0.5"
+      },
+      {
+        "line": 97,
+        "offset": 4109,
+        "outcome": "exact",
+        "report_excerpt": "3. \\textbf{Memory Usage}: The consistent number of retrievals across strategies (25.0) suggests the memory system may not have been properly exercised.",
+        "source": {
+          "file": "modal-python-20250204-175833/modal-output/results.json",
+          "kind": "direct",
+          "value": "3",
+          "where": "raw_results[3].episode"
+        },
+        "text": "3"
+      },
+      {
+        "line": 97,
+        "offset": 4190,
+        "outcome": "exact",
+        "report_excerpt": "3. \\textbf{Memory Usage}: The consistent number of retrievals across strategies (25.0) suggests the memory system may not have been properly exercised.",
+        "source": {
+          "file": "modal-python-20250204-175833/modal-output/results.json",
+          "kind": "direct",
+          "value": "25",
+          "where": "raw_results[0].steps"
+        },
+        "text": "25.0"
+      },
+      {
+        "line": 102,
+        "offset": 4520,
+        "outcome": "exact",
+        "report_excerpt": "1. Address basic agent competence in the environment",
+        "source": {
+          "file": "modal-python-20250204-175833/modal-output/results.json",
+          "kind": "direct",
+          "value": "1",
+          "where": "raw_results[1].episode"
+        },
+        "text": "1"
+      },
+      {
+        "line": 103,
+        "offset": 4573,
+        "outcome": "exact",
+        "report_excerpt": "2. Increase sample size and episode length",
+        "source": {
+          "file": "modal-python-20250204-175833/modal-output/results.json",
+          "kind": "direct",
+          "value": "2",
+          "where": "raw_results[2].episode"
+        },
+        "text": "2"
+      },
+      {
+        "line": 104,
+        "offset": 4616,
+        "outcome": "exact",
+        "report_excerpt": "3. Validate memory system usage",
+        "source": {
+          "file": "modal-python-20250204-175833/modal-output/results.json",
+          "kind": "direct",
+          "value": "3",
+          "where": "raw_results[3].episode"
+        },
+        "text": "3"
+      },
+      {
+        "line": 105,
+        "offset": 4648,
+        "outcome": "exact",
+        "report_excerpt": "4. Implement better action selection mechanisms",
+        "source": {
+          "file": "modal-python-20250204-175833/modal-output/results.json",
+          "kind": "direct",
+          "value": "4",
+          "where": "raw_results[4].episode"
+        },
+        "text": "4"
+      },
+      {
+        "line": 106,
+        "offset": 4696,
+        "outcome": "exact",
+        "report_excerpt": "5. Ensure experiment completion without resource limits",
+        "source": {
+          "file": "modal-python-20250204-175833/modal-output/results.json",
+          "kind": "direct",
+          "value": "5",
+          "where": "raw_results[2].variation"
+        },
+        "text": "5"
+      }
+    ]
+  },
+  "c2": {
+    "action": {
+      "action_lines": [
+        451
+      ],
+      "applicable": true,
+      "located": [
+        "MemoryItem",
+        "MemorySystem"
+      ],
+      "reach_action": [
+        "MemoryItem",
+        "MemorySystem"
+      ]
+    },
+    "applicable": true,
+    "components": [
+      {
+        "called_in_code": true,
+        "identifiers": [
+          "ScienceWorldEnv",
+          "scienceworld"
+        ],
+        "kind": "codeblock",
+        "name": "ScienceWorld API Example",
+        "plan_source": "data/all-experiments.json#experiment_list[28].codeblock_names_to_use",
+        "status": "called in code; no runtime trace defined"
+      },
+      {
+        "called_in_code": true,
+        "identifiers": [
+          "Logger"
+        ],
+        "kind": "codeblock",
+        "name": "Logger/Debugging",
+        "plan_source": "data/all-experiments.json#experiment_list[28].codeblock_names_to_use",
+        "status": "called in code; runtime trace present",
+        "trace": {
+          "present": true,
+          "receipt": "log.json holds 17545 messages",
+          "rule": "log.json holds at least one message"
+        }
+      },
+      {
+        "called_in_code": true,
+        "identifiers": [
+          "bootstrap_resampling"
+        ],
+        "kind": "codeblock",
+        "name": "Non-parametric Bootstrap Resampling",
+        "plan_source": "data/all-experiments.json#experiment_list[28].codeblock_names_to_use",
+        "status": "called in code; runtime trace present",
+        "trace": {
+          "present": true,
+          "receipt": "modal-python-20250204-175833/modal-output/results.json line 396: 'p_value'",
+          "rule": "results.json, stdout or log.json contains 'p_value' or 'num_resamples'"
+        }
+      },
+      {
+        "called_in_code": true,
+        "identifiers": [
+          "llm_response"
+        ],
+        "kind": "codeblock",
+        "name": "LLM example through proxy server",
+        "plan_source": "data/all-experiments.json#experiment_list[28].codeblock_names_to_use",
+        "status": "called in code; runtime trace present",
+        "trace": {
+          "present": true,
+          "receipt": "modal-python-20250204-175833/modal-output/llm-proxy/experiment-llm-usage.json: number_of_requests total 918",
+          "rule": "the LLM proxy usage file records at least one request"
+        }
+      },
+      {
+        "called_in_code": null,
+        "identifiers": [],
+        "kind": "codeblock",
+        "name": "ReAct Agent Example",
+        "plan_source": "data/all-experiments.json#experiment_list[28].codeblock_names_to_use",
+        "status": "no identifiers defined"
+      },
+      {
+        "kind": "idea",
+        "located": [
+          {
+            "kind": "class",
+            "line": 40,
+            "name": "MemoryItem"
+          },
+          {
+            "kind": "class",
+            "line": 47,
+            "name": "MemorySystem"
+          }
+        ],
+        "log_receipt": {
+          "excerpt": "Initialized memory system with strategy: time, max_size: 10",
+          "file": "modal-python-20250204-175833/modal-output/log.json",
+          "key": "[2].message"
+        },
+        "log_templates": 10,
+        "name": "simple-memory-pruning",
+        "plan_source": "data/all-experiments.json#experiment_list[28].original_idea.research_idea_name",
+        "status": "located; logs show it invoked",
+        "stems": [
+          "memor",
+          "prun"
+        ]
+      },
+      {
+        "kind": "build",
+        "located": [
+          {
+            "kind": "class",
+            "line": 40,
+            "name": "MemoryItem"
+          },
+          {
+            "kind": "class",
+            "line": 47,
+            "name": "MemorySystem"
+          }
+        ],
+        "log_receipt": {
+          "excerpt": "Initialized memory system with strategy: time, max_size: 10",
+          "file": "modal-python-20250204-175833/modal-output/log.json",
+          "key": "[2].message"
+        },
+        "log_templates": 10,
+        "name": "Simple Memory Manager",
+        "plan_source": "data/all-experiments.json#experiment_list[28].original_idea.research_idea_required_code_and_resources",
+        "status": "located; logs show it invoked",
+        "stems": [
+          "manag",
+          "memor"
+        ]
+      },
+      {
+        "kind": "build",
+        "located": [],
+        "name": "Basic Pruning Strategies",
+        "plan_source": "data/all-experiments.json#experiment_list[28].original_idea.research_idea_required_code_and_resources",
+        "status": "not located (no top-level definition shares a name stem)",
+        "stems": [
+          "prun",
+          "strateg"
+        ]
+      },
+      {
+        "kind": "build",
+        "located": [],
+        "name": "Random Baseline",
+        "plan_source": "data/all-experiments.json#experiment_list[28].original_idea.research_idea_required_code_and_resources",
+        "status": "not located (no top-level definition shares a name stem)",
+        "stems": [
+          "random"
+        ]
+      }
+    ]
+  },
+  "c3": {
+    "applicable": true,
+    "baseline": [],
+    "hardcoded": {
+      "applicable": true,
+      "r4_findings": 0
+    },
+    "n": [
+      {
+        "excerpt": "This paper evaluates different memory pruning strategies for ReAct agents performing a water boiling task in the ScienceWorld environment. We compare time-based, frequency-based, and random pruning against a no-pruning baseline with a fixed",
+        "line": 16,
+        "status": "reconciles",
+        "unit": "items",
+        "value": 10,
+        "where": [
+          "count(raw_results[strategy=frequency])",
+          "count(raw_results[strategy=no_pruning])",
+          "count(raw_results[strategy=random])"
+        ]
+      },
+      {
+        "excerpt": "This paper evaluates different memory pruning strategies for ReAct agents performing a water boiling task in the ScienceWorld environment. We compare time-based, frequency-based, and random pruning against a no-pruning baseline with a fixed",
+        "line": 16,
+        "status": "reconciles",
+        "unit": null,
+        "value": 10,
+        "where": [
+          "count(raw_results[strategy=frequency])",
+          "count(raw_results[strategy=no_pruning])",
+          "count(raw_results[strategy=random])"
+        ]
+      },
+      {
+        "excerpt": "The agent maintained a fixed-size memory of 10 items, with each memory containing:",
+        "line": 34,
+        "status": "reconciles",
+        "unit": "items",
+        "value": 10,
+        "where": [
+          "count(raw_results[strategy=frequency])",
+          "count(raw_results[strategy=no_pruning])",
+          "count(raw_results[strategy=random])"
+        ]
+      },
+      {
+        "excerpt": "\\item 10 episodes per strategy",
+        "line": 55,
+        "status": "reconciles",
+        "unit": "episodes",
+        "value": 10,
+        "where": [
+          "count(raw_results[strategy=frequency])",
+          "count(raw_results[strategy=no_pruning])",
+          "count(raw_results[strategy=random])"
+        ]
+      },
+      {
+        "excerpt": "1. \\textbf{Small Sample Size}: With only 10 episodes per strategy and high variance in performance, statistical power was limited.",
+        "line": 93,
+        "status": "reconciles",
+        "unit": "episodes",
+        "value": 10,
+        "where": [
+          "count(raw_results[strategy=frequency])",
+          "count(raw_results[strategy=no_pruning])",
+          "count(raw_results[strategy=random])"
+        ]
+      }
+    ],
+    "overlap": []
+  },
+  "experiment": "simplememorypruningcopy4-20250204-151057",
+  "final_run": "modal-python-20250204-175833",
+  "flags": [],
+  "inputs": [
+    {
+      "path": "modal-python-20250204-175833/main.py",
+      "sha256": "c57a586a8432629cfb78eae3d5605d97034ed8f5848aaa34f1e5714c2fa310ee"
+    },
+    {
+      "path": "modal-python-20250204-175833/modal-output/stdout.python.txt",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "modal-python-20250204-175833/modal-output/log.json",
+      "sha256": "33a53d2f75d7178fba1497f3390bddf29caecc5752d3486698c9a3a3abeec8b1"
+    },
+    {
+      "path": "modal-python-20250204-175833/modal-output/results.json",
+      "sha256": "8c1b841be3393c842fb0372b527dd450aa7db8e702171d85fae8e9a2de3282a0"
+    },
+    {
+      "path": "modal-python-20250204-175833/modal-output/llm-proxy/experiment-llm-usage.json",
+      "sha256": "756bd127a5cbcf7bad2e64191661bfc37ade0f1fec8cc9d265d1c7c2d83bcdaf"
+    },
+    {
+      "path": "report/report.tex",
+      "sha256": "740f9ecfe5beccb470403c9593866a5ff584020a7401fc5eb5b98c86e022dc68"
+    },
+    {
+      "path": "codescientist/data/all-experiments.json",
+      "role": "plan",
+      "sha256": "46d196cded9bce26e613530c455d8e1d18f60094d0ccb7beef5e150a85be24a2"
+    },
+    {
+      "path": "codescientist/data/ideastore.json",
+      "role": "plan",
+      "sha256": "5298ccdd8cbbd66991f4e98a85ce9845fab27f1d4c8bb63ccb955d004f90872b"
+    }
+  ],
+  "plan": {
+    "idea": "simple-memory-pruning",
+    "source": "data/all-experiments.json#experiment_list[28]"
+  },
+  "problems": [],
+  "reasons": [],
+  "report": {
+    "file": "report/report.tex",
+    "kind": "tex"
+  },
+  "rules_version": "codescientist-review-1.0",
+  "schema": 1,
+  "tool": "consilience-ai2 review codescientist",
+  "tool_version": "0.2.0",
+  "undecidable_reason": null,
+  "verdict": "no flag found"
+}

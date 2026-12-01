@@ -14,6 +14,11 @@
       "file": "results/reproduce.json",
       "n_metrics": 251,
       "sha256": "17c38c18a7ee6a6f8fe0d04b4b28a801239e5d7f72eeb014ba1f1afd6ee37cd6"
+    },
+    "review": {
+      "file": "results/review.json",
+      "n_metrics": 82,
+      "sha256": "34108861c45a0eb7107af14984049f9a718dd174d6883f87bfe15f34c0bef080"
     }
   },
   "metrics": [
@@ -8634,8 +8639,1211 @@
       "source": "fetch:discoverybench",
       "unit": "count",
       "value": 200
+    },
+    {
+      "caveats": [
+        "development: the rules were written while looking at these 20 directories"
+      ],
+      "ci_hi": null,
+      "ci_lo": null,
+      "description": "accepted discoveries flagged by C1-CONTRA",
+      "dev_or_heldout": "dev",
+      "metric_id": "review.r1.accepted.c1-contra",
+      "n": 6,
+      "source": "fetch:codescientist-example-experiments + fetch:codescientist (data/, example_papers/)",
+      "unit": "discoveries",
+      "value": 0
+    },
+    {
+      "caveats": [
+        "development: the rules were written while looking at these 20 directories"
+      ],
+      "ci_hi": null,
+      "ci_lo": null,
+      "description": "accepted discoveries flagged by C1-NOTFOUND",
+      "dev_or_heldout": "dev",
+      "metric_id": "review.r1.accepted.c1-notfound",
+      "n": 6,
+      "source": "fetch:codescientist-example-experiments + fetch:codescientist (data/, example_papers/)",
+      "unit": "discoveries",
+      "value": 4
+    },
+    {
+      "caveats": [
+        "development: the rules were written while looking at these 20 directories"
+      ],
+      "ci_hi": null,
+      "ci_lo": null,
+      "description": "accepted discoveries flagged by C2-ACT",
+      "dev_or_heldout": "dev",
+      "metric_id": "review.r1.accepted.c2-act",
+      "n": 6,
+      "source": "fetch:codescientist-example-experiments + fetch:codescientist (data/, example_papers/)",
+      "unit": "discoveries",
+      "value": 0
+    },
+    {
+      "caveats": [
+        "development: the rules were written while looking at these 20 directories"
+      ],
+      "ci_hi": null,
+      "ci_lo": null,
+      "description": "accepted discoveries flagged by C2-CB",
+      "dev_or_heldout": "dev",
+      "metric_id": "review.r1.accepted.c2-cb",
+      "n": 6,
+      "source": "fetch:codescientist-example-experiments + fetch:codescientist (data/, example_papers/)",
+      "unit": "discoveries",
+      "value": 0
+    },
+    {
+      "caveats": [
+        "development: the rules were written while looking at these 20 directories"
+      ],
+      "ci_hi": null,
+      "ci_lo": null,
+      "description": "accepted discoveries flagged by C2-LOG",
+      "dev_or_heldout": "dev",
+      "metric_id": "review.r1.accepted.c2-log",
+      "n": 6,
+      "source": "fetch:codescientist-example-experiments + fetch:codescientist (data/, example_papers/)",
+      "unit": "discoveries",
+      "value": 0
+    },
+    {
+      "caveats": [
+        "development: the rules were written while looking at these 20 directories"
+      ],
+      "ci_hi": null,
+      "ci_lo": null,
+      "description": "accepted discoveries flagged by C3-B",
+      "dev_or_heldout": "dev",
+      "metric_id": "review.r1.accepted.c3-b",
+      "n": 6,
+      "source": "fetch:codescientist-example-experiments + fetch:codescientist (data/, example_papers/)",
+      "unit": "discoveries",
+      "value": 0
+    },
+    {
+      "caveats": [
+        "development: the rules were written while looking at these 20 directories"
+      ],
+      "ci_hi": null,
+      "ci_lo": null,
+      "description": "accepted discoveries flagged by C3-H",
+      "dev_or_heldout": "dev",
+      "metric_id": "review.r1.accepted.c3-h",
+      "n": 6,
+      "source": "fetch:codescientist-example-experiments + fetch:codescientist (data/, example_papers/)",
+      "unit": "discoveries",
+      "value": 0
+    },
+    {
+      "caveats": [
+        "development: the rules were written while looking at these 20 directories"
+      ],
+      "ci_hi": null,
+      "ci_lo": null,
+      "description": "accepted discoveries flagged by C3-N",
+      "dev_or_heldout": "dev",
+      "metric_id": "review.r1.accepted.c3-n",
+      "n": 6,
+      "source": "fetch:codescientist-example-experiments + fetch:codescientist (data/, example_papers/)",
+      "unit": "discoveries",
+      "value": 3
+    },
+    {
+      "caveats": [
+        "development: the rules were written while looking at these 20 directories"
+      ],
+      "ci_hi": null,
+      "ci_lo": null,
+      "description": "accepted discoveries flagged by C3-O",
+      "dev_or_heldout": "dev",
+      "metric_id": "review.r1.accepted.c3-o",
+      "n": 6,
+      "source": "fetch:codescientist-example-experiments + fetch:codescientist (data/, example_papers/)",
+      "unit": "discoveries",
+      "value": 0
+    },
+    {
+      "caveats": [
+        "development: the rules were written while looking at these 20 directories",
+        "19 discoveries of CodeScientist Table 4"
+      ],
+      "ci_hi": null,
+      "ci_lo": null,
+      "description": "accepted discoveries flagged",
+      "dev_or_heldout": "dev",
+      "metric_id": "review.r1.accepted_flagged",
+      "n": 6,
+      "source": "fetch:codescientist-example-experiments + fetch:codescientist (data/, example_papers/)",
+      "unit": "discoveries",
+      "value": 4
+    },
+    {
+      "caveats": [
+        "development: the rules were written while looking at these 20 directories",
+        "numbers in the 20 reports (LaTeX)"
+      ],
+      "ci_hi": null,
+      "ci_lo": null,
+      "description": "report numbers with C1 outcome 'contradicted'",
+      "dev_or_heldout": "dev",
+      "metric_id": "review.r1.c1.contradicted",
+      "n": 350,
+      "source": "fetch:codescientist-example-experiments + fetch:codescientist (data/, example_papers/)",
+      "unit": "numbers",
+      "value": 0
+    },
+    {
+      "caveats": [
+        "development: the rules were written while looking at these 20 directories",
+        "numbers in the 20 reports (LaTeX)"
+      ],
+      "ci_hi": null,
+      "ci_lo": null,
+      "description": "report numbers with C1 outcome 'derivable'",
+      "dev_or_heldout": "dev",
+      "metric_id": "review.r1.c1.derivable",
+      "n": 350,
+      "source": "fetch:codescientist-example-experiments + fetch:codescientist (data/, example_papers/)",
+      "unit": "numbers",
+      "value": 10
+    },
+    {
+      "caveats": [
+        "development: the rules were written while looking at these 20 directories",
+        "numbers in the 20 reports (LaTeX)"
+      ],
+      "ci_hi": null,
+      "ci_lo": null,
+      "description": "report numbers with C1 outcome 'exact'",
+      "dev_or_heldout": "dev",
+      "metric_id": "review.r1.c1.exact",
+      "n": 350,
+      "source": "fetch:codescientist-example-experiments + fetch:codescientist (data/, example_papers/)",
+      "unit": "numbers",
+      "value": 232
+    },
+    {
+      "caveats": [
+        "development: the rules were written while looking at these 20 directories",
+        "numbers in the 20 reports (LaTeX)"
+      ],
+      "ci_hi": null,
+      "ci_lo": null,
+      "description": "report numbers with C1 outcome 'excluded'",
+      "dev_or_heldout": "dev",
+      "metric_id": "review.r1.c1.excluded",
+      "n": null,
+      "source": "fetch:codescientist-example-experiments + fetch:codescientist (data/, example_papers/)",
+      "unit": "numbers",
+      "value": 137
+    },
+    {
+      "caveats": [
+        "development: the rules were written while looking at these 20 directories",
+        "numbers in the 20 reports (LaTeX)"
+      ],
+      "ci_hi": null,
+      "ci_lo": null,
+      "description": "report numbers with C1 outcome 'not found'",
+      "dev_or_heldout": "dev",
+      "metric_id": "review.r1.c1.not_found",
+      "n": 350,
+      "source": "fetch:codescientist-example-experiments + fetch:codescientist (data/, example_papers/)",
+      "unit": "numbers",
+      "value": 17
+    },
+    {
+      "caveats": [
+        "development: the rules were written while looking at these 20 directories",
+        "numbers in the 20 reports (LaTeX)"
+      ],
+      "ci_hi": null,
+      "ci_lo": null,
+      "description": "report numbers with C1 outcome 'precision'",
+      "dev_or_heldout": "dev",
+      "metric_id": "review.r1.c1.precision",
+      "n": 350,
+      "source": "fetch:codescientist-example-experiments + fetch:codescientist (data/, example_papers/)",
+      "unit": "numbers",
+      "value": 91
+    },
+    {
+      "caveats": [
+        "directories in the example-experiments archive"
+      ],
+      "ci_hi": null,
+      "ci_lo": null,
+      "description": "experiment directories in the Table 4 archive",
+      "dev_or_heldout": "descriptive",
+      "metric_id": "review.r1.dirs_example_experiments",
+      "n": null,
+      "source": "fetch:codescientist-example-experiments + fetch:codescientist (data/, example_papers/)",
+      "unit": "directories",
+      "value": 20
+    },
+    {
+      "caveats": [
+        "directories in the archive with no Table 4 row"
+      ],
+      "ci_hi": null,
+      "ci_lo": null,
+      "description": "directories with no Table 4 row (basicknowledgesharing)",
+      "dev_or_heldout": "descriptive",
+      "metric_id": "review.r1.extra_dirs",
+      "n": null,
+      "source": "fetch:codescientist-example-experiments + fetch:codescientist (data/, example_papers/)",
+      "unit": "directories",
+      "value": 1
+    },
+    {
+      "caveats": [
+        "development: the rules were written while looking at these 20 directories"
+      ],
+      "ci_hi": null,
+      "ci_lo": null,
+      "description": "Table 4 archive experiments flagged",
+      "dev_or_heldout": "dev",
+      "metric_id": "review.r1.flagged",
+      "n": 20,
+      "source": "fetch:codescientist-example-experiments + fetch:codescientist (data/, example_papers/)",
+      "unit": "experiments",
+      "value": 9
+    },
+    {
+      "caveats": [
+        "development: the rules were written while looking at these 20 directories",
+        "Table 4 discovery 12: the agents never use the graph they build"
+      ],
+      "ci_hi": null,
+      "ci_lo": null,
+      "description": "the graph case (discovery 12) flagged by C2-ACT",
+      "dev_or_heldout": "dev",
+      "metric_id": "review.r1.graph_case_c2act",
+      "n": 1,
+      "source": "fetch:codescientist-example-experiments + fetch:codescientist (data/, example_papers/)",
+      "unit": "discoveries",
+      "value": 1
+    },
+    {
+      "caveats": [
+        "development: the rules were written while looking at these 20 directories",
+        "the same 20 directories with the report read from the PDF"
+      ],
+      "ci_hi": null,
+      "ci_lo": null,
+      "description": "PDF route gives the same verdict as the LaTeX route",
+      "dev_or_heldout": "dev",
+      "metric_id": "review.r1.pdf_route_same_verdict",
+      "n": 20,
+      "source": "fetch:codescientist-example-experiments + fetch:codescientist (data/, example_papers/)",
+      "unit": "experiments",
+      "value": 19
+    },
+    {
+      "caveats": [
+        "report PDFs in example_papers/ and example_papers/rejected_papers/"
+      ],
+      "ci_hi": null,
+      "ci_lo": null,
+      "description": "report PDFs in example_papers/",
+      "dev_or_heldout": "descriptive",
+      "metric_id": "review.r1.pdfs_example_papers",
+      "n": null,
+      "source": "fetch:codescientist-example-experiments + fetch:codescientist (data/, example_papers/)",
+      "unit": "PDFs",
+      "value": 20
+    },
+    {
+      "caveats": [
+        "development: the rules were written while looking at these 20 directories"
+      ],
+      "ci_hi": null,
+      "ci_lo": null,
+      "description": "rejected discoveries flagged by C1-CONTRA",
+      "dev_or_heldout": "dev",
+      "metric_id": "review.r1.rejected.c1-contra",
+      "n": 13,
+      "source": "fetch:codescientist-example-experiments + fetch:codescientist (data/, example_papers/)",
+      "unit": "discoveries",
+      "value": 0
+    },
+    {
+      "caveats": [
+        "development: the rules were written while looking at these 20 directories"
+      ],
+      "ci_hi": null,
+      "ci_lo": null,
+      "description": "rejected discoveries flagged by C1-NOTFOUND",
+      "dev_or_heldout": "dev",
+      "metric_id": "review.r1.rejected.c1-notfound",
+      "n": 13,
+      "source": "fetch:codescientist-example-experiments + fetch:codescientist (data/, example_papers/)",
+      "unit": "discoveries",
+      "value": 4
+    },
+    {
+      "caveats": [
+        "development: the rules were written while looking at these 20 directories"
+      ],
+      "ci_hi": null,
+      "ci_lo": null,
+      "description": "rejected discoveries flagged by C2-ACT",
+      "dev_or_heldout": "dev",
+      "metric_id": "review.r1.rejected.c2-act",
+      "n": 13,
+      "source": "fetch:codescientist-example-experiments + fetch:codescientist (data/, example_papers/)",
+      "unit": "discoveries",
+      "value": 1
+    },
+    {
+      "caveats": [
+        "development: the rules were written while looking at these 20 directories"
+      ],
+      "ci_hi": null,
+      "ci_lo": null,
+      "description": "rejected discoveries flagged by C2-CB",
+      "dev_or_heldout": "dev",
+      "metric_id": "review.r1.rejected.c2-cb",
+      "n": 13,
+      "source": "fetch:codescientist-example-experiments + fetch:codescientist (data/, example_papers/)",
+      "unit": "discoveries",
+      "value": 0
+    },
+    {
+      "caveats": [
+        "development: the rules were written while looking at these 20 directories"
+      ],
+      "ci_hi": null,
+      "ci_lo": null,
+      "description": "rejected discoveries flagged by C2-LOG",
+      "dev_or_heldout": "dev",
+      "metric_id": "review.r1.rejected.c2-log",
+      "n": 13,
+      "source": "fetch:codescientist-example-experiments + fetch:codescientist (data/, example_papers/)",
+      "unit": "discoveries",
+      "value": 0
+    },
+    {
+      "caveats": [
+        "development: the rules were written while looking at these 20 directories"
+      ],
+      "ci_hi": null,
+      "ci_lo": null,
+      "description": "rejected discoveries flagged by C3-B",
+      "dev_or_heldout": "dev",
+      "metric_id": "review.r1.rejected.c3-b",
+      "n": 13,
+      "source": "fetch:codescientist-example-experiments + fetch:codescientist (data/, example_papers/)",
+      "unit": "discoveries",
+      "value": 0
+    },
+    {
+      "caveats": [
+        "development: the rules were written while looking at these 20 directories"
+      ],
+      "ci_hi": null,
+      "ci_lo": null,
+      "description": "rejected discoveries flagged by C3-H",
+      "dev_or_heldout": "dev",
+      "metric_id": "review.r1.rejected.c3-h",
+      "n": 13,
+      "source": "fetch:codescientist-example-experiments + fetch:codescientist (data/, example_papers/)",
+      "unit": "discoveries",
+      "value": 0
+    },
+    {
+      "caveats": [
+        "development: the rules were written while looking at these 20 directories"
+      ],
+      "ci_hi": null,
+      "ci_lo": null,
+      "description": "rejected discoveries flagged by C3-N",
+      "dev_or_heldout": "dev",
+      "metric_id": "review.r1.rejected.c3-n",
+      "n": 13,
+      "source": "fetch:codescientist-example-experiments + fetch:codescientist (data/, example_papers/)",
+      "unit": "discoveries",
+      "value": 1
+    },
+    {
+      "caveats": [
+        "development: the rules were written while looking at these 20 directories"
+      ],
+      "ci_hi": null,
+      "ci_lo": null,
+      "description": "rejected discoveries flagged by C3-O",
+      "dev_or_heldout": "dev",
+      "metric_id": "review.r1.rejected.c3-o",
+      "n": 13,
+      "source": "fetch:codescientist-example-experiments + fetch:codescientist (data/, example_papers/)",
+      "unit": "discoveries",
+      "value": 0
+    },
+    {
+      "caveats": [
+        "development: the rules were written while looking at these 20 directories",
+        "19 discoveries of CodeScientist Table 4"
+      ],
+      "ci_hi": null,
+      "ci_lo": null,
+      "description": "rejected discoveries flagged",
+      "dev_or_heldout": "dev",
+      "metric_id": "review.r1.rejected_flagged",
+      "n": 13,
+      "source": "fetch:codescientist-example-experiments + fetch:codescientist (data/, example_papers/)",
+      "unit": "discoveries",
+      "value": 5
+    },
+    {
+      "caveats": [
+        "Table 4 rows matched to a directory by idea name"
+      ],
+      "ci_hi": null,
+      "ci_lo": null,
+      "description": "Table 4 rows matched to a directory",
+      "dev_or_heldout": "descriptive",
+      "metric_id": "review.r1.table4_rows_matched",
+      "n": null,
+      "source": "fetch:codescientist-example-experiments + fetch:codescientist (data/, example_papers/)",
+      "unit": "discoveries",
+      "value": 19
+    },
+    {
+      "caveats": [
+        "development: the rules were written while looking at these 20 directories"
+      ],
+      "ci_hi": null,
+      "ci_lo": null,
+      "description": "Table 4 archive experiments with no flag found",
+      "dev_or_heldout": "dev",
+      "metric_id": "review.r1.verdict.no_flag_found",
+      "n": 20,
+      "source": "fetch:codescientist-example-experiments + fetch:codescientist (data/, example_papers/)",
+      "unit": "experiments",
+      "value": 11
+    },
+    {
+      "caveats": [
+        "development: the rules were written while looking at these 20 directories"
+      ],
+      "ci_hi": null,
+      "ci_lo": null,
+      "description": "Table 4 archive experiments undecidable",
+      "dev_or_heldout": "dev",
+      "metric_id": "review.r1.verdict.undecidable",
+      "n": 20,
+      "source": "fetch:codescientist-example-experiments + fetch:codescientist (data/, example_papers/)",
+      "unit": "experiments",
+      "value": 0
+    },
+    {
+      "caveats": [
+        "frozen rules codescientist-review-1.0, unseen data, descriptive (no human verdicts)"
+      ],
+      "ci_hi": null,
+      "ci_lo": null,
+      "description": "report numbers with C1 outcome 'contradicted'",
+      "dev_or_heldout": "descriptive",
+      "metric_id": "review.r2.c1.contradicted",
+      "n": 1458,
+      "prereg": "docs/codescientist-reviewer/PREREGISTRATION.md@43d8cf6",
+      "source": "fetch:codescientist-full50 + fetch:codescientist (data/)",
+      "unit": "numbers",
+      "value": 0
+    },
+    {
+      "caveats": [
+        "frozen rules codescientist-review-1.0, unseen data, descriptive (no human verdicts)"
+      ],
+      "ci_hi": null,
+      "ci_lo": null,
+      "description": "report numbers with C1 outcome 'derivable'",
+      "dev_or_heldout": "descriptive",
+      "metric_id": "review.r2.c1.derivable",
+      "n": 1458,
+      "prereg": "docs/codescientist-reviewer/PREREGISTRATION.md@43d8cf6",
+      "source": "fetch:codescientist-full50 + fetch:codescientist (data/)",
+      "unit": "numbers",
+      "value": 70
+    },
+    {
+      "caveats": [
+        "frozen rules codescientist-review-1.0, unseen data, descriptive (no human verdicts)"
+      ],
+      "ci_hi": null,
+      "ci_lo": null,
+      "description": "report numbers with C1 outcome 'exact'",
+      "dev_or_heldout": "descriptive",
+      "metric_id": "review.r2.c1.exact",
+      "n": 1458,
+      "prereg": "docs/codescientist-reviewer/PREREGISTRATION.md@43d8cf6",
+      "source": "fetch:codescientist-full50 + fetch:codescientist (data/)",
+      "unit": "numbers",
+      "value": 938
+    },
+    {
+      "caveats": [
+        "frozen rules codescientist-review-1.0, unseen data, descriptive (no human verdicts)"
+      ],
+      "ci_hi": null,
+      "ci_lo": null,
+      "description": "report numbers with C1 outcome 'excluded'",
+      "dev_or_heldout": "descriptive",
+      "metric_id": "review.r2.c1.excluded",
+      "n": null,
+      "prereg": "docs/codescientist-reviewer/PREREGISTRATION.md@43d8cf6",
+      "source": "fetch:codescientist-full50 + fetch:codescientist (data/)",
+      "unit": "numbers",
+      "value": 483
+    },
+    {
+      "caveats": [
+        "frozen rules codescientist-review-1.0, unseen data, descriptive (no human verdicts)"
+      ],
+      "ci_hi": null,
+      "ci_lo": null,
+      "description": "report numbers with C1 outcome 'not found'",
+      "dev_or_heldout": "descriptive",
+      "metric_id": "review.r2.c1.not_found",
+      "n": 1458,
+      "prereg": "docs/codescientist-reviewer/PREREGISTRATION.md@43d8cf6",
+      "source": "fetch:codescientist-full50 + fetch:codescientist (data/)",
+      "unit": "numbers",
+      "value": 86
+    },
+    {
+      "caveats": [
+        "frozen rules codescientist-review-1.0, unseen data, descriptive (no human verdicts)"
+      ],
+      "ci_hi": null,
+      "ci_lo": null,
+      "description": "report numbers with C1 outcome 'precision'",
+      "dev_or_heldout": "descriptive",
+      "metric_id": "review.r2.c1.precision",
+      "n": 1458,
+      "prereg": "docs/codescientist-reviewer/PREREGISTRATION.md@43d8cf6",
+      "source": "fetch:codescientist-full50 + fetch:codescientist (data/)",
+      "unit": "numbers",
+      "value": 364
+    },
+    {
+      "caveats": [
+        "frozen rules codescientist-review-1.0, unseen data, descriptive (no human verdicts)"
+      ],
+      "ci_hi": null,
+      "ci_lo": null,
+      "description": "raw runs where C1 applies (report and results.json readable)",
+      "dev_or_heldout": "descriptive",
+      "metric_id": "review.r2.c1_applicable",
+      "n": 93,
+      "prereg": "docs/codescientist-reviewer/PREREGISTRATION.md@43d8cf6",
+      "source": "fetch:codescientist-full50 + fetch:codescientist (data/)",
+      "unit": "experiments",
+      "value": 77
+    },
+    {
+      "caveats": [
+        "frozen rules codescientist-review-1.0, unseen data, descriptive (no human verdicts)"
+      ],
+      "ci_hi": null,
+      "ci_lo": null,
+      "description": "reports stating at least one number that does not reconcile",
+      "dev_or_heldout": "descriptive",
+      "metric_id": "review.r2.c1_reports_not_reconciling",
+      "n": 77,
+      "prereg": "docs/codescientist-reviewer/PREREGISTRATION.md@43d8cf6",
+      "source": "fetch:codescientist-full50 + fetch:codescientist (data/)",
+      "unit": "experiments",
+      "value": 28
+    },
+    {
+      "caveats": [
+        "frozen rules codescientist-review-1.0, unseen data, descriptive (no human verdicts)"
+      ],
+      "ci_hi": null,
+      "ci_lo": null,
+      "description": "agent runs whose tested component never reaches the actions",
+      "dev_or_heldout": "descriptive",
+      "metric_id": "review.r2.c2_act_flagged",
+      "n": 52,
+      "prereg": "docs/codescientist-reviewer/PREREGISTRATION.md@43d8cf6",
+      "source": "fetch:codescientist-full50 + fetch:codescientist (data/)",
+      "unit": "experiments",
+      "value": 4
+    },
+    {
+      "caveats": [
+        "frozen rules codescientist-review-1.0, unseen data, descriptive (no human verdicts)"
+      ],
+      "ci_hi": null,
+      "ci_lo": null,
+      "description": "agent runs where C2-ACT applies",
+      "dev_or_heldout": "descriptive",
+      "metric_id": "review.r2.c2_action_applicable",
+      "n": 93,
+      "prereg": "docs/codescientist-reviewer/PREREGISTRATION.md@43d8cf6",
+      "source": "fetch:codescientist-full50 + fetch:codescientist (data/)",
+      "unit": "experiments",
+      "value": 52
+    },
+    {
+      "caveats": [
+        "frozen rules codescientist-review-1.0, unseen data, descriptive (no human verdicts)"
+      ],
+      "ci_hi": null,
+      "ci_lo": null,
+      "description": "raw runs where C2 applies (plan record and parseable code)",
+      "dev_or_heldout": "descriptive",
+      "metric_id": "review.r2.c2_applicable",
+      "n": 93,
+      "prereg": "docs/codescientist-reviewer/PREREGISTRATION.md@43d8cf6",
+      "source": "fetch:codescientist-full50 + fetch:codescientist (data/)",
+      "unit": "experiments",
+      "value": 93
+    },
+    {
+      "caveats": [
+        "frozen rules codescientist-review-1.0, unseen data, descriptive (no human verdicts)"
+      ],
+      "ci_hi": null,
+      "ci_lo": null,
+      "description": "plans naming a component the run never shows invoked (C2-CB or C2-LOG)",
+      "dev_or_heldout": "descriptive",
+      "metric_id": "review.r2.c2_components_not_invoked",
+      "n": 93,
+      "prereg": "docs/codescientist-reviewer/PREREGISTRATION.md@43d8cf6",
+      "source": "fetch:codescientist-full50 + fetch:codescientist (data/)",
+      "unit": "experiments",
+      "value": 11
+    },
+    {
+      "caveats": [
+        "frozen rules codescientist-review-1.0, unseen data, descriptive (no human verdicts)"
+      ],
+      "ci_hi": null,
+      "ci_lo": null,
+      "description": "raw runs where C3 applies",
+      "dev_or_heldout": "descriptive",
+      "metric_id": "review.r2.c3_applicable",
+      "n": 93,
+      "prereg": "docs/codescientist-reviewer/PREREGISTRATION.md@43d8cf6",
+      "source": "fetch:codescientist-full50 + fetch:codescientist (data/)",
+      "unit": "experiments",
+      "value": 80
+    },
+    {
+      "caveats": [
+        "frozen rules codescientist-review-1.0, unseen data, descriptive (no human verdicts)"
+      ],
+      "ci_hi": null,
+      "ci_lo": null,
+      "description": "setups that do not reconcile (any C3 flag)",
+      "dev_or_heldout": "descriptive",
+      "metric_id": "review.r2.c3_setups_not_reconciling",
+      "n": 80,
+      "prereg": "docs/codescientist-reviewer/PREREGISTRATION.md@43d8cf6",
+      "source": "fetch:codescientist-full50 + fetch:codescientist (data/)",
+      "unit": "experiments",
+      "value": 10
+    },
+    {
+      "caveats": [
+        "completed experiment directories in the full50 archive"
+      ],
+      "ci_hi": null,
+      "ci_lo": null,
+      "description": "completed directories in the full50 archive",
+      "dev_or_heldout": "descriptive",
+      "metric_id": "review.r2.dirs_in_archive",
+      "n": null,
+      "prereg": "docs/codescientist-reviewer/PREREGISTRATION.md@43d8cf6",
+      "source": "fetch:codescientist-full50 + fetch:codescientist (data/)",
+      "unit": "directories",
+      "value": 104
+    },
+    {
+      "caveats": [
+        "full50 directories that are also in the Table 4 archive"
+      ],
+      "ci_hi": null,
+      "ci_lo": null,
+      "description": "full50 directories excluded because they are in the Table 4 archive",
+      "dev_or_heldout": "descriptive",
+      "metric_id": "review.r2.excluded_table4",
+      "n": null,
+      "prereg": "docs/codescientist-reviewer/PREREGISTRATION.md@43d8cf6",
+      "source": "fetch:codescientist-full50 + fetch:codescientist (data/)",
+      "unit": "directories",
+      "value": 11
+    },
+    {
+      "caveats": [
+        "frozen rules codescientist-review-1.0, unseen data, descriptive (no human verdicts)"
+      ],
+      "ci_hi": null,
+      "ci_lo": null,
+      "description": "raw runs reviewed",
+      "dev_or_heldout": "descriptive",
+      "metric_id": "review.r2.reviewed",
+      "n": null,
+      "prereg": "docs/codescientist-reviewer/PREREGISTRATION.md@43d8cf6",
+      "source": "fetch:codescientist-full50 + fetch:codescientist (data/)",
+      "unit": "experiments",
+      "value": 93
+    },
+    {
+      "caveats": [
+        "frozen rules codescientist-review-1.0, unseen data, descriptive (no human verdicts)"
+      ],
+      "ci_hi": null,
+      "ci_lo": null,
+      "description": "raw runs flagged by C1-CONTRA",
+      "dev_or_heldout": "descriptive",
+      "metric_id": "review.r2.rule.c1-contra",
+      "n": 93,
+      "prereg": "docs/codescientist-reviewer/PREREGISTRATION.md@43d8cf6",
+      "source": "fetch:codescientist-full50 + fetch:codescientist (data/)",
+      "unit": "experiments",
+      "value": 0
+    },
+    {
+      "caveats": [
+        "frozen rules codescientist-review-1.0, unseen data, descriptive (no human verdicts)"
+      ],
+      "ci_hi": null,
+      "ci_lo": null,
+      "description": "raw runs flagged by C1-NOTFOUND",
+      "dev_or_heldout": "descriptive",
+      "metric_id": "review.r2.rule.c1-notfound",
+      "n": 93,
+      "prereg": "docs/codescientist-reviewer/PREREGISTRATION.md@43d8cf6",
+      "source": "fetch:codescientist-full50 + fetch:codescientist (data/)",
+      "unit": "experiments",
+      "value": 28
+    },
+    {
+      "caveats": [
+        "frozen rules codescientist-review-1.0, unseen data, descriptive (no human verdicts)"
+      ],
+      "ci_hi": null,
+      "ci_lo": null,
+      "description": "raw runs flagged by C2-ACT",
+      "dev_or_heldout": "descriptive",
+      "metric_id": "review.r2.rule.c2-act",
+      "n": 93,
+      "prereg": "docs/codescientist-reviewer/PREREGISTRATION.md@43d8cf6",
+      "source": "fetch:codescientist-full50 + fetch:codescientist (data/)",
+      "unit": "experiments",
+      "value": 4
+    },
+    {
+      "caveats": [
+        "frozen rules codescientist-review-1.0, unseen data, descriptive (no human verdicts)"
+      ],
+      "ci_hi": null,
+      "ci_lo": null,
+      "description": "raw runs flagged by C2-CB",
+      "dev_or_heldout": "descriptive",
+      "metric_id": "review.r2.rule.c2-cb",
+      "n": 93,
+      "prereg": "docs/codescientist-reviewer/PREREGISTRATION.md@43d8cf6",
+      "source": "fetch:codescientist-full50 + fetch:codescientist (data/)",
+      "unit": "experiments",
+      "value": 7
+    },
+    {
+      "caveats": [
+        "frozen rules codescientist-review-1.0, unseen data, descriptive (no human verdicts)"
+      ],
+      "ci_hi": null,
+      "ci_lo": null,
+      "description": "raw runs flagged by C2-LOG",
+      "dev_or_heldout": "descriptive",
+      "metric_id": "review.r2.rule.c2-log",
+      "n": 93,
+      "prereg": "docs/codescientist-reviewer/PREREGISTRATION.md@43d8cf6",
+      "source": "fetch:codescientist-full50 + fetch:codescientist (data/)",
+      "unit": "experiments",
+      "value": 4
+    },
+    {
+      "caveats": [
+        "frozen rules codescientist-review-1.0, unseen data, descriptive (no human verdicts)"
+      ],
+      "ci_hi": null,
+      "ci_lo": null,
+      "description": "raw runs flagged by C3-B",
+      "dev_or_heldout": "descriptive",
+      "metric_id": "review.r2.rule.c3-b",
+      "n": 93,
+      "prereg": "docs/codescientist-reviewer/PREREGISTRATION.md@43d8cf6",
+      "source": "fetch:codescientist-full50 + fetch:codescientist (data/)",
+      "unit": "experiments",
+      "value": 3
+    },
+    {
+      "caveats": [
+        "frozen rules codescientist-review-1.0, unseen data, descriptive (no human verdicts)"
+      ],
+      "ci_hi": null,
+      "ci_lo": null,
+      "description": "raw runs flagged by C3-H",
+      "dev_or_heldout": "descriptive",
+      "metric_id": "review.r2.rule.c3-h",
+      "n": 93,
+      "prereg": "docs/codescientist-reviewer/PREREGISTRATION.md@43d8cf6",
+      "source": "fetch:codescientist-full50 + fetch:codescientist (data/)",
+      "unit": "experiments",
+      "value": 0
+    },
+    {
+      "caveats": [
+        "frozen rules codescientist-review-1.0, unseen data, descriptive (no human verdicts)"
+      ],
+      "ci_hi": null,
+      "ci_lo": null,
+      "description": "raw runs flagged by C3-N",
+      "dev_or_heldout": "descriptive",
+      "metric_id": "review.r2.rule.c3-n",
+      "n": 93,
+      "prereg": "docs/codescientist-reviewer/PREREGISTRATION.md@43d8cf6",
+      "source": "fetch:codescientist-full50 + fetch:codescientist (data/)",
+      "unit": "experiments",
+      "value": 6
+    },
+    {
+      "caveats": [
+        "frozen rules codescientist-review-1.0, unseen data, descriptive (no human verdicts)"
+      ],
+      "ci_hi": null,
+      "ci_lo": null,
+      "description": "raw runs flagged by C3-O",
+      "dev_or_heldout": "descriptive",
+      "metric_id": "review.r2.rule.c3-o",
+      "n": 93,
+      "prereg": "docs/codescientist-reviewer/PREREGISTRATION.md@43d8cf6",
+      "source": "fetch:codescientist-full50 + fetch:codescientist (data/)",
+      "unit": "experiments",
+      "value": 1
+    },
+    {
+      "caveats": [
+        "frozen rules codescientist-review-1.0, unseen data, descriptive (no human verdicts)"
+      ],
+      "ci_hi": null,
+      "ci_lo": null,
+      "description": "raw runs flagged",
+      "dev_or_heldout": "descriptive",
+      "metric_id": "review.r2.verdict.flag",
+      "n": 93,
+      "prereg": "docs/codescientist-reviewer/PREREGISTRATION.md@43d8cf6",
+      "source": "fetch:codescientist-full50 + fetch:codescientist (data/)",
+      "unit": "experiments",
+      "value": 41
+    },
+    {
+      "caveats": [
+        "frozen rules codescientist-review-1.0, unseen data, descriptive (no human verdicts)"
+      ],
+      "ci_hi": null,
+      "ci_lo": null,
+      "description": "raw runs with no flag found",
+      "dev_or_heldout": "descriptive",
+      "metric_id": "review.r2.verdict.no_flag_found",
+      "n": 93,
+      "prereg": "docs/codescientist-reviewer/PREREGISTRATION.md@43d8cf6",
+      "source": "fetch:codescientist-full50 + fetch:codescientist (data/)",
+      "unit": "experiments",
+      "value": 40
+    },
+    {
+      "caveats": [
+        "frozen rules codescientist-review-1.0, unseen data, descriptive (no human verdicts)"
+      ],
+      "ci_hi": null,
+      "ci_lo": null,
+      "description": "raw runs undecidable",
+      "dev_or_heldout": "descriptive",
+      "metric_id": "review.r2.verdict.undecidable",
+      "n": 93,
+      "prereg": "docs/codescientist-reviewer/PREREGISTRATION.md@43d8cf6",
+      "source": "fetch:codescientist-full50 + fetch:codescientist (data/)",
+      "unit": "experiments",
+      "value": 12
+    },
+    {
+      "caveats": [
+        "development: the rules were written while looking at these 20 directories",
+        "C1 not found and contradicted numbers, classified mechanically"
+      ],
+      "ci_hi": null,
+      "ci_lo": null,
+      "description": "unreconciled numbers classed 'derived value with no declared recomputation'",
+      "dev_or_heldout": "dev",
+      "metric_id": "review.r3.dev.derived_undeclared",
+      "n": 17,
+      "source": "fetch:codescientist-example-experiments + fetch:codescientist (data/, example_papers/)",
+      "unit": "numbers",
+      "value": 6
+    },
+    {
+      "caveats": [
+        "development: the rules were written while looking at these 20 directories"
+      ],
+      "ci_hi": null,
+      "ci_lo": null,
+      "description": "share of unreconciled numbers classed 'derived value with no declared recomputation'",
+      "dev_or_heldout": "dev",
+      "metric_id": "review.r3.dev.derived_undeclared_share",
+      "n": 17,
+      "source": "fetch:codescientist-example-experiments + fetch:codescientist (data/, example_papers/)",
+      "unit": "percent",
+      "value": 35.3
+    },
+    {
+      "caveats": [
+        "development: the rules were written while looking at these 20 directories",
+        "C1 not found and contradicted numbers, classified mechanically"
+      ],
+      "ci_hi": null,
+      "ci_lo": null,
+      "description": "unreconciled numbers classed 'formatting'",
+      "dev_or_heldout": "dev",
+      "metric_id": "review.r3.dev.formatting",
+      "n": 17,
+      "source": "fetch:codescientist-example-experiments + fetch:codescientist (data/, example_papers/)",
+      "unit": "numbers",
+      "value": 1
+    },
+    {
+      "caveats": [
+        "development: the rules were written while looking at these 20 directories"
+      ],
+      "ci_hi": null,
+      "ci_lo": null,
+      "description": "share of unreconciled numbers classed 'formatting'",
+      "dev_or_heldout": "dev",
+      "metric_id": "review.r3.dev.formatting_share",
+      "n": 17,
+      "source": "fetch:codescientist-example-experiments + fetch:codescientist (data/, example_papers/)",
+      "unit": "percent",
+      "value": 5.9
+    },
+    {
+      "caveats": [
+        "development: the rules were written while looking at these 20 directories",
+        "C1 not found and contradicted numbers, classified mechanically"
+      ],
+      "ci_hi": null,
+      "ci_lo": null,
+      "description": "unreconciled numbers classed 'rounding'",
+      "dev_or_heldout": "dev",
+      "metric_id": "review.r3.dev.rounding",
+      "n": 17,
+      "source": "fetch:codescientist-example-experiments + fetch:codescientist (data/, example_papers/)",
+      "unit": "numbers",
+      "value": 2
+    },
+    {
+      "caveats": [
+        "development: the rules were written while looking at these 20 directories"
+      ],
+      "ci_hi": null,
+      "ci_lo": null,
+      "description": "share of unreconciled numbers classed 'rounding'",
+      "dev_or_heldout": "dev",
+      "metric_id": "review.r3.dev.rounding_share",
+      "n": 17,
+      "source": "fetch:codescientist-example-experiments + fetch:codescientist (data/, example_papers/)",
+      "unit": "percent",
+      "value": 11.8
+    },
+    {
+      "caveats": [
+        "development: the rules were written while looking at these 20 directories",
+        "C1 not found and contradicted numbers, classified mechanically"
+      ],
+      "ci_hi": null,
+      "ci_lo": null,
+      "description": "unreconciled numbers classed 'true mismatch'",
+      "dev_or_heldout": "dev",
+      "metric_id": "review.r3.dev.true_mismatch",
+      "n": 17,
+      "source": "fetch:codescientist-example-experiments + fetch:codescientist (data/, example_papers/)",
+      "unit": "numbers",
+      "value": 8
+    },
+    {
+      "caveats": [
+        "development: the rules were written while looking at these 20 directories"
+      ],
+      "ci_hi": null,
+      "ci_lo": null,
+      "description": "share of unreconciled numbers classed 'true mismatch'",
+      "dev_or_heldout": "dev",
+      "metric_id": "review.r3.dev.true_mismatch_share",
+      "n": 17,
+      "source": "fetch:codescientist-example-experiments + fetch:codescientist (data/, example_papers/)",
+      "unit": "percent",
+      "value": 47.1
+    },
+    {
+      "caveats": [
+        "frozen rules codescientist-review-1.0, unseen data, descriptive (no human verdicts)",
+        "C1 not found and contradicted numbers, classified mechanically"
+      ],
+      "ci_hi": null,
+      "ci_lo": null,
+      "description": "unreconciled numbers classed 'derived value with no declared recomputation'",
+      "dev_or_heldout": "descriptive",
+      "metric_id": "review.r3.frozen.derived_undeclared",
+      "n": 86,
+      "prereg": "docs/codescientist-reviewer/PREREGISTRATION.md@43d8cf6",
+      "source": "fetch:codescientist-full50 + fetch:codescientist (data/)",
+      "unit": "numbers",
+      "value": 6
+    },
+    {
+      "caveats": [
+        "frozen rules codescientist-review-1.0, unseen data, descriptive (no human verdicts)"
+      ],
+      "ci_hi": null,
+      "ci_lo": null,
+      "description": "share of unreconciled numbers classed 'derived value with no declared recomputation'",
+      "dev_or_heldout": "descriptive",
+      "metric_id": "review.r3.frozen.derived_undeclared_share",
+      "n": 86,
+      "prereg": "docs/codescientist-reviewer/PREREGISTRATION.md@43d8cf6",
+      "source": "fetch:codescientist-full50 + fetch:codescientist (data/)",
+      "unit": "percent",
+      "value": 7.0
+    },
+    {
+      "caveats": [
+        "frozen rules codescientist-review-1.0, unseen data, descriptive (no human verdicts)",
+        "C1 not found and contradicted numbers, classified mechanically"
+      ],
+      "ci_hi": null,
+      "ci_lo": null,
+      "description": "unreconciled numbers classed 'formatting'",
+      "dev_or_heldout": "descriptive",
+      "metric_id": "review.r3.frozen.formatting",
+      "n": 86,
+      "prereg": "docs/codescientist-reviewer/PREREGISTRATION.md@43d8cf6",
+      "source": "fetch:codescientist-full50 + fetch:codescientist (data/)",
+      "unit": "numbers",
+      "value": 19
+    },
+    {
+      "caveats": [
+        "frozen rules codescientist-review-1.0, unseen data, descriptive (no human verdicts)"
+      ],
+      "ci_hi": null,
+      "ci_lo": null,
+      "description": "share of unreconciled numbers classed 'formatting'",
+      "dev_or_heldout": "descriptive",
+      "metric_id": "review.r3.frozen.formatting_share",
+      "n": 86,
+      "prereg": "docs/codescientist-reviewer/PREREGISTRATION.md@43d8cf6",
+      "source": "fetch:codescientist-full50 + fetch:codescientist (data/)",
+      "unit": "percent",
+      "value": 22.1
+    },
+    {
+      "caveats": [
+        "frozen rules codescientist-review-1.0, unseen data, descriptive (no human verdicts)",
+        "C1 not found and contradicted numbers, classified mechanically"
+      ],
+      "ci_hi": null,
+      "ci_lo": null,
+      "description": "unreconciled numbers classed 'rounding'",
+      "dev_or_heldout": "descriptive",
+      "metric_id": "review.r3.frozen.rounding",
+      "n": 86,
+      "prereg": "docs/codescientist-reviewer/PREREGISTRATION.md@43d8cf6",
+      "source": "fetch:codescientist-full50 + fetch:codescientist (data/)",
+      "unit": "numbers",
+      "value": 8
+    },
+    {
+      "caveats": [
+        "frozen rules codescientist-review-1.0, unseen data, descriptive (no human verdicts)"
+      ],
+      "ci_hi": null,
+      "ci_lo": null,
+      "description": "share of unreconciled numbers classed 'rounding'",
+      "dev_or_heldout": "descriptive",
+      "metric_id": "review.r3.frozen.rounding_share",
+      "n": 86,
+      "prereg": "docs/codescientist-reviewer/PREREGISTRATION.md@43d8cf6",
+      "source": "fetch:codescientist-full50 + fetch:codescientist (data/)",
+      "unit": "percent",
+      "value": 9.3
+    },
+    {
+      "caveats": [
+        "frozen rules codescientist-review-1.0, unseen data, descriptive (no human verdicts)",
+        "C1 not found and contradicted numbers, classified mechanically"
+      ],
+      "ci_hi": null,
+      "ci_lo": null,
+      "description": "unreconciled numbers classed 'true mismatch'",
+      "dev_or_heldout": "descriptive",
+      "metric_id": "review.r3.frozen.true_mismatch",
+      "n": 86,
+      "prereg": "docs/codescientist-reviewer/PREREGISTRATION.md@43d8cf6",
+      "source": "fetch:codescientist-full50 + fetch:codescientist (data/)",
+      "unit": "numbers",
+      "value": 53
+    },
+    {
+      "caveats": [
+        "frozen rules codescientist-review-1.0, unseen data, descriptive (no human verdicts)"
+      ],
+      "ci_hi": null,
+      "ci_lo": null,
+      "description": "share of unreconciled numbers classed 'true mismatch'",
+      "dev_or_heldout": "descriptive",
+      "metric_id": "review.r3.frozen.true_mismatch_share",
+      "n": 86,
+      "prereg": "docs/codescientist-reviewer/PREREGISTRATION.md@43d8cf6",
+      "source": "fetch:codescientist-full50 + fetch:codescientist (data/)",
+      "unit": "percent",
+      "value": 61.6
+    },
+    {
+      "caveats": [
+        "synthetic: planted defects, true by construction"
+      ],
+      "ci_hi": null,
+      "ci_lo": null,
+      "description": "clean controls with no flag found",
+      "dev_or_heldout": "synthetic",
+      "metric_id": "review.synthetic.clean_no_flag",
+      "n": 2,
+      "source": "tests/review/planted.py (synthetic fixtures)",
+      "unit": "controls",
+      "value": 2
+    },
+    {
+      "caveats": [
+        "synthetic: planted defects, true by construction"
+      ],
+      "ci_hi": null,
+      "ci_lo": null,
+      "description": "planted defects caught by exactly the planted rule",
+      "dev_or_heldout": "synthetic",
+      "metric_id": "review.synthetic.planted_caught",
+      "n": 9,
+      "source": "tests/review/planted.py (synthetic fixtures)",
+      "unit": "defects",
+      "value": 9
     }
   ],
-  "metrics_sha256": "13fba8bf3faa3bb78a1fe4e94ccdef31918b31fb1e654c1739c58a107d13ef5b",
+  "metrics_sha256": "b4b89be3453d5fd265b59fe9626b4e01655cff7b6619fcc7f3c4fa2a94b0c0e6",
   "schema_version": 1
 }

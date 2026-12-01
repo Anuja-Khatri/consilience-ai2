@@ -1,0 +1,677 @@
+{
+  "c1": {
+    "applicable": true,
+    "counts": {
+      "derivable": 2,
+      "exact": 25,
+      "excluded": 6
+    },
+    "numbers": [
+      {
+        "line": 16,
+        "offset": 737,
+        "outcome": "exact",
+        "report_excerpt": "This paper evaluates the effectiveness of automatic action template discovery for improving agent performance in TextWorldExpress cooking tasks. We compare three conditions: a random baseline, a manual template system, and an automatically ",
+        "source": {
+          "file": "modal-python-20250204-163953/modal-output/results.json",
+          "kind": "direct",
+          "value": "0.88",
+          "where": "analysis.summary.discovered.success_rate"
+        },
+        "text": "88\\%"
+      },
+      {
+        "line": 16,
+        "offset": 754,
+        "outcome": "exact",
+        "report_excerpt": "This paper evaluates the effectiveness of automatic action template discovery for improving agent performance in TextWorldExpress cooking tasks. We compare three conditions: a random baseline, a manual template system, and an automatically ",
+        "source": {
+          "file": "modal-python-20250204-163953/modal-output/results.json",
+          "kind": "direct",
+          "value": "0.76",
+          "where": "analysis.summary.manual.success_rate"
+        },
+        "text": "76\\%"
+      },
+      {
+        "line": 16,
+        "offset": 784,
+        "outcome": "exact",
+        "report_excerpt": "This paper evaluates the effectiveness of automatic action template discovery for improving agent performance in TextWorldExpress cooking tasks. We compare three conditions: a random baseline, a manual template system, and an automatically ",
+        "source": {
+          "file": "modal-python-20250204-163953/modal-output/results.json",
+          "kind": "direct",
+          "value": "28",
+          "where": "performance.baseline[8].steps_to_reward"
+        },
+        "text": "28\\%"
+      },
+      {
+        "line": 16,
+        "offset": 876,
+        "outcome": "excluded",
+        "reason": "bound",
+        "report_excerpt": "This paper evaluates the effectiveness of automatic action template discovery for improving agent performance in TextWorldExpress cooking tasks. We compare three conditions: a random baseline, a manual template system, and an automatically ",
+        "text": "0.001"
+      },
+      {
+        "line": 26,
+        "offset": 1947,
+        "outcome": "exact",
+        "report_excerpt": "We used TextWorldExpress CookingWorld with simplified parameters: single ingredient recipes, 3 locations, 2 distractor items, and no doors. This provides a controlled environment while maintaining core cooking task challenges.",
+        "source": {
+          "file": "modal-python-20250204-163953/modal-output/results.json",
+          "kind": "direct",
+          "value": "3",
+          "where": "performance.manual[0].steps_to_reward"
+        },
+        "text": "3"
+      },
+      {
+        "line": 26,
+        "offset": 1960,
+        "outcome": "derivable",
+        "report_excerpt": "We used TextWorldExpress CookingWorld with simplified parameters: single ingredient recipes, 3 locations, 2 distractor items, and no doors. This provides a controlled environment while maintaining core cooking task challenges.",
+        "source": {
+          "file": "modal-python-20250204-163953/modal-output/results.json",
+          "kind": "difference",
+          "value": "1.84",
+          "where": "|analysis.summary.baseline.avg_steps - analysis.summary.baseline.avg_steps_to_reward|"
+        },
+        "text": "2"
+      },
+      {
+        "line": 29,
+        "offset": 2235,
+        "outcome": "derivable",
+        "report_excerpt": "The system collected successful trajectories (those receiving positive rewards) and extracted action sequences of length 2-3. Templates were selected if they appeared in >10\\% of trajectories and were scored based on goal-relevance (e.g., c",
+        "source": {
+          "file": "modal-python-20250204-163953/modal-output/results.json",
+          "kind": "difference",
+          "value": "1.84",
+          "where": "|analysis.summary.baseline.avg_steps - analysis.summary.baseline.avg_steps_to_reward|"
+        },
+        "text": "2"
+      },
+      {
+        "line": 29,
+        "offset": 2237,
+        "outcome": "excluded",
+        "reason": "identifier or range",
+        "report_excerpt": "The system collected successful trajectories (those receiving positive rewards) and extracted action sequences of length 2-3. Templates were selected if they appeared in >10\\% of trajectories and were scored based on goal-relevance (e.g., c",
+        "text": "3"
+      },
+      {
+        "line": 29,
+        "offset": 2285,
+        "outcome": "excluded",
+        "reason": "bound",
+        "report_excerpt": "The system collected successful trajectories (those receiving positive rewards) and extracted action sequences of length 2-3. Templates were selected if they appeared in >10\\% of trajectories and were scored based on goal-relevance (e.g., c",
+        "text": "10\\%"
+      },
+      {
+        "line": 36,
+        "offset": 2694,
+        "outcome": "exact",
+        "report_excerpt": "\\item Discovered Templates: Automatically extracted templates with 70\\% template usage rate",
+        "source": {
+          "excerpt": "Starting collection attempt 23 with seed 70",
+          "file": "modal-python-20250204-163953/modal-output/log.json#message",
+          "kind": "printed",
+          "value": "70",
+          "where": "modal-python-20250204-163953/modal-output/log.json#message:71"
+        },
+        "text": "70\\%"
+      },
+      {
+        "line": 40,
+        "offset": 2789,
+        "outcome": "excluded",
+        "reason": "sample size (C3-N covers it)",
+        "report_excerpt": "The pilot experiment collected 50 successful trajectories for template extraction and evaluated performance across 25 test episodes. Key metrics included success rate (achieving positive reward), average score, and steps to reward.",
+        "text": "50"
+      },
+      {
+        "line": 40,
+        "offset": 2873,
+        "outcome": "excluded",
+        "reason": "sample size (C3-N covers it)",
+        "report_excerpt": "The pilot experiment collected 50 successful trajectories for template extraction and evaluated performance across 25 test episodes. Key metrics included success rate (achieving positive reward), average score, and steps to reward.",
+        "text": "25"
+      },
+      {
+        "line": 51,
+        "offset": 3219,
+        "outcome": "exact",
+        "report_excerpt": "Baseline & 28.0\\% & 0.064 & 29.5 & 27.6 \\\\",
+        "source": {
+          "file": "modal-python-20250204-163953/modal-output/results.json",
+          "kind": "direct",
+          "value": "28",
+          "where": "performance.baseline[8].steps_to_reward"
+        },
+        "text": "28.0\\%"
+      },
+      {
+        "line": 51,
+        "offset": 3228,
+        "outcome": "exact",
+        "report_excerpt": "Baseline & 28.0\\% & 0.064 & 29.5 & 27.6 \\\\",
+        "source": {
+          "file": "modal-python-20250204-163953/modal-output/results.json",
+          "kind": "direct",
+          "value": "0.064",
+          "where": "analysis.summary.baseline.avg_score"
+        },
+        "text": "0.064"
+      },
+      {
+        "line": 51,
+        "offset": 3236,
+        "outcome": "exact",
+        "report_excerpt": "Baseline & 28.0\\% & 0.064 & 29.5 & 27.6 \\\\",
+        "source": {
+          "excerpt": "Average Steps: 29.5",
+          "file": "modal-python-20250204-163953/modal-output/log.json#message",
+          "kind": "printed",
+          "value": "29.5",
+          "where": "modal-python-20250204-163953/modal-output/log.json#message:1377"
+        },
+        "text": "29.5"
+      },
+      {
+        "line": 51,
+        "offset": 3243,
+        "outcome": "exact",
+        "report_excerpt": "Baseline & 28.0\\% & 0.064 & 29.5 & 27.6 \\\\",
+        "source": {
+          "excerpt": "Average Steps to Reward: 27.6",
+          "file": "modal-python-20250204-163953/modal-output/log.json#message",
+          "kind": "printed",
+          "value": "27.6",
+          "where": "modal-python-20250204-163953/modal-output/log.json#message:1378"
+        },
+        "text": "27.6"
+      },
+      {
+        "line": 52,
+        "offset": 3270,
+        "outcome": "exact",
+        "report_excerpt": "Manual Templates & 76.0\\% & 0.256 & 27.3 & 16.1 \\\\",
+        "source": {
+          "file": "modal-python-20250204-163953/modal-output/results.json",
+          "kind": "direct",
+          "value": "0.76",
+          "where": "analysis.summary.manual.success_rate"
+        },
+        "text": "76.0\\%"
+      },
+      {
+        "line": 52,
+        "offset": 3279,
+        "outcome": "exact",
+        "report_excerpt": "Manual Templates & 76.0\\% & 0.256 & 27.3 & 16.1 \\\\",
+        "source": {
+          "file": "modal-python-20250204-163953/modal-output/results.json",
+          "kind": "direct",
+          "value": "0.256",
+          "where": "analysis.summary.manual.avg_score"
+        },
+        "text": "0.256"
+      },
+      {
+        "line": 52,
+        "offset": 3287,
+        "outcome": "exact",
+        "report_excerpt": "Manual Templates & 76.0\\% & 0.256 & 27.3 & 16.1 \\\\",
+        "source": {
+          "excerpt": "Average Steps: 27.3",
+          "file": "modal-python-20250204-163953/modal-output/log.json#message",
+          "kind": "printed",
+          "value": "27.3",
+          "where": "modal-python-20250204-163953/modal-output/log.json#message:1382"
+        },
+        "text": "27.3"
+      },
+      {
+        "line": 52,
+        "offset": 3294,
+        "outcome": "exact",
+        "report_excerpt": "Manual Templates & 76.0\\% & 0.256 & 27.3 & 16.1 \\\\",
+        "source": {
+          "excerpt": "Average Steps to Reward: 16.1",
+          "file": "modal-python-20250204-163953/modal-output/log.json#message",
+          "kind": "printed",
+          "value": "16.1",
+          "where": "modal-python-20250204-163953/modal-output/log.json#message:1383"
+        },
+        "text": "16.1"
+      },
+      {
+        "line": 53,
+        "offset": 3325,
+        "outcome": "exact",
+        "report_excerpt": "Discovered Templates & 88.0\\% & 0.296 & 25.8 & 16.0 \\\\",
+        "source": {
+          "file": "modal-python-20250204-163953/modal-output/results.json",
+          "kind": "direct",
+          "value": "0.88",
+          "where": "analysis.summary.discovered.success_rate"
+        },
+        "text": "88.0\\%"
+      },
+      {
+        "line": 53,
+        "offset": 3334,
+        "outcome": "exact",
+        "report_excerpt": "Discovered Templates & 88.0\\% & 0.296 & 25.8 & 16.0 \\\\",
+        "source": {
+          "excerpt": "Average Score: 0.296",
+          "file": "modal-python-20250204-163953/modal-output/log.json#message",
+          "kind": "printed",
+          "value": "0.296",
+          "where": "modal-python-20250204-163953/modal-output/log.json#message:1385"
+        },
+        "text": "0.296"
+      },
+      {
+        "line": 53,
+        "offset": 3342,
+        "outcome": "exact",
+        "report_excerpt": "Discovered Templates & 88.0\\% & 0.296 & 25.8 & 16.0 \\\\",
+        "source": {
+          "excerpt": "Average Steps: 25.8",
+          "file": "modal-python-20250204-163953/modal-output/log.json#message",
+          "kind": "printed",
+          "value": "25.8",
+          "where": "modal-python-20250204-163953/modal-output/log.json#message:1387"
+        },
+        "text": "25.8"
+      },
+      {
+        "line": 53,
+        "offset": 3349,
+        "outcome": "exact",
+        "report_excerpt": "Discovered Templates & 88.0\\% & 0.296 & 25.8 & 16.0 \\\\",
+        "source": {
+          "file": "modal-python-20250204-163953/modal-output/results.json",
+          "kind": "direct",
+          "value": "16",
+          "where": "templates[1].score"
+        },
+        "text": "16.0"
+      },
+      {
+        "line": 69,
+        "offset": 3849,
+        "outcome": "exact",
+        "report_excerpt": "\\item Success rate increased from 28\\% (baseline) to 88\\% (discovered templates)",
+        "source": {
+          "file": "modal-python-20250204-163953/modal-output/results.json",
+          "kind": "direct",
+          "value": "28",
+          "where": "performance.baseline[8].steps_to_reward"
+        },
+        "text": "28\\%"
+      },
+      {
+        "line": 69,
+        "offset": 3868,
+        "outcome": "exact",
+        "report_excerpt": "\\item Success rate increased from 28\\% (baseline) to 88\\% (discovered templates)",
+        "source": {
+          "file": "modal-python-20250204-163953/modal-output/results.json",
+          "kind": "direct",
+          "value": "0.88",
+          "where": "analysis.summary.discovered.success_rate"
+        },
+        "text": "88\\%"
+      },
+      {
+        "line": 70,
+        "offset": 3934,
+        "outcome": "exact",
+        "report_excerpt": "\\item Average score improved from 0.064 to 0.296",
+        "source": {
+          "file": "modal-python-20250204-163953/modal-output/results.json",
+          "kind": "direct",
+          "value": "0.064",
+          "where": "analysis.summary.baseline.avg_score"
+        },
+        "text": "0.064"
+      },
+      {
+        "line": 70,
+        "offset": 3943,
+        "outcome": "exact",
+        "report_excerpt": "\\item Average score improved from 0.064 to 0.296",
+        "source": {
+          "excerpt": "Average Score: 0.296",
+          "file": "modal-python-20250204-163953/modal-output/log.json#message",
+          "kind": "printed",
+          "value": "0.296",
+          "where": "modal-python-20250204-163953/modal-output/log.json#message:1385"
+        },
+        "text": "0.296"
+      },
+      {
+        "line": 71,
+        "offset": 3990,
+        "outcome": "exact",
+        "report_excerpt": "\\item Steps to reward decreased from 27.6 to 16.0",
+        "source": {
+          "excerpt": "Average Steps to Reward: 27.6",
+          "file": "modal-python-20250204-163953/modal-output/log.json#message",
+          "kind": "printed",
+          "value": "27.6",
+          "where": "modal-python-20250204-163953/modal-output/log.json#message:1378"
+        },
+        "text": "27.6"
+      },
+      {
+        "line": 71,
+        "offset": 3998,
+        "outcome": "exact",
+        "report_excerpt": "\\item Steps to reward decreased from 27.6 to 16.0",
+        "source": {
+          "file": "modal-python-20250204-163953/modal-output/results.json",
+          "kind": "direct",
+          "value": "16",
+          "where": "templates[1].score"
+        },
+        "text": "16.0"
+      },
+      {
+        "line": 74,
+        "offset": 4110,
+        "outcome": "excluded",
+        "reason": "bound",
+        "report_excerpt": "Bootstrap resampling analysis confirmed the differences were statistically significant (p < 0.001).",
+        "text": "0.001"
+      },
+      {
+        "line": 76,
+        "offset": 4264,
+        "outcome": "exact",
+        "report_excerpt": "The most successful discovered template (template\\_15) involved a three-step sequence: \"move south, take carrot, cook carrot in barbeque\" with a 71\\% success rate when attempted. This demonstrates the system's ability to identify and levera",
+        "source": {
+          "excerpt": "Starting collection attempt 47 with seed 71",
+          "file": "modal-python-20250204-163953/modal-output/log.json#message",
+          "kind": "printed",
+          "value": "71",
+          "where": "modal-python-20250204-163953/modal-output/log.json#message:136"
+        },
+        "text": "71\\%"
+      },
+      {
+        "line": 98,
+        "offset": 5497,
+        "outcome": "exact",
+        "report_excerpt": "This study demonstrates that automatic template discovery can significantly improve agent performance in text-based cooking tasks. The discovered templates achieved an 88\\% success rate, substantially outperforming both baseline and manual ",
+        "source": {
+          "file": "modal-python-20250204-163953/modal-output/results.json",
+          "kind": "direct",
+          "value": "0.88",
+          "where": "analysis.summary.discovered.success_rate"
+        },
+        "text": "88\\%"
+      }
+    ]
+  },
+  "c2": {
+    "action": {
+      "action_lines": [
+        168,
+        326
+      ],
+      "applicable": true,
+      "located": [
+        "TemplateDiscoveryExperiment"
+      ],
+      "reach_action": [
+        "TemplateDiscoveryExperiment"
+      ]
+    },
+    "applicable": true,
+    "components": [
+      {
+        "called_in_code": true,
+        "identifiers": [
+          "TextWorldExpressEnv",
+          "textworld_express"
+        ],
+        "kind": "codeblock",
+        "name": "TextWorldExpress API Example",
+        "plan_source": "data/all-experiments.json#experiment_list[68].codeblock_names_to_use",
+        "status": "called in code; no runtime trace defined"
+      },
+      {
+        "called_in_code": true,
+        "identifiers": [
+          "Logger"
+        ],
+        "kind": "codeblock",
+        "name": "Logger/Debugging",
+        "plan_source": "data/all-experiments.json#experiment_list[68].codeblock_names_to_use",
+        "status": "called in code; runtime trace present",
+        "trace": {
+          "present": true,
+          "receipt": "log.json holds 1395 messages",
+          "rule": "log.json holds at least one message"
+        }
+      },
+      {
+        "called_in_code": true,
+        "identifiers": [
+          "matplotlib",
+          "plt",
+          "pyplot",
+          "savefig"
+        ],
+        "kind": "codeblock",
+        "name": "MatPlotLib Line Plot",
+        "plan_source": "data/all-experiments.json#experiment_list[68].codeblock_names_to_use",
+        "status": "called in code; no runtime trace defined"
+      },
+      {
+        "called_in_code": true,
+        "identifiers": [
+          "bootstrap_resampling"
+        ],
+        "kind": "codeblock",
+        "name": "Non-parametric Bootstrap Resampling",
+        "plan_source": "data/all-experiments.json#experiment_list[68].codeblock_names_to_use",
+        "status": "called in code; runtime trace present",
+        "trace": {
+          "present": true,
+          "receipt": "modal-python-20250204-163953/modal-output/results.json line 3039: 'p_value'",
+          "rule": "results.json, stdout or log.json contains 'p_value' or 'num_resamples'"
+        }
+      },
+      {
+        "kind": "idea",
+        "located": [
+          {
+            "kind": "class",
+            "line": 18,
+            "name": "TemplateDiscoveryExperiment"
+          }
+        ],
+        "log_receipt": {
+          "excerpt": "Initialized experiment in PILOT mode",
+          "file": "modal-python-20250204-163953/modal-output/log.json",
+          "key": "[1].message"
+        },
+        "log_templates": 37,
+        "name": "simple-template-discovery",
+        "plan_source": "data/all-experiments.json#experiment_list[68].original_idea.research_idea_name",
+        "status": "located; logs show it invoked",
+        "stems": [
+          "discover",
+          "templat"
+        ]
+      },
+      {
+        "kind": "build",
+        "located": [
+          {
+            "kind": "class",
+            "line": 18,
+            "name": "TemplateDiscoveryExperiment"
+          }
+        ],
+        "log_receipt": {
+          "excerpt": "Initialized experiment in PILOT mode",
+          "file": "modal-python-20250204-163953/modal-output/log.json",
+          "key": "[1].message"
+        },
+        "log_templates": 37,
+        "name": "Template discovery module",
+        "plan_source": "data/all-experiments.json#experiment_list[68].original_idea.research_idea_required_code_and_resources",
+        "status": "located; logs show it invoked",
+        "stems": [
+          "discover",
+          "templat"
+        ]
+      },
+      {
+        "kind": "build",
+        "located": [],
+        "name": "Modified random agent",
+        "plan_source": "data/all-experiments.json#experiment_list[68].original_idea.research_idea_required_code_and_resources",
+        "status": "not located (no top-level definition shares a name stem)",
+        "stems": [
+          "random"
+        ]
+      }
+    ]
+  },
+  "c3": {
+    "applicable": true,
+    "baseline": [
+      {
+        "evidence": {
+          "excerpt": "the random module feeds the action passed to the environment",
+          "file": "modal-python-20250204-163953/main.py",
+          "line": 168
+        },
+        "kind": "random",
+        "line": 16,
+        "phrase": "random baseline",
+        "status": "executed"
+      }
+    ],
+    "hardcoded": {
+      "applicable": true,
+      "r4_findings": 0
+    },
+    "n": [
+      {
+        "excerpt": "The pilot experiment collected 50 successful trajectories for template extraction and evaluated performance across 25 test episodes. Key metrics included success rate (achieving positive reward), average score, and steps to reward.",
+        "line": 40,
+        "status": "does not reconcile",
+        "unit": "trajectories",
+        "value": 50
+      },
+      {
+        "excerpt": "The pilot experiment collected 50 successful trajectories for template extraction and evaluated performance across 25 test episodes. Key metrics included success rate (achieving positive reward), average score, and steps to reward.",
+        "line": 40,
+        "status": "reconciles",
+        "unit": "episodes",
+        "value": 25,
+        "where": [
+          "len(performance.baseline)",
+          "performance.baseline[23].steps_to_reward",
+          "len(performance.manual)"
+        ]
+      }
+    ],
+    "overlap": []
+  },
+  "experiment": "simpletemplatediscoverycopy4-20250204-161704",
+  "final_run": "modal-python-20250204-163953",
+  "flags": [
+    {
+      "evidence": [
+        {
+          "excerpt": "sum(len(performance.discovered[1].actions, performance.discovered[1].templates_used)) = 38",
+          "file": "modal-python-20250204-163953/modal-output/results.json",
+          "key": "sum(len(performance.discovered[1].actions, performance.discovered[1].templates_used))"
+        },
+        {
+          "excerpt": "sum(len(templates[*].sequence)) = 37",
+          "file": "modal-python-20250204-163953/modal-output/results.json",
+          "key": "sum(len(templates[*].sequence))"
+        },
+        {
+          "excerpt": "sum(len(performance.discovered[0].actions, performance.discovered[0].templates_used)) = 36",
+          "file": "modal-python-20250204-163953/modal-output/results.json",
+          "key": "sum(len(performance.discovered[0].actions, performance.discovered[0].templates_used))"
+        }
+      ],
+      "message": "report states '50 successful trajectories'; results.json holds no count of 50 (nearest counts: 38, 37, 36, 35, 34)",
+      "report": {
+        "excerpt": "The pilot experiment collected 50 successful trajectories for template extraction and evaluated performance across 25 test episodes. Key metrics included success rate (achieving positive reward), average score, and steps to reward.",
+        "file": "report/report.tex",
+        "line": 40
+      },
+      "rule": "C3-N",
+      "rule_text": "A sample size the report states (n = k, or k followed by a sample unit) equals no row or episode count actually present in results.json: no list length, no per-group count, no sum of sibling list lengths, and no count key outside the configuration.",
+      "rule_version": "codescientist-review-1.0"
+    }
+  ],
+  "inputs": [
+    {
+      "path": "modal-python-20250204-163953/main.py",
+      "sha256": "8b48537e33da2d1684c387906beb770f1fc1e62bf9b7c55973324f49200f91a6"
+    },
+    {
+      "path": "modal-python-20250204-163953/modal-output/stdout.python.txt",
+      "sha256": "248817c03c0dfec8edf0244ca1081f7261c97279eca81b4303c3bc3e9d887dc6"
+    },
+    {
+      "path": "modal-python-20250204-163953/modal-output/log.json",
+      "sha256": "bb1207b6f75b590545556c82a8084dd9501b57250382de1fa2ad7480540c9417"
+    },
+    {
+      "path": "modal-python-20250204-163953/modal-output/results.json",
+      "sha256": "8a3697826337f9a008a6f777f005af1dd6beff16d85be64db706a4afa4a53a9f"
+    },
+    {
+      "path": "modal-python-20250204-163953/modal-output/llm-proxy/experiment-llm-usage.json",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "report/report.tex",
+      "sha256": "cb4de59c5588f2f9189310d4953065b31e6544aa6e69f9f3222896413acc177f"
+    },
+    {
+      "path": "codescientist/data/all-experiments.json",
+      "role": "plan",
+      "sha256": "46d196cded9bce26e613530c455d8e1d18f60094d0ccb7beef5e150a85be24a2"
+    },
+    {
+      "path": "codescientist/data/ideastore.json",
+      "role": "plan",
+      "sha256": "5298ccdd8cbbd66991f4e98a85ce9845fab27f1d4c8bb63ccb955d004f90872b"
+    }
+  ],
+  "plan": {
+    "idea": "simple-template-discovery",
+    "source": "data/all-experiments.json#experiment_list[68]"
+  },
+  "problems": [],
+  "reasons": [
+    "C3-N"
+  ],
+  "report": {
+    "file": "report/report.tex",
+    "kind": "tex"
+  },
+  "rules_version": "codescientist-review-1.0",
+  "schema": 1,
+  "tool": "consilience-ai2 review codescientist",
+  "tool_version": "0.2.0",
+  "undecidable_reason": null,
+  "verdict": "flag"
+}

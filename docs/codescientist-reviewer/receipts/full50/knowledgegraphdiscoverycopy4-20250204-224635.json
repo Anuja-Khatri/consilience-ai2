@@ -1,0 +1,508 @@
+{
+  "c1": {
+    "applicable": true,
+    "counts": {
+      "derivable": 1,
+      "exact": 5,
+      "excluded": 8,
+      "precision": 4
+    },
+    "numbers": [
+      {
+        "line": 16,
+        "offset": 658,
+        "outcome": "excluded",
+        "reason": "sample size (C3-N covers it)",
+        "report_excerpt": "This paper evaluates the effectiveness of a knowledge graph-based agent architecture compared to a baseline ReAct agent for scientific discovery tasks in the DiscoveryWorld environment. We hypothesized that maintaining and reasoning over a ",
+        "text": "10"
+      },
+      {
+        "line": 16,
+        "offset": 750,
+        "outcome": "exact",
+        "report_excerpt": "This paper evaluates the effectiveness of a knowledge graph-based agent architecture compared to a baseline ReAct agent for scientific discovery tasks in the DiscoveryWorld environment. We hypothesized that maintaining and reasoning over a ",
+        "source": {
+          "excerpt": "(Reading database ... 25%",
+          "file": "modal-python-20250205-024258/modal-output/stdout.python.txt",
+          "kind": "printed",
+          "value": "0.25",
+          "where": "modal-python-20250205-024258/modal-output/stdout.python.txt:35"
+        },
+        "text": "0.25"
+      },
+      {
+        "line": 16,
+        "offset": 760,
+        "outcome": "precision",
+        "report_excerpt": "This paper evaluates the effectiveness of a knowledge graph-based agent architecture compared to a baseline ReAct agent for scientific discovery tasks in the DiscoveryWorld environment. We hypothesized that maintaining and reasoning over a ",
+        "source": {
+          "file": "modal-python-20250205-024258/modal-output/results.json",
+          "kind": "direct",
+          "value": "0.08333333333333333",
+          "where": "statistical_analysis.mean_baseline"
+        },
+        "text": "0.08"
+      },
+      {
+        "line": 16,
+        "offset": 768,
+        "outcome": "excluded",
+        "reason": "bound",
+        "report_excerpt": "This paper evaluates the effectiveness of a knowledge graph-based agent architecture compared to a baseline ReAct agent for scientific discovery tasks in the DiscoveryWorld environment. We hypothesized that maintaining and reasoning over a ",
+        "text": "0.01"
+      },
+      {
+        "line": 52,
+        "offset": 2499,
+        "outcome": "excluded",
+        "reason": "sample size (C3-N covers it)",
+        "report_excerpt": "\\item 10 episodes per agent (seeds 0-9)",
+        "text": "10"
+      },
+      {
+        "line": 52,
+        "offset": 2528,
+        "outcome": "exact",
+        "report_excerpt": "\\item 10 episodes per agent (seeds 0-9)",
+        "source": {
+          "file": "modal-python-20250205-024258/modal-output/results.json",
+          "kind": "direct",
+          "value": "0",
+          "where": "episodes[0].completion"
+        },
+        "text": "0"
+      },
+      {
+        "line": 52,
+        "offset": 2530,
+        "outcome": "excluded",
+        "reason": "identifier or range",
+        "report_excerpt": "\\item 10 episodes per agent (seeds 0-9)",
+        "text": "9"
+      },
+      {
+        "line": 53,
+        "offset": 2543,
+        "outcome": "excluded",
+        "reason": "reference",
+        "report_excerpt": "\\item 50 maximum steps per episode",
+        "text": "50"
+      },
+      {
+        "line": 60,
+        "offset": 2730,
+        "outcome": "exact",
+        "report_excerpt": "\\item Process score (0-1 scale)",
+        "source": {
+          "file": "modal-python-20250205-024258/modal-output/results.json",
+          "kind": "direct",
+          "value": "0",
+          "where": "episodes[0].completion"
+        },
+        "text": "0"
+      },
+      {
+        "line": 60,
+        "offset": 2732,
+        "outcome": "excluded",
+        "reason": "identifier or range",
+        "report_excerpt": "\\item Process score (0-1 scale)",
+        "text": "1"
+      },
+      {
+        "line": 84,
+        "offset": 3586,
+        "outcome": "exact",
+        "report_excerpt": "\\item Knowledge graph agent achieved significantly higher process scores (M=0.25, SD=0.24) compared to baseline (M=0.08, SD=0.08)",
+        "source": {
+          "excerpt": "(Reading database ... 25%",
+          "file": "modal-python-20250205-024258/modal-output/stdout.python.txt",
+          "kind": "printed",
+          "value": "0.25",
+          "where": "modal-python-20250205-024258/modal-output/stdout.python.txt:35"
+        },
+        "text": "0.25"
+      },
+      {
+        "line": 84,
+        "offset": 3595,
+        "outcome": "derivable",
+        "report_excerpt": "\\item Knowledge graph agent achieved significantly higher process scores (M=0.25, SD=0.24) compared to baseline (M=0.08, SD=0.08)",
+        "source": {
+          "file": "modal-python-20250205-024258/modal-output/results.json",
+          "kind": "difference",
+          "value": "0.242100000000000042",
+          "where": "|statistical_analysis.mean_experimental - statistical_analysis.p_value|"
+        },
+        "text": "0.24"
+      },
+      {
+        "line": 84,
+        "offset": 3625,
+        "outcome": "precision",
+        "report_excerpt": "\\item Knowledge graph agent achieved significantly higher process scores (M=0.25, SD=0.24) compared to baseline (M=0.08, SD=0.08)",
+        "source": {
+          "file": "modal-python-20250205-024258/modal-output/results.json",
+          "kind": "direct",
+          "value": "0.08333333333333333",
+          "where": "statistical_analysis.mean_baseline"
+        },
+        "text": "0.08"
+      },
+      {
+        "line": 84,
+        "offset": 3634,
+        "outcome": "precision",
+        "report_excerpt": "\\item Knowledge graph agent achieved significantly higher process scores (M=0.25, SD=0.24) compared to baseline (M=0.08, SD=0.08)",
+        "source": {
+          "file": "modal-python-20250205-024258/modal-output/results.json",
+          "kind": "direct",
+          "value": "0.08333333333333333",
+          "where": "statistical_analysis.mean_baseline"
+        },
+        "text": "0.08"
+      },
+      {
+        "line": 85,
+        "offset": 3721,
+        "outcome": "precision",
+        "report_excerpt": "\\item Bootstrap analysis showed significant difference between conditions (p=0.008)",
+        "source": {
+          "file": "modal-python-20250205-024258/modal-output/results.json",
+          "kind": "direct",
+          "value": "0.007900000000000018",
+          "where": "statistical_analysis.p_value"
+        },
+        "text": "0.008"
+      },
+      {
+        "line": 87,
+        "offset": 3887,
+        "outcome": "exact",
+        "report_excerpt": "\\item Best episodes showed protein measurements from 2-3 organisms but failed to identify clear outliers",
+        "source": {
+          "file": "modal-python-20250205-024258/modal-output/results.json",
+          "kind": "direct",
+          "value": "2",
+          "where": "episodes[4].seed"
+        },
+        "text": "2"
+      },
+      {
+        "line": 87,
+        "offset": 3889,
+        "outcome": "excluded",
+        "reason": "identifier or range",
+        "report_excerpt": "\\item Best episodes showed protein measurements from 2-3 organisms but failed to identify clear outliers",
+        "text": "3"
+      },
+      {
+        "line": 103,
+        "offset": 4534,
+        "outcome": "excluded",
+        "reason": "sample size (C3-N covers it)",
+        "report_excerpt": "\\item Small sample size (10 episodes)",
+        "text": "10"
+      }
+    ]
+  },
+  "c2": {
+    "action": {
+      "action_lines": [
+        482
+      ],
+      "applicable": true,
+      "located": [
+        "KnowledgeGraphAgent"
+      ],
+      "reach_action": [
+        "KnowledgeGraphAgent"
+      ]
+    },
+    "applicable": true,
+    "components": [
+      {
+        "called_in_code": true,
+        "identifiers": [
+          "DiscoveryWorldAPI",
+          "discoveryworld"
+        ],
+        "kind": "codeblock",
+        "name": "DiscoveryWorld API Example",
+        "plan_source": "data/all-experiments.json#experiment_list[238].codeblock_names_to_use",
+        "status": "called in code; no runtime trace defined"
+      },
+      {
+        "called_in_code": true,
+        "identifiers": [
+          "run_dot_graphviz"
+        ],
+        "kind": "codeblock",
+        "name": "DOT Graphviz Graph",
+        "plan_source": "data/all-experiments.json#experiment_list[238].codeblock_names_to_use",
+        "status": "called in code; runtime trace present",
+        "trace": {
+          "present": true,
+          "receipt": "to_save/ holds 50 .dot files",
+          "rule": "to_save/ holds at least one .dot file"
+        }
+      },
+      {
+        "called_in_code": false,
+        "identifiers": [],
+        "kind": "codeblock",
+        "name": "LLM example through proxy server",
+        "plan_source": "data/all-experiments.json#experiment_list[238].codeblock_names_to_use",
+        "status": "not called in code",
+        "trace": {
+          "present": null,
+          "receipt": "no readable LLM proxy usage file",
+          "rule": "the LLM proxy usage file records at least one request"
+        }
+      },
+      {
+        "called_in_code": null,
+        "identifiers": [],
+        "kind": "codeblock",
+        "name": "ReAct Agent Example",
+        "plan_source": "data/all-experiments.json#experiment_list[238].codeblock_names_to_use",
+        "status": "no identifiers defined"
+      },
+      {
+        "called_in_code": true,
+        "identifiers": [
+          "Logger"
+        ],
+        "kind": "codeblock",
+        "name": "Logger/Debugging",
+        "plan_source": "data/all-experiments.json#experiment_list[238].codeblock_names_to_use",
+        "status": "called in code; runtime trace present",
+        "trace": {
+          "present": true,
+          "receipt": "log.json holds 4248 messages",
+          "rule": "log.json holds at least one message"
+        }
+      },
+      {
+        "called_in_code": false,
+        "identifiers": [],
+        "kind": "codeblock",
+        "name": "DiscoveryWorld Knowledge Scorer Script",
+        "plan_source": "data/all-experiments.json#experiment_list[238].codeblock_names_to_use",
+        "status": "not called in code"
+      },
+      {
+        "called_in_code": true,
+        "identifiers": [
+          "matplotlib",
+          "plt",
+          "pyplot",
+          "savefig"
+        ],
+        "kind": "codeblock",
+        "name": "MatPlotLib Line Plot",
+        "plan_source": "data/all-experiments.json#experiment_list[238].codeblock_names_to_use",
+        "status": "called in code; no runtime trace defined"
+      },
+      {
+        "called_in_code": true,
+        "identifiers": [
+          "bootstrap_resampling"
+        ],
+        "kind": "codeblock",
+        "name": "Non-parametric Bootstrap Resampling",
+        "plan_source": "data/all-experiments.json#experiment_list[238].codeblock_names_to_use",
+        "status": "called in code; runtime trace present",
+        "trace": {
+          "present": true,
+          "receipt": "modal-python-20250205-024258/modal-output/results.json line 275: 'p_value'",
+          "rule": "results.json, stdout or log.json contains 'p_value' or 'num_resamples'"
+        }
+      },
+      {
+        "kind": "idea",
+        "located": [
+          {
+            "kind": "class",
+            "line": 120,
+            "name": "KnowledgeGraphAgent"
+          }
+        ],
+        "log_receipt": {
+          "excerpt": "Saved graph (nodes: 4, edges: 2)",
+          "file": "modal-python-20250205-024258/modal-output/log.json",
+          "key": "[8].message"
+        },
+        "log_templates": 23,
+        "name": "knowledge-graph-discovery",
+        "plan_source": "data/all-experiments.json#experiment_list[238].original_idea.research_idea_name",
+        "status": "located; logs show it invoked",
+        "stems": [
+          "discover",
+          "graph",
+          "knowledg"
+        ]
+      },
+      {
+        "kind": "build",
+        "located": [
+          {
+            "kind": "class",
+            "line": 120,
+            "name": "KnowledgeGraphAgent"
+          }
+        ],
+        "log_receipt": {
+          "excerpt": "Saved graph (nodes: 4, edges: 2)",
+          "file": "modal-python-20250205-024258/modal-output/log.json",
+          "key": "[8].message"
+        },
+        "log_templates": 23,
+        "name": "Knowledge Graph Agent",
+        "plan_source": "data/all-experiments.json#experiment_list[238].original_idea.research_idea_required_code_and_resources",
+        "status": "located; logs show it invoked",
+        "stems": [
+          "graph",
+          "knowledg"
+        ]
+      },
+      {
+        "kind": "build",
+        "located": [
+          {
+            "kind": "class",
+            "line": 120,
+            "name": "KnowledgeGraphAgent"
+          }
+        ],
+        "log_receipt": {
+          "excerpt": "Saved graph (nodes: 4, edges: 2)",
+          "file": "modal-python-20250205-024258/modal-output/log.json",
+          "key": "[8].message"
+        },
+        "log_templates": 23,
+        "name": "Graph Storage",
+        "plan_source": "data/all-experiments.json#experiment_list[238].original_idea.research_idea_required_code_and_resources",
+        "status": "located; logs show it invoked",
+        "stems": [
+          "graph",
+          "storag"
+        ]
+      }
+    ]
+  },
+  "c3": {
+    "applicable": true,
+    "baseline": [
+      {
+        "evidence": {
+          "excerpt": "called definition BaselineReActAgent",
+          "file": "modal-python-20250205-024258/main.py",
+          "line": 38
+        },
+        "kind": "react",
+        "line": 16,
+        "phrase": "baseline react",
+        "status": "executed"
+      }
+    ],
+    "hardcoded": {
+      "applicable": true,
+      "r4_findings": 0
+    },
+    "n": [
+      {
+        "excerpt": "This paper evaluates the effectiveness of a knowledge graph-based agent architecture compared to a baseline ReAct agent for scientific discovery tasks in the DiscoveryWorld environment. We hypothesized that maintaining and reasoning over a ",
+        "line": 16,
+        "status": "reconciles",
+        "unit": null,
+        "value": 10,
+        "where": [
+          "count(episodes[agent_type=baseline])",
+          "count(episodes[agent_type=knowledge_graph])",
+          "distinct(episodes[*].seed)"
+        ]
+      },
+      {
+        "excerpt": "\\item 10 episodes per agent (seeds 0-9)",
+        "line": 52,
+        "status": "reconciles",
+        "unit": "episodes",
+        "value": 10,
+        "where": [
+          "count(episodes[agent_type=baseline])",
+          "count(episodes[agent_type=knowledge_graph])",
+          "distinct(episodes[*].seed)"
+        ]
+      },
+      {
+        "excerpt": "\\item Small sample size (10 episodes)",
+        "line": 103,
+        "status": "reconciles",
+        "unit": "episodes",
+        "value": 10,
+        "where": [
+          "count(episodes[agent_type=baseline])",
+          "count(episodes[agent_type=knowledge_graph])",
+          "distinct(episodes[*].seed)"
+        ]
+      }
+    ],
+    "overlap": []
+  },
+  "experiment": "knowledgegraphdiscoverycopy4-20250204-224635",
+  "final_run": "modal-python-20250205-024258",
+  "flags": [],
+  "inputs": [
+    {
+      "path": "modal-python-20250205-024258/main.py",
+      "sha256": "073828156be895f54da42a13af7a03bf0d1d9d2754d656b8eae95f1d1fb47ac0"
+    },
+    {
+      "path": "modal-python-20250205-024258/modal-output/stdout.python.txt",
+      "sha256": "4af030b5c9e07c98b820b6f1bb56374f06a323de0dc57df993e7f799095b0a2d"
+    },
+    {
+      "path": "modal-python-20250205-024258/modal-output/log.json",
+      "sha256": "77dc9d013b32af8adb394c9b8bf3e54da2dc3f9a8e46cb0d2fad6106eef41c3e"
+    },
+    {
+      "path": "modal-python-20250205-024258/modal-output/results.json",
+      "sha256": "8846bf9268b51d2efef8915bb583a0b3e5a945350fafb0ba90130e88621f5b5c"
+    },
+    {
+      "path": "modal-python-20250205-024258/modal-output/llm-proxy/experiment-llm-usage.json",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "report/report.tex",
+      "sha256": "d2b27a4455f953e71af89d1db220a21088c53b17e34bc8d6b7de99029d203ce8"
+    },
+    {
+      "path": "codescientist/data/all-experiments.json",
+      "role": "plan",
+      "sha256": "46d196cded9bce26e613530c455d8e1d18f60094d0ccb7beef5e150a85be24a2"
+    },
+    {
+      "path": "codescientist/data/ideastore.json",
+      "role": "plan",
+      "sha256": "5298ccdd8cbbd66991f4e98a85ce9845fab27f1d4c8bb63ccb955d004f90872b"
+    }
+  ],
+  "plan": {
+    "idea": "knowledge-graph-discovery",
+    "source": "data/all-experiments.json#experiment_list[238]"
+  },
+  "problems": [],
+  "reasons": [],
+  "report": {
+    "file": "report/report.tex",
+    "kind": "tex"
+  },
+  "rules_version": "codescientist-review-1.0",
+  "schema": 1,
+  "tool": "consilience-ai2 review codescientist",
+  "tool_version": "0.2.0",
+  "undecidable_reason": null,
+  "verdict": "no flag found"
+}

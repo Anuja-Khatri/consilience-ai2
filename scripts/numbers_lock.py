@@ -15,8 +15,8 @@ Pattern from lab-gate (eval/numbers_lock.py), adapted to per-component results f
 
 What is scanned: README.md, CHANGELOG.md, docs/**/*.md (not the rendered table, which
 is byte-checked instead), analyses/**/*.md and plugins/**/*.md. Not scanned: prereg/
-(written before any result exists) and examples/ (synthetic fixtures with planted
-numbers).
+(written before any result exists), examples/ (synthetic fixtures with planted
+numbers) and docs/codescientist-reviewer/receipts/ (quotes of third-party reports).
 
 What is result-like: decimals (``0.42``) and percentages (``42%``, ``7.9%``), as in
 lab-gate.
@@ -54,6 +54,9 @@ RESULTS = REPO / "results"
 REGISTRY = RESULTS / REGISTRY_NAME
 LOCK = RESULTS / LOCK_NAME
 TABLE = REPO / "docs" / "tables" / "results.md"
+# Receipts quote short excerpts of third-party reports (their numbers are not ours), like
+# examples/; they are not scanned.
+RECEIPTS = REPO / "docs" / "codescientist-reviewer" / "receipts"
 ALLOW_DIR = REPO / "scripts" / "numbers_allowlist"
 SCAN_FILES = ["README.md", "CHANGELOG.md"]
 SCAN_GLOBS = ["docs/**/*.md", "analyses/**/*.md", "plugins/**/*.md"]
@@ -162,7 +165,7 @@ def scanned_files() -> list[Path]:
         files += sorted(REPO.glob(g))
     seen, out = set(), []
     for f in files:
-        if f.is_file() and f != TABLE and f not in seen:
+        if f.is_file() and f != TABLE and f not in seen and not f.is_relative_to(RECEIPTS):
             seen.add(f)
             out.append(f)
     return out

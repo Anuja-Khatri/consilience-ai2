@@ -1,0 +1,444 @@
+{
+  "c1": {
+    "applicable": true,
+    "counts": {
+      "derivable": 2,
+      "exact": 3,
+      "excluded": 5,
+      "not found": 1,
+      "precision": 6
+    },
+    "numbers": [
+      {
+        "line": 16,
+        "offset": 732,
+        "outcome": "exact",
+        "report_excerpt": "This paper investigates whether a two-stage approach to generating text-based games using large language models (LLMs) produces more complete and robust implementations compared to single-stage generation. We conducted a controlled experime",
+        "source": {
+          "file": "modal-python-20250210-094442/modal-output/results.json",
+          "kind": "direct",
+          "value": "1.0",
+          "where": "summary_stats.single_stage.success_rate"
+        },
+        "text": "100\\%"
+      },
+      {
+        "line": 16,
+        "offset": 839,
+        "outcome": "precision",
+        "report_excerpt": "This paper investigates whether a two-stage approach to generating text-based games using large language models (LLMs) produces more complete and robust implementations compared to single-stage generation. We conducted a controlled experime",
+        "source": {
+          "file": "modal-python-20250210-094442/modal-output/results.json",
+          "kind": "direct",
+          "value": "0.9666666666666667",
+          "where": "summary_stats.two_stage.mechanics_complete_rate"
+        },
+        "text": "96.7\\%"
+      },
+      {
+        "line": 16,
+        "offset": 849,
+        "outcome": "precision",
+        "report_excerpt": "This paper investigates whether a two-stage approach to generating text-based games using large language models (LLMs) produces more complete and robust implementations compared to single-stage generation. We conducted a controlled experime",
+        "source": {
+          "file": "modal-python-20250210-094442/modal-output/results.json",
+          "kind": "direct",
+          "value": "0.6666666666666666",
+          "where": "summary_stats.single_stage.mechanics_complete_rate"
+        },
+        "text": "66.7\\%"
+      },
+      {
+        "line": 32,
+        "offset": 1895,
+        "outcome": "excluded",
+        "reason": "ambiguous",
+        "report_excerpt": "\\item 3x3 grid world with player starting at (1,1)",
+        "text": "1,1"
+      },
+      {
+        "line": 33,
+        "offset": 1906,
+        "outcome": "excluded",
+        "reason": "reference",
+        "report_excerpt": "\\item 2-3 randomly placed items",
+        "text": "2"
+      },
+      {
+        "line": 33,
+        "offset": 1908,
+        "outcome": "excluded",
+        "reason": "identifier or range",
+        "report_excerpt": "\\item 2-3 randomly placed items",
+        "text": "3"
+      },
+      {
+        "line": 36,
+        "offset": 2031,
+        "outcome": "exact",
+        "report_excerpt": "\\item Scoring (+1 per collected item)",
+        "source": {
+          "file": "modal-python-20250210-094442/modal-output/results.json",
+          "kind": "direct",
+          "value": "1.0",
+          "where": "summary_stats.single_stage.success_rate"
+        },
+        "text": "+1"
+      },
+      {
+        "line": 40,
+        "offset": 2184,
+        "outcome": "excluded",
+        "reason": "sample size (C3-N covers it)",
+        "report_excerpt": "We used the [model name] model for all generations. The experiment included 20 games with 3 generations per game per method (120 total generations). For each generation, we measured:",
+        "text": "20"
+      },
+      {
+        "line": 40,
+        "offset": 2198,
+        "outcome": "excluded",
+        "reason": "setup constant (equals a code literal; C3 covers setup)",
+        "report_excerpt": "We used the [model name] model for all generations. The experiment included 20 games with 3 generations per game per method (120 total generations). For each generation, we measured:",
+        "text": "3"
+      },
+      {
+        "line": 40,
+        "offset": 2233,
+        "outcome": "derivable",
+        "report_excerpt": "We used the [model name] model for all generations. The experiment included 20 games with 3 generations per game per method (120 total generations). For each generation, we measured:",
+        "source": {
+          "file": "modal-python-20250210-094442/modal-output/results.json",
+          "kind": "count",
+          "value": "120",
+          "where": "count(raw_results[*].execution_success)"
+        },
+        "text": "120"
+      },
+      {
+        "line": 50,
+        "offset": 2456,
+        "outcome": "exact",
+        "report_excerpt": "Both approaches achieved 100\\% execution success, with no syntax errors across all generations. However, significant differences emerged in mechanics completeness and generation time.",
+        "source": {
+          "file": "modal-python-20250210-094442/modal-output/results.json",
+          "kind": "direct",
+          "value": "1.0",
+          "where": "summary_stats.single_stage.success_rate"
+        },
+        "text": "100\\%"
+      },
+      {
+        "line": 59,
+        "offset": 2840,
+        "outcome": "precision",
+        "report_excerpt": "The two-stage approach achieved a 96.7\\% mechanics completion rate compared to 66.7\\% for single-stage generation. This difference was primarily due to the single-stage approach often failing to implement proper win conditions despite succe",
+        "source": {
+          "file": "modal-python-20250210-094442/modal-output/results.json",
+          "kind": "direct",
+          "value": "0.9666666666666667",
+          "where": "summary_stats.two_stage.mechanics_complete_rate"
+        },
+        "text": "96.7\\%"
+      },
+      {
+        "line": 59,
+        "offset": 2885,
+        "outcome": "precision",
+        "report_excerpt": "The two-stage approach achieved a 96.7\\% mechanics completion rate compared to 66.7\\% for single-stage generation. This difference was primarily due to the single-stage approach often failing to implement proper win conditions despite succe",
+        "source": {
+          "file": "modal-python-20250210-094442/modal-output/results.json",
+          "kind": "direct",
+          "value": "0.6666666666666666",
+          "where": "summary_stats.single_stage.mechanics_complete_rate"
+        },
+        "text": "66.7\\%"
+      },
+      {
+        "line": 68,
+        "offset": 3327,
+        "outcome": "precision",
+        "report_excerpt": "However, the two-stage approach required significantly more time, averaging 29.8 seconds per generation compared to 16.9 seconds for single-stage generation - a 76\\% increase in generation time.",
+        "source": {
+          "file": "modal-python-20250210-094442/modal-output/results.json",
+          "kind": "direct",
+          "value": "29.840847969055176",
+          "where": "raw_results[3].generation_time_sec"
+        },
+        "text": "29.8"
+      },
+      {
+        "line": 68,
+        "offset": 3367,
+        "outcome": "precision",
+        "report_excerpt": "However, the two-stage approach required significantly more time, averaging 29.8 seconds per generation compared to 16.9 seconds for single-stage generation - a 76\\% increase in generation time.",
+        "source": {
+          "file": "modal-python-20250210-094442/modal-output/results.json",
+          "kind": "direct",
+          "value": "16.860011100769043",
+          "where": "raw_results[52].generation_time_sec"
+        },
+        "text": "16.9"
+      },
+      {
+        "line": 68,
+        "offset": 3412,
+        "outcome": "not found",
+        "r3": {
+          "class": "derived value with no declared recomputation",
+          "value": "0.7647311169825914",
+          "via": "(summary_stats.two_stage.avg_generation_time - summary_stats.single_stage.avg_generation_time) / summary_stats.single_stage.avg_generation_time"
+        },
+        "report_excerpt": "However, the two-stage approach required significantly more time, averaging 29.8 seconds per generation compared to 16.9 seconds for single-stage generation - a 76\\% increase in generation time.",
+        "text": "76\\%"
+      },
+      {
+        "line": 84,
+        "offset": 4484,
+        "outcome": "derivable",
+        "report_excerpt": "\\item The sample size, while substantial (120 total generations), may not capture all possible generation patterns",
+        "source": {
+          "file": "modal-python-20250210-094442/modal-output/results.json",
+          "kind": "count",
+          "value": "120",
+          "where": "count(raw_results[*].execution_success)"
+        },
+        "text": "120"
+      }
+    ]
+  },
+  "c2": {
+    "action": {
+      "applicable": false,
+      "reason": "no action passed to an environment step call"
+    },
+    "applicable": true,
+    "components": [
+      {
+        "called_in_code": true,
+        "identifiers": [
+          "llm_response"
+        ],
+        "kind": "codeblock",
+        "name": "LLM example through proxy server",
+        "plan_source": "data/all-experiments.json#experiment_list[273].codeblock_names_to_use",
+        "status": "called in code; runtime trace present",
+        "trace": {
+          "present": true,
+          "receipt": "modal-python-20250210-094442/modal-output/llm-proxy/experiment-llm-usage.json: number_of_requests total 180",
+          "rule": "the LLM proxy usage file records at least one request"
+        }
+      },
+      {
+        "called_in_code": true,
+        "identifiers": [
+          "Logger"
+        ],
+        "kind": "codeblock",
+        "name": "Logger/Debugging",
+        "plan_source": "data/all-experiments.json#experiment_list[273].codeblock_names_to_use",
+        "status": "called in code; runtime trace present",
+        "trace": {
+          "present": true,
+          "receipt": "log.json holds 384 messages",
+          "rule": "log.json holds at least one message"
+        }
+      },
+      {
+        "called_in_code": true,
+        "identifiers": [
+          "matplotlib",
+          "plt",
+          "pyplot",
+          "savefig"
+        ],
+        "kind": "codeblock",
+        "name": "MatPlotLib Line Plot",
+        "plan_source": "data/all-experiments.json#experiment_list[273].codeblock_names_to_use",
+        "status": "called in code; no runtime trace defined"
+      },
+      {
+        "kind": "idea",
+        "located": [
+          {
+            "kind": "function",
+            "line": 136,
+            "name": "generate_single_stage_game"
+          },
+          {
+            "kind": "function",
+            "line": 162,
+            "name": "generate_two_stage_game"
+          }
+        ],
+        "log_receipt": {
+          "excerpt": "Generating single-stage game...",
+          "file": "modal-python-20250210-094442/modal-output/log.json",
+          "key": "[3].message"
+        },
+        "log_templates": 8,
+        "name": "two-stage-game-generation",
+        "plan_source": "data/all-experiments.json#experiment_list[273].original_idea.research_idea_name",
+        "status": "located; logs show it invoked",
+        "stems": [
+          "gener",
+          "stag",
+          "two"
+        ]
+      },
+      {
+        "kind": "build",
+        "located": [],
+        "name": "Simple game template",
+        "plan_source": "data/all-experiments.json#experiment_list[273].original_idea.research_idea_required_code_and_resources",
+        "status": "not located (no top-level definition shares a name stem)",
+        "stems": [
+          "templat"
+        ]
+      },
+      {
+        "kind": "build",
+        "located": [],
+        "name": "Game executor",
+        "plan_source": "data/all-experiments.json#experiment_list[273].original_idea.research_idea_required_code_and_resources",
+        "status": "not located (no top-level definition shares a name stem)",
+        "stems": [
+          "executor"
+        ]
+      },
+      {
+        "kind": "build",
+        "located": [],
+        "name": "Mechanics checker",
+        "plan_source": "data/all-experiments.json#experiment_list[273].original_idea.research_idea_required_code_and_resources",
+        "status": "not located (no top-level definition shares a name stem)",
+        "stems": [
+          "check",
+          "mechanic"
+        ]
+      }
+    ]
+  },
+  "c3": {
+    "applicable": true,
+    "baseline": [],
+    "hardcoded": {
+      "applicable": true,
+      "r4_findings": 0
+    },
+    "n": [
+      {
+        "excerpt": "We used the [model name] model for all generations. The experiment included 20 games with 3 generations per game per method (120 total generations). For each generation, we measured:",
+        "line": 40,
+        "status": "does not reconcile",
+        "unit": "games",
+        "value": 20
+      }
+    ],
+    "overlap": []
+  },
+  "experiment": "twostagegamegenerationcopy4followon1-20250210-093345",
+  "final_run": "modal-python-20250210-094442",
+  "flags": [
+    {
+      "evidence": [
+        {
+          "excerpt": "searched: every numeric leaf, 38 declared recomputations, 168 printed numbers",
+          "file": "modal-python-20250210-094442/modal-output/results.json",
+          "key": null
+        }
+      ],
+      "message": "report states 76\\%; no results value, printed number or declared recomputation agrees with it",
+      "report": {
+        "excerpt": "However, the two-stage approach required significantly more time, averaging 29.8 seconds per generation compared to 16.9 seconds for single-stage generation - a 76\\% increase in generation time.",
+        "file": "report/report.tex",
+        "line": 68
+      },
+      "rule": "C1-NOTFOUND",
+      "rule_text": "A number stated in the report (population defined in C1 below) agrees with no value in the run's results files: not as written, not at the precision the report states, and not by a declared recomputation (mean, count, percentage, difference).",
+      "rule_version": "codescientist-review-1.0"
+    },
+    {
+      "evidence": [
+        {
+          "excerpt": "distinct(raw_results[*].generation_method) = 2",
+          "file": "modal-python-20250210-094442/modal-output/results.json",
+          "key": "distinct(raw_results[*].generation_method)"
+        },
+        {
+          "excerpt": "count(raw_results[generation_method=single-stage]) = 60",
+          "file": "modal-python-20250210-094442/modal-output/results.json",
+          "key": "count(raw_results[generation_method=single-stage])"
+        },
+        {
+          "excerpt": "len(raw_results) = 120",
+          "file": "modal-python-20250210-094442/modal-output/results.json",
+          "key": "len(raw_results)"
+        }
+      ],
+      "message": "report states '20 games'; results.json holds no count of 20 (nearest counts: 2, 60, 120)",
+      "report": {
+        "excerpt": "We used the [model name] model for all generations. The experiment included 20 games with 3 generations per game per method (120 total generations). For each generation, we measured:",
+        "file": "report/report.tex",
+        "line": 40
+      },
+      "rule": "C3-N",
+      "rule_text": "A sample size the report states (n = k, or k followed by a sample unit) equals no row or episode count actually present in results.json: no list length, no per-group count, no sum of sibling list lengths, and no count key outside the configuration.",
+      "rule_version": "codescientist-review-1.0"
+    }
+  ],
+  "inputs": [
+    {
+      "path": "modal-python-20250210-094442/main.py",
+      "sha256": "cc029d54aeb143b9f929719692517f5637025b2dcc16f0a958751f187b1c5ad1"
+    },
+    {
+      "path": "modal-python-20250210-094442/modal-output/stdout.python.txt",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "modal-python-20250210-094442/modal-output/log.json",
+      "sha256": "558763665288440b48a61355dda6690b689f85ad28dea5b4e27e3638117c84a0"
+    },
+    {
+      "path": "modal-python-20250210-094442/modal-output/results.json",
+      "sha256": "e65e1d6e10987c8824e23f67af38b23eefa01d3f618002709df681f4f7b82c5f"
+    },
+    {
+      "path": "modal-python-20250210-094442/modal-output/llm-proxy/experiment-llm-usage.json",
+      "sha256": "c7de58699f1d1d680b6d05dc8b847fc71580f06d62a8bc5198d6c81156d29f10"
+    },
+    {
+      "path": "report/report.tex",
+      "sha256": "462b536411276942c03eebeccb0e0673feb4041eee7d43c648b7deca6a2e3d0b"
+    },
+    {
+      "path": "codescientist/data/all-experiments.json",
+      "role": "plan",
+      "sha256": "46d196cded9bce26e613530c455d8e1d18f60094d0ccb7beef5e150a85be24a2"
+    },
+    {
+      "path": "codescientist/data/ideastore.json",
+      "role": "plan",
+      "sha256": "5298ccdd8cbbd66991f4e98a85ce9845fab27f1d4c8bb63ccb955d004f90872b"
+    }
+  ],
+  "plan": {
+    "idea": "two-stage-game-generation",
+    "source": "data/all-experiments.json#experiment_list[273]"
+  },
+  "problems": [],
+  "reasons": [
+    "C1-NOTFOUND",
+    "C3-N"
+  ],
+  "report": {
+    "file": "report/report.tex",
+    "kind": "tex"
+  },
+  "rules_version": "codescientist-review-1.0",
+  "schema": 1,
+  "tool": "consilience-ai2 review codescientist",
+  "tool_version": "0.2.0",
+  "undecidable_reason": null,
+  "verdict": "flag"
+}

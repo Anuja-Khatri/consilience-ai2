@@ -1,0 +1,468 @@
+{
+  "c1": {
+    "applicable": true,
+    "counts": {
+      "exact": 5,
+      "excluded": 8,
+      "precision": 5
+    },
+    "numbers": [
+      {
+        "line": 16,
+        "offset": 655,
+        "outcome": "excluded",
+        "reason": "sample size (C3-N covers it)",
+        "report_excerpt": "This paper evaluates whether augmenting a ReAct agent with ConceptNet knowledge retrieval improves performance on TextWorldExpress common sense tasks. We compare three agents: a random baseline, a standard ReAct agent, and a knowledge-augme",
+        "text": "20"
+      },
+      {
+        "line": 16,
+        "offset": 754,
+        "outcome": "excluded",
+        "reason": "bound",
+        "report_excerpt": "This paper evaluates whether augmenting a ReAct agent with ConceptNet knowledge retrieval improves performance on TextWorldExpress common sense tasks. We compare three agents: a random baseline, a standard ReAct agent, and a knowledge-augme",
+        "text": "0.001"
+      },
+      {
+        "line": 16,
+        "offset": 862,
+        "outcome": "precision",
+        "report_excerpt": "This paper evaluates whether augmenting a ReAct agent with ConceptNet knowledge retrieval improves performance on TextWorldExpress common sense tasks. We compare three agents: a random baseline, a standard ReAct agent, and a knowledge-augme",
+        "source": {
+          "file": "modal-python-20250204-175710/modal-output/results.json",
+          "kind": "direct",
+          "value": "0.5321",
+          "where": "bootstrap_analysis.knowledge_vs_react.p_value"
+        },
+        "text": "0.53"
+      },
+      {
+        "line": 36,
+        "offset": 2260,
+        "outcome": "excluded",
+        "reason": "reference",
+        "report_excerpt": "\\item 3 TextWorldExpress common sense tasks",
+        "text": "3"
+      },
+      {
+        "line": 37,
+        "offset": 2308,
+        "outcome": "excluded",
+        "reason": "sample size (C3-N covers it)",
+        "report_excerpt": "\\item 20 episodes per task per agent",
+        "text": "20"
+      },
+      {
+        "line": 38,
+        "offset": 2357,
+        "outcome": "exact",
+        "report_excerpt": "\\item Maximum 50 steps per episode",
+        "source": {
+          "file": "modal-python-20250204-175710/modal-output/results.json",
+          "kind": "direct",
+          "value": "50",
+          "where": "full_results.Random[0].steps"
+        },
+        "text": "50"
+      },
+      {
+        "line": 39,
+        "offset": 2407,
+        "outcome": "exact",
+        "report_excerpt": "\\item Training set seeds 1-20",
+        "source": {
+          "file": "modal-python-20250204-175710/modal-output/results.json",
+          "kind": "direct",
+          "value": "1",
+          "where": "full_results.Random[0].seed"
+        },
+        "text": "1"
+      },
+      {
+        "line": 39,
+        "offset": 2409,
+        "outcome": "excluded",
+        "reason": "identifier or range",
+        "report_excerpt": "\\item Training set seeds 1-20",
+        "text": "20"
+      },
+      {
+        "line": 43,
+        "offset": 2484,
+        "outcome": "exact",
+        "report_excerpt": "Primary metric: Average task score (0-1 scale)",
+        "source": {
+          "file": "modal-python-20250204-175710/modal-output/results.json",
+          "kind": "direct",
+          "value": "0.0",
+          "where": "full_results.Random[0].scores[0]"
+        },
+        "text": "0"
+      },
+      {
+        "line": 43,
+        "offset": 2486,
+        "outcome": "excluded",
+        "reason": "identifier or range",
+        "report_excerpt": "Primary metric: Average task score (0-1 scale)",
+        "text": "1"
+      },
+      {
+        "line": 47,
+        "offset": 2611,
+        "outcome": "exact",
+        "report_excerpt": "We used bootstrap resampling (10,000 samples) to compare:",
+        "source": {
+          "file": "modal-python-20250204-175710/modal-output/results.json",
+          "kind": "direct",
+          "value": "10000",
+          "where": "bootstrap_analysis.react_vs_random.num_resamples"
+        },
+        "text": "10,000"
+      },
+      {
+        "line": 58,
+        "offset": 2891,
+        "outcome": "precision",
+        "report_excerpt": "\\item Random baseline: 0.213",
+        "source": {
+          "file": "modal-python-20250204-175710/modal-output/results.json",
+          "kind": "direct",
+          "value": "0.2125",
+          "where": "average_scores.Random"
+        },
+        "text": "0.213"
+      },
+      {
+        "line": 59,
+        "offset": 2923,
+        "outcome": "precision",
+        "report_excerpt": "\\item Standard ReAct: 0.563",
+        "source": {
+          "file": "modal-python-20250204-175710/modal-output/results.json",
+          "kind": "direct",
+          "value": "0.5625",
+          "where": "average_scores.ReAct"
+        },
+        "text": "0.563"
+      },
+      {
+        "line": 60,
+        "offset": 2966,
+        "outcome": "precision",
+        "report_excerpt": "\\item Knowledge-augmented ReAct: 0.563",
+        "source": {
+          "file": "modal-python-20250204-175710/modal-output/results.json",
+          "kind": "direct",
+          "value": "0.5625",
+          "where": "average_scores.ReAct"
+        },
+        "text": "0.563"
+      },
+      {
+        "line": 72,
+        "offset": 3291,
+        "outcome": "excluded",
+        "reason": "bound",
+        "report_excerpt": "\\item Both ReAct variants significantly outperformed random baseline (p < 0.001)",
+        "text": "0.001"
+      },
+      {
+        "line": 73,
+        "offset": 3382,
+        "outcome": "precision",
+        "report_excerpt": "\\item No significant difference between Knowledge-ReAct and standard ReAct (p = 0.532)",
+        "source": {
+          "file": "modal-python-20250204-175710/modal-output/results.json",
+          "kind": "direct",
+          "value": "0.5321",
+          "where": "bootstrap_analysis.knowledge_vs_react.p_value"
+        },
+        "text": "0.532"
+      },
+      {
+        "line": 90,
+        "offset": 4157,
+        "outcome": "excluded",
+        "reason": "sample size (C3-N covers it)",
+        "report_excerpt": "\\item Small sample size (20 episodes per agent)",
+        "text": "20"
+      },
+      {
+        "line": 104,
+        "offset": 4807,
+        "outcome": "exact",
+        "report_excerpt": "\\item Limited to 3 tasks rather than full task set",
+        "source": {
+          "file": "modal-python-20250204-175710/modal-output/results.json",
+          "kind": "direct",
+          "value": "3",
+          "where": "full_results.Random[2].seed"
+        },
+        "text": "3"
+      }
+    ]
+  },
+  "c2": {
+    "action": {
+      "applicable": false,
+      "reason": "code uses eval/exec/globals/setattr/dynamic getattr"
+    },
+    "applicable": true,
+    "components": [
+      {
+        "called_in_code": true,
+        "identifiers": [
+          "TextWorldExpressEnv",
+          "textworld_express"
+        ],
+        "kind": "codeblock",
+        "name": "TextWorldExpress API Example",
+        "plan_source": "data/all-experiments.json#experiment_list[18].codeblock_names_to_use",
+        "status": "called in code; no runtime trace defined"
+      },
+      {
+        "called_in_code": null,
+        "identifiers": [],
+        "kind": "codeblock",
+        "name": "ReAct Agent Example",
+        "plan_source": "data/all-experiments.json#experiment_list[18].codeblock_names_to_use",
+        "status": "no identifiers defined"
+      },
+      {
+        "called_in_code": true,
+        "identifiers": [
+          "llm_response"
+        ],
+        "kind": "codeblock",
+        "name": "LLM example through proxy server",
+        "plan_source": "data/all-experiments.json#experiment_list[18].codeblock_names_to_use",
+        "status": "called in code; runtime trace present",
+        "trace": {
+          "present": true,
+          "receipt": "modal-python-20250204-175710/modal-output/llm-proxy/experiment-llm-usage.json: number_of_requests total 1749",
+          "rule": "the LLM proxy usage file records at least one request"
+        }
+      },
+      {
+        "called_in_code": true,
+        "identifiers": [
+          "ConceptNet"
+        ],
+        "kind": "codeblock",
+        "name": "ConceptNet Knowledge Base",
+        "plan_source": "data/all-experiments.json#experiment_list[18].codeblock_names_to_use",
+        "status": "called in code; no runtime trace defined"
+      },
+      {
+        "called_in_code": true,
+        "identifiers": [
+          "matplotlib",
+          "plt",
+          "pyplot",
+          "savefig"
+        ],
+        "kind": "codeblock",
+        "name": "MatPlotLib Line Plot",
+        "plan_source": "data/all-experiments.json#experiment_list[18].codeblock_names_to_use",
+        "status": "called in code; no runtime trace defined"
+      },
+      {
+        "called_in_code": true,
+        "identifiers": [
+          "bootstrap_resampling"
+        ],
+        "kind": "codeblock",
+        "name": "Non-parametric Bootstrap Resampling",
+        "plan_source": "data/all-experiments.json#experiment_list[18].codeblock_names_to_use",
+        "status": "called in code; runtime trace present",
+        "trace": {
+          "present": true,
+          "receipt": "modal-python-20250204-175710/modal-output/results.json line 17017: 'p_value'",
+          "rule": "results.json, stdout or log.json contains 'p_value' or 'num_resamples'"
+        }
+      },
+      {
+        "called_in_code": true,
+        "identifiers": [
+          "Logger"
+        ],
+        "kind": "codeblock",
+        "name": "Logger/Debugging",
+        "plan_source": "data/all-experiments.json#experiment_list[18].codeblock_names_to_use",
+        "status": "called in code; runtime trace present",
+        "trace": {
+          "present": true,
+          "receipt": "log.json holds 14022 messages",
+          "rule": "log.json holds at least one message"
+        }
+      },
+      {
+        "kind": "idea",
+        "located": [
+          {
+            "kind": "class",
+            "line": 210,
+            "name": "KnowledgeReActAgent"
+          }
+        ],
+        "log_receipt": {
+          "excerpt": "Getting knowledge for observation: You are in the bedroom. In one part of the room you see a dressing table, that has nothing on it. There is also a desk chair, that has nothing on it. You also see a desk, that has nothing on it. In another",
+          "file": "modal-python-20250204-175710/modal-output/log.json",
+          "key": "[427].message"
+        },
+        "log_templates": 16,
+        "name": "react-knowledge-retrieval",
+        "plan_source": "data/all-experiments.json#experiment_list[18].original_idea.research_idea_name",
+        "status": "located; logs show it invoked",
+        "stems": [
+          "knowledg",
+          "react",
+          "retrieval"
+        ]
+      },
+      {
+        "kind": "build",
+        "located": [
+          {
+            "kind": "class",
+            "line": 151,
+            "name": "ReActAgent"
+          },
+          {
+            "kind": "class",
+            "line": 210,
+            "name": "KnowledgeReActAgent"
+          }
+        ],
+        "log_receipt": {
+          "excerpt": "ReAct agent sending prompt to LLM",
+          "file": "modal-python-20250204-175710/modal-output/log.json",
+          "key": "[182].message"
+        },
+        "log_templates": 26,
+        "name": "Knowledge-ReAct",
+        "plan_source": "data/all-experiments.json#experiment_list[18].original_idea.research_idea_required_code_and_resources",
+        "status": "located; logs show it invoked",
+        "stems": [
+          "act",
+          "knowledg"
+        ]
+      }
+    ]
+  },
+  "c3": {
+    "applicable": true,
+    "baseline": [
+      {
+        "evidence": {
+          "excerpt": "the random module feeds the action passed to the environment",
+          "file": "modal-python-20250204-175710/main.py",
+          "line": 401
+        },
+        "kind": "random",
+        "line": 16,
+        "phrase": "random baseline",
+        "status": "executed"
+      }
+    ],
+    "hardcoded": {
+      "applicable": true,
+      "r4_findings": 0
+    },
+    "n": [
+      {
+        "excerpt": "This paper evaluates whether augmenting a ReAct agent with ConceptNet knowledge retrieval improves performance on TextWorldExpress common sense tasks. We compare three agents: a random baseline, a standard ReAct agent, and a knowledge-augme",
+        "line": 16,
+        "status": "reconciles",
+        "unit": null,
+        "value": 20,
+        "where": [
+          "len(full_results.Random)",
+          "distinct(full_results.Random[10].trajectory[*].action)",
+          "full_results.Random[19].seed"
+        ]
+      },
+      {
+        "excerpt": "\\item 20 episodes per task per agent",
+        "line": 37,
+        "status": "reconciles",
+        "unit": "episodes",
+        "value": 20,
+        "where": [
+          "len(full_results.Random)",
+          "distinct(full_results.Random[10].trajectory[*].action)",
+          "full_results.Random[19].seed"
+        ]
+      },
+      {
+        "excerpt": "\\item Small sample size (20 episodes per agent)",
+        "line": 90,
+        "status": "reconciles",
+        "unit": "episodes",
+        "value": 20,
+        "where": [
+          "len(full_results.Random)",
+          "distinct(full_results.Random[10].trajectory[*].action)",
+          "full_results.Random[19].seed"
+        ]
+      }
+    ],
+    "overlap": []
+  },
+  "experiment": "reactknowledgeretrievalcopy4-20250204-151027",
+  "final_run": "modal-python-20250204-175710",
+  "flags": [],
+  "inputs": [
+    {
+      "path": "modal-python-20250204-175710/main.py",
+      "sha256": "fbeb2c08e54905d38a8e2d3e8cc64b88f6ee6efdcd3be1101581d59fdf2541ec"
+    },
+    {
+      "path": "modal-python-20250204-175710/modal-output/stdout.python.txt",
+      "sha256": "6224cef39261a5df4a4d21ddcb0b8823d4de5acff9d9e62805ed02814dc6a90c"
+    },
+    {
+      "path": "modal-python-20250204-175710/modal-output/log.json",
+      "sha256": "50cd1be956b7c28e03b725ee1ea71135203b40e33c548b1117a4b170a87fdc49"
+    },
+    {
+      "path": "modal-python-20250204-175710/modal-output/results.json",
+      "sha256": "09dc894698e1e7eb10abfa0025143a6f09bd44d1072eca5259a4e7b34a6c7107"
+    },
+    {
+      "path": "modal-python-20250204-175710/modal-output/llm-proxy/experiment-llm-usage.json",
+      "sha256": "a387dd6b6760fe2195abc2c87e990b73ac91ec31263daa7c28c37782a6fda97d"
+    },
+    {
+      "path": "report/report.tex",
+      "sha256": "7bce738625331fd04cc0126a29a6d7e6f799215c49c861eab70223ea3597cbe9"
+    },
+    {
+      "path": "codescientist/data/all-experiments.json",
+      "role": "plan",
+      "sha256": "46d196cded9bce26e613530c455d8e1d18f60094d0ccb7beef5e150a85be24a2"
+    },
+    {
+      "path": "codescientist/data/ideastore.json",
+      "role": "plan",
+      "sha256": "5298ccdd8cbbd66991f4e98a85ce9845fab27f1d4c8bb63ccb955d004f90872b"
+    }
+  ],
+  "plan": {
+    "idea": "react-knowledge-retrieval",
+    "source": "data/all-experiments.json#experiment_list[18]"
+  },
+  "problems": [],
+  "reasons": [],
+  "report": {
+    "file": "report/report.tex",
+    "kind": "tex"
+  },
+  "rules_version": "codescientist-review-1.0",
+  "schema": 1,
+  "tool": "consilience-ai2 review codescientist",
+  "tool_version": "0.2.0",
+  "undecidable_reason": null,
+  "verdict": "no flag found"
+}

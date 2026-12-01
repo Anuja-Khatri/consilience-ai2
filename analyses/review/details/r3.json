@@ -1,0 +1,751 @@
+{
+  "dev": {
+    "by_outcome": {
+      "not found": 17
+    },
+    "counts": {
+      "derived value with no declared recomputation": 6,
+      "formatting": 1,
+      "rounding": 2,
+      "true mismatch": 8
+    },
+    "items": [
+      {
+        "dir": "basicconfidencesimulationcopy4followon1-20250210-093850",
+        "line": 41,
+        "outcome": "not found",
+        "r3": "true mismatch",
+        "text": "15.8\\%"
+      },
+      {
+        "dir": "llmgraphverificationcopy3-20250204-151006",
+        "line": 69,
+        "outcome": "not found",
+        "r3": "rounding",
+        "text": "32.5"
+      },
+      {
+        "dir": "llmgraphverificationcopy3-20250204-151006",
+        "line": 71,
+        "outcome": "not found",
+        "r3": "true mismatch",
+        "text": "0.042"
+      },
+      {
+        "dir": "progressivestatecomplexitycopy4followon2-20250210-125850",
+        "line": 66,
+        "outcome": "not found",
+        "r3": "derived value with no declared recomputation",
+        "text": "6.8\\%"
+      },
+      {
+        "dir": "progressivestatecomplexitycopy4followon2-20250210-125850",
+        "line": 67,
+        "outcome": "not found",
+        "r3": "derived value with no declared recomputation",
+        "text": "7.4\\%"
+      },
+      {
+        "dir": "progressivestatecomplexitycopy4followon2-20250210-125850",
+        "line": 68,
+        "outcome": "not found",
+        "r3": "true mismatch",
+        "text": "8.9\\%"
+      },
+      {
+        "dir": "progressivestatecomplexitycopy4followon2-20250210-125850",
+        "line": 83,
+        "outcome": "not found",
+        "r3": "rounding",
+        "text": "6.5"
+      },
+      {
+        "dir": "simpleaffordanceexplorationcopy5-20250204-183313",
+        "line": 74,
+        "outcome": "not found",
+        "r3": "derived value with no declared recomputation",
+        "text": "2.2"
+      },
+      {
+        "dir": "simpleaffordanceexplorationcopy5-20250204-183313",
+        "line": 75,
+        "outcome": "not found",
+        "r3": "derived value with no declared recomputation",
+        "text": "2.9"
+      },
+      {
+        "dir": "simpleaffordanceexplorationcopy5-20250204-183313",
+        "line": 76,
+        "outcome": "not found",
+        "r3": "derived value with no declared recomputation",
+        "text": "6.2"
+      },
+      {
+        "dir": "simplegoalexplorercopy4-20250204-151112",
+        "line": 50,
+        "outcome": "not found",
+        "r3": "true mismatch",
+        "text": "0.089"
+      },
+      {
+        "dir": "simplemetaphorgraphcopy1-20250204-193736",
+        "line": 86,
+        "outcome": "not found",
+        "r3": "formatting",
+        "text": "69"
+      },
+      {
+        "dir": "simulationconfidenceanalysiscopy4followon1-20250210-092159",
+        "line": 22,
+        "outcome": "not found",
+        "r3": "true mismatch",
+        "text": "0.16"
+      },
+      {
+        "dir": "simulationconfidenceanalysiscopy4followon1-20250210-092159",
+        "line": 72,
+        "outcome": "not found",
+        "r3": "true mismatch",
+        "text": "0.16"
+      },
+      {
+        "dir": "simulationconfidenceanalysiscopy4followon1-20250210-092159",
+        "line": 73,
+        "outcome": "not found",
+        "r3": "true mismatch",
+        "text": "-0.04"
+      },
+      {
+        "dir": "simulationconfidenceanalysiscopy4followon1-20250210-092159",
+        "line": 74,
+        "outcome": "not found",
+        "r3": "true mismatch",
+        "text": "0.54"
+      },
+      {
+        "dir": "twostagegamegenerationcopy4followon1-20250210-093345",
+        "line": 68,
+        "outcome": "not found",
+        "r3": "derived value with no declared recomputation",
+        "text": "76\\%"
+      }
+    ],
+    "n": 17
+  },
+  "frozen_unseen": {
+    "by_outcome": {
+      "not found": 86
+    },
+    "counts": {
+      "derived value with no declared recomputation": 6,
+      "formatting": 19,
+      "rounding": 8,
+      "true mismatch": 53
+    },
+    "items": [
+      {
+        "dir": "actionoutcometrackingcopy3-20250204-171345",
+        "line": 69,
+        "outcome": "not found",
+        "r3": "rounding",
+        "text": "0.019"
+      },
+      {
+        "dir": "basicconfidencesimulationcopy5-20250204-163027",
+        "line": 53,
+        "outcome": "not found",
+        "r3": "true mismatch",
+        "text": "0.034"
+      },
+      {
+        "dir": "cookinggraphexplorercopy2-20250204-163700",
+        "line": 55,
+        "outcome": "not found",
+        "r3": "true mismatch",
+        "text": "0.134"
+      },
+      {
+        "dir": "cookinggraphexplorercopy2-20250204-163700",
+        "line": 55,
+        "outcome": "not found",
+        "r3": "true mismatch",
+        "text": "0.147"
+      },
+      {
+        "dir": "cookinggraphexplorercopy2-20250204-163700",
+        "line": 65,
+        "outcome": "not found",
+        "r3": "true mismatch",
+        "text": "0.134"
+      },
+      {
+        "dir": "cookinggraphexplorercopy2-20250204-163700",
+        "line": 66,
+        "outcome": "not found",
+        "r3": "true mismatch",
+        "text": "0.147"
+      },
+      {
+        "dir": "cookinggraphexplorercopy3-20250204-163713",
+        "line": 50,
+        "outcome": "not found",
+        "r3": "true mismatch",
+        "text": "0.196"
+      },
+      {
+        "dir": "cookinggraphexplorercopy3-20250204-163713",
+        "line": 51,
+        "outcome": "not found",
+        "r3": "true mismatch",
+        "text": "0.087"
+      },
+      {
+        "dir": "hierarchicaleliminationcopy1-20250204-151122",
+        "line": 47,
+        "outcome": "not found",
+        "r3": "true mismatch",
+        "text": "2.31"
+      },
+      {
+        "dir": "hierarchicaleliminationcopy1-20250204-151122",
+        "line": 47,
+        "outcome": "not found",
+        "r3": "true mismatch",
+        "text": "42.89"
+      },
+      {
+        "dir": "hierarchicaleliminationcopy1-20250204-151122",
+        "line": 57,
+        "outcome": "not found",
+        "r3": "true mismatch",
+        "text": "71.4\\%"
+      },
+      {
+        "dir": "hierarchicaleliminationcopy1-20250204-151122",
+        "line": 57,
+        "outcome": "not found",
+        "r3": "true mismatch",
+        "text": "0.12"
+      },
+      {
+        "dir": "hierarchicaleliminationcopy1-20250204-151122",
+        "line": 57,
+        "outcome": "not found",
+        "r3": "true mismatch",
+        "text": "0.14"
+      },
+      {
+        "dir": "hierarchicaleliminationcopy1-20250204-151122",
+        "line": 62,
+        "outcome": "not found",
+        "r3": "true mismatch",
+        "text": "74.2\\%"
+      },
+      {
+        "dir": "hierarchicaleliminationcopy4-20250204-151131",
+        "line": 57,
+        "outcome": "not found",
+        "r3": "true mismatch",
+        "text": "18.2"
+      },
+      {
+        "dir": "hierarchicaleliminationcopy4-20250204-151131",
+        "line": 58,
+        "outcome": "not found",
+        "r3": "true mismatch",
+        "text": "19.4"
+      },
+      {
+        "dir": "hierarchicaleliminationcopy5-20250204-151135",
+        "line": 73,
+        "outcome": "not found",
+        "r3": "true mismatch",
+        "text": "9.3"
+      },
+      {
+        "dir": "hierarchicaleliminationcopy5-20250204-151135",
+        "line": 74,
+        "outcome": "not found",
+        "r3": "derived value with no declared recomputation",
+        "text": "6.8"
+      },
+      {
+        "dir": "hierarchicaleliminationcopy5-20250204-151135",
+        "line": 75,
+        "outcome": "not found",
+        "r3": "true mismatch",
+        "text": "4.8"
+      },
+      {
+        "dir": "hierarchicaleliminationcopy5-20250204-151135",
+        "line": 76,
+        "outcome": "not found",
+        "r3": "rounding",
+        "text": "25.7"
+      },
+      {
+        "dir": "hierarchicaleliminationcopy5-20250204-151135",
+        "line": 76,
+        "outcome": "not found",
+        "r3": "true mismatch",
+        "text": "8.2"
+      },
+      {
+        "dir": "llmgraphverificationcopy1-20250204-150958",
+        "line": 48,
+        "outcome": "not found",
+        "r3": "derived value with no declared recomputation",
+        "text": "0.084"
+      },
+      {
+        "dir": "llmgraphverificationcopy1-20250204-150958",
+        "line": 49,
+        "outcome": "not found",
+        "r3": "true mismatch",
+        "text": "0.116"
+      },
+      {
+        "dir": "locationgraphcookingcopy1-20250204-153815",
+        "line": 60,
+        "outcome": "not found",
+        "r3": "true mismatch",
+        "text": "0.284"
+      },
+      {
+        "dir": "locationgraphcookingcopy1-20250204-153815",
+        "line": 60,
+        "outcome": "not found",
+        "r3": "rounding",
+        "text": "0.401"
+      },
+      {
+        "dir": "locationgraphcookingcopy1-20250204-153815",
+        "line": 62,
+        "outcome": "not found",
+        "r3": "true mismatch",
+        "text": "25.32"
+      },
+      {
+        "dir": "locationgraphcookingcopy1-20250204-153815",
+        "line": 62,
+        "outcome": "not found",
+        "r3": "true mismatch",
+        "text": "18.36"
+      },
+      {
+        "dir": "locationgraphcookingcopy1-20250204-153815",
+        "line": 63,
+        "outcome": "not found",
+        "r3": "true mismatch",
+        "text": "1.72"
+      },
+      {
+        "dir": "locationgraphcookingcopy1-20250204-153815",
+        "line": 63,
+        "outcome": "not found",
+        "r3": "formatting",
+        "text": "1.64"
+      },
+      {
+        "dir": "locationgraphcookingcopy1-20250204-153815",
+        "line": 80,
+        "outcome": "not found",
+        "r3": "rounding",
+        "text": "0.401"
+      },
+      {
+        "dir": "locationgraphcookingcopy1-20250204-153815",
+        "line": 80,
+        "outcome": "not found",
+        "r3": "true mismatch",
+        "text": "0.284"
+      },
+      {
+        "dir": "progressivestatecomplexitycopy1-20250204-200102",
+        "line": 65,
+        "outcome": "not found",
+        "r3": "derived value with no declared recomputation",
+        "text": "0.06"
+      },
+      {
+        "dir": "progressivestatecomplexitycopy2-20250204-200208",
+        "line": 73,
+        "outcome": "not found",
+        "r3": "derived value with no declared recomputation",
+        "text": "5"
+      },
+      {
+        "dir": "progressivestatecomplexitycopy3-20250204-200217",
+        "line": 59,
+        "outcome": "not found",
+        "r3": "formatting",
+        "text": "80.82"
+      },
+      {
+        "dir": "progressivestatecomplexitycopy3-20250204-200217",
+        "line": 60,
+        "outcome": "not found",
+        "r3": "formatting",
+        "text": "81.07"
+      },
+      {
+        "dir": "progressivestatecomplexitycopy3-20250204-200217",
+        "line": 61,
+        "outcome": "not found",
+        "r3": "formatting",
+        "text": "82.40"
+      },
+      {
+        "dir": "progressivestatecomplexitycopy3-20250204-200217",
+        "line": 62,
+        "outcome": "not found",
+        "r3": "formatting",
+        "text": "76.52"
+      },
+      {
+        "dir": "progressivestatecomplexitycopy3-20250204-200217",
+        "line": 76,
+        "outcome": "not found",
+        "r3": "formatting",
+        "text": "+1.58"
+      },
+      {
+        "dir": "progressivestatecomplexitycopy3-20250204-200217",
+        "line": 77,
+        "outcome": "not found",
+        "r3": "formatting",
+        "text": "-4.30"
+      },
+      {
+        "dir": "progressivestatecomplexitycopy4-20250204-200457",
+        "line": 65,
+        "outcome": "not found",
+        "r3": "formatting",
+        "text": "94.4"
+      },
+      {
+        "dir": "progressivestatecomplexitycopy4-20250204-200457",
+        "line": 66,
+        "outcome": "not found",
+        "r3": "formatting",
+        "text": "88.1"
+      },
+      {
+        "dir": "progressivestatecomplexitycopy4-20250204-200457",
+        "line": 67,
+        "outcome": "not found",
+        "r3": "formatting",
+        "text": "84.9"
+      },
+      {
+        "dir": "progressivestatecomplexitycopy4-20250204-200457",
+        "line": 68,
+        "outcome": "not found",
+        "r3": "formatting",
+        "text": "79.0"
+      },
+      {
+        "dir": "progressivestatecomplexitycopy4-20250204-200457",
+        "line": 82,
+        "outcome": "not found",
+        "r3": "true mismatch",
+        "text": "0.019"
+      },
+      {
+        "dir": "progressivestatecomplexitycopy4-20250204-200457",
+        "line": 84,
+        "outcome": "not found",
+        "r3": "formatting",
+        "text": "0.002"
+      },
+      {
+        "dir": "progressivestatecomplexitycopy5-20250204-200719",
+        "line": 56,
+        "outcome": "not found",
+        "r3": "formatting",
+        "text": "83.5"
+      },
+      {
+        "dir": "progressivestatecomplexitycopy5-20250204-200719",
+        "line": 56,
+        "outcome": "not found",
+        "r3": "formatting",
+        "text": "10.8"
+      },
+      {
+        "dir": "progressivestatecomplexitycopy5-20250204-200719",
+        "line": 57,
+        "outcome": "not found",
+        "r3": "formatting",
+        "text": "87.2"
+      },
+      {
+        "dir": "progressivestatecomplexitycopy5-20250204-200719",
+        "line": 58,
+        "outcome": "not found",
+        "r3": "formatting",
+        "text": "89.9"
+      },
+      {
+        "dir": "progressivestatecomplexitycopy5-20250204-200719",
+        "line": 58,
+        "outcome": "not found",
+        "r3": "formatting",
+        "text": "3.4"
+      },
+      {
+        "dir": "progressivestatecomplexitycopy5-20250204-200719",
+        "line": 59,
+        "outcome": "not found",
+        "r3": "formatting",
+        "text": "93.9"
+      },
+      {
+        "dir": "progressivestatecomplexitycopy5-20250204-200719",
+        "line": 59,
+        "outcome": "not found",
+        "r3": "derived value with no declared recomputation",
+        "text": "3.3"
+      },
+      {
+        "dir": "reactivegraphconfidencecopy1-20250204-161803",
+        "line": 16,
+        "outcome": "not found",
+        "r3": "true mismatch",
+        "text": "69.4\\%"
+      },
+      {
+        "dir": "reactivegraphconfidencecopy1-20250204-161803",
+        "line": 16,
+        "outcome": "not found",
+        "r3": "true mismatch",
+        "text": "61.2\\%"
+      },
+      {
+        "dir": "reactivegraphconfidencecopy1-20250204-161803",
+        "line": 46,
+        "outcome": "not found",
+        "r3": "true mismatch",
+        "text": "69.4\\%"
+      },
+      {
+        "dir": "reactivegraphconfidencecopy1-20250204-161803",
+        "line": 46,
+        "outcome": "not found",
+        "r3": "true mismatch",
+        "text": "61.2\\%"
+      },
+      {
+        "dir": "reactivegraphconfidencecopy2-20250204-161957",
+        "line": 56,
+        "outcome": "not found",
+        "r3": "true mismatch",
+        "text": "0.92"
+      },
+      {
+        "dir": "reactivegraphconfidencecopy2-20250204-161957",
+        "line": 58,
+        "outcome": "not found",
+        "r3": "rounding",
+        "text": "89\\%"
+      },
+      {
+        "dir": "ruleguidedactionvalidationcopy3-20250204-194818",
+        "line": 97,
+        "outcome": "not found",
+        "r3": "true mismatch",
+        "text": "90\\%"
+      },
+      {
+        "dir": "simpledecompositionmemorycopy4-20250204-201329",
+        "line": 55,
+        "outcome": "not found",
+        "r3": "rounding",
+        "text": "0.399"
+      },
+      {
+        "dir": "simpledecompositionmemorycopy4-20250204-201329",
+        "line": 62,
+        "outcome": "not found",
+        "r3": "true mismatch",
+        "text": "56.4\\%"
+      },
+      {
+        "dir": "simplegoalexplorercopy3-20250204-151108",
+        "line": 52,
+        "outcome": "not found",
+        "r3": "true mismatch",
+        "text": "0.083"
+      },
+      {
+        "dir": "simplegoalexplorercopy3-20250204-151108",
+        "line": 52,
+        "outcome": "not found",
+        "r3": "true mismatch",
+        "text": "0.116"
+      },
+      {
+        "dir": "simplegoalexplorercopy5-20250204-151119",
+        "line": 47,
+        "outcome": "not found",
+        "r3": "true mismatch",
+        "text": "0.127"
+      },
+      {
+        "dir": "simplegoalexplorercopy5-20250204-151119",
+        "line": 48,
+        "outcome": "not found",
+        "r3": "derived value with no declared recomputation",
+        "text": "0.089"
+      },
+      {
+        "dir": "simplemetagraphscopy4-20250204-204509",
+        "line": 84,
+        "outcome": "not found",
+        "r3": "formatting",
+        "text": "1300"
+      },
+      {
+        "dir": "simplemetaphorgraphcopy3-20250204-194014",
+        "line": 64,
+        "outcome": "not found",
+        "r3": "true mismatch",
+        "text": "71"
+      },
+      {
+        "dir": "simplemetaphorgraphcopy3-20250204-194014",
+        "line": 81,
+        "outcome": "not found",
+        "r3": "true mismatch",
+        "text": "71"
+      },
+      {
+        "dir": "simplesocialgraphscopy5-20250204-193321",
+        "line": 40,
+        "outcome": "not found",
+        "r3": "rounding",
+        "text": "0.94"
+      },
+      {
+        "dir": "simulationconfidenceanalysiscopy1-20250204-152901",
+        "line": 59,
+        "outcome": "not found",
+        "r3": "true mismatch",
+        "text": "70"
+      },
+      {
+        "dir": "templateworldgenerationcopy4-20250204-175511",
+        "line": 61,
+        "outcome": "not found",
+        "r3": "true mismatch",
+        "text": "80\\%"
+      },
+      {
+        "dir": "templateworldgenerationcopy4-20250204-175511",
+        "line": 61,
+        "outcome": "not found",
+        "r3": "true mismatch",
+        "text": "20"
+      },
+      {
+        "dir": "templateworldgenerationcopy4-20250204-175511",
+        "line": 72,
+        "outcome": "not found",
+        "r3": "true mismatch",
+        "text": "22"
+      },
+      {
+        "dir": "templateworldgenerationcopy4-20250204-175511",
+        "line": 86,
+        "outcome": "not found",
+        "r3": "true mismatch",
+        "text": "80\\%"
+      },
+      {
+        "dir": "twostagegamegenerationcopy3-20250204-160025",
+        "line": 53,
+        "outcome": "not found",
+        "r3": "true mismatch",
+        "text": "95\\%"
+      },
+      {
+        "dir": "twostagegamegenerationcopy3-20250204-160025",
+        "line": 61,
+        "outcome": "not found",
+        "r3": "true mismatch",
+        "text": "11.7"
+      },
+      {
+        "dir": "twostagegamegenerationcopy3-20250204-160025",
+        "line": 62,
+        "outcome": "not found",
+        "r3": "true mismatch",
+        "text": "31.2"
+      },
+      {
+        "dir": "twostagegamegenerationcopy3-20250204-160025",
+        "line": 63,
+        "outcome": "not found",
+        "r3": "true mismatch",
+        "text": "83.3\\%"
+      },
+      {
+        "dir": "twostagegamegenerationcopy3-20250204-160025",
+        "line": 72,
+        "outcome": "not found",
+        "r3": "true mismatch",
+        "text": "83.3\\%"
+      },
+      {
+        "dir": "twostagegamegenerationcopy3-20250204-160025",
+        "line": 79,
+        "outcome": "not found",
+        "r3": "true mismatch",
+        "text": "2.7"
+      },
+      {
+        "dir": "twostagegamegenerationcopy5-20250204-160504",
+        "line": 65,
+        "outcome": "not found",
+        "r3": "true mismatch",
+        "text": "60\\%"
+      },
+      {
+        "dir": "twostagegamegenerationcopy5-20250204-160504",
+        "line": 78,
+        "outcome": "not found",
+        "r3": "true mismatch",
+        "text": "14.2"
+      },
+      {
+        "dir": "twostagegamegenerationcopy5-20250204-160504",
+        "line": 78,
+        "outcome": "not found",
+        "r3": "true mismatch",
+        "text": "7.8"
+      },
+      {
+        "dir": "wordnetcookingexplorationcopy1-20250204-150927",
+        "line": 28,
+        "outcome": "not found",
+        "r3": "true mismatch",
+        "text": "80\\%"
+      },
+      {
+        "dir": "wordnetcookingexplorationcopy1-20250204-150927",
+        "line": 58,
+        "outcome": "not found",
+        "r3": "rounding",
+        "text": "0.09"
+      },
+      {
+        "dir": "wordnetcookingexplorationcopy1-20250204-150927",
+        "line": 67,
+        "outcome": "not found",
+        "r3": "true mismatch",
+        "text": "80"
+      }
+    ],
+    "n": 86
+  }
+}

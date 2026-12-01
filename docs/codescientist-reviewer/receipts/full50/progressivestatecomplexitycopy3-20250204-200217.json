@@ -1,0 +1,627 @@
+{
+  "c1": {
+    "applicable": true,
+    "counts": {
+      "derivable": 1,
+      "exact": 6,
+      "excluded": 9,
+      "not found": 6,
+      "precision": 4
+    },
+    "numbers": [
+      {
+        "line": 16,
+        "offset": 637,
+        "outcome": "excluded",
+        "reason": "sample size (C3-N covers it)",
+        "report_excerpt": "This study investigates how increasing levels of state representation complexity affect the accuracy of large language models (LLMs) in simulating a virtual cooking environment. We tested four levels of state complexity (boolean, numerical,",
+        "text": "10"
+      },
+      {
+        "line": 16,
+        "offset": 718,
+        "outcome": "precision",
+        "report_excerpt": "This study investigates how increasing levels of state representation complexity affect the accuracy of large language models (LLMs) in simulating a virtual cooking environment. We tested four levels of state complexity (boolean, numerical,",
+        "source": {
+          "file": "modal-python-20250204-201824/modal-output/results.json",
+          "kind": "direct",
+          "value": "0.8240000000000001",
+          "where": "complexity_levels.relational.mean_accuracy"
+        },
+        "text": "82.4\\%"
+      },
+      {
+        "line": 16,
+        "offset": 900,
+        "outcome": "excluded",
+        "reason": "bound",
+        "report_excerpt": "This study investigates how increasing levels of state representation complexity affect the accuracy of large language models (LLMs) in simulating a virtual cooking environment. We tested four levels of state complexity (boolean, numerical,",
+        "text": "0.05"
+      },
+      {
+        "line": 34,
+        "offset": 1878,
+        "outcome": "excluded",
+        "reason": "sample size (C3-N covers it)",
+        "report_excerpt": "\\item 10 episodes per complexity level",
+        "text": "10"
+      },
+      {
+        "line": 35,
+        "offset": 1929,
+        "outcome": "exact",
+        "report_excerpt": "\\item Maximum 25 steps per episode",
+        "source": {
+          "excerpt": "Episode 1, Step 25",
+          "file": "modal-python-20250204-201824/modal-output/log.json#message",
+          "kind": "printed",
+          "value": "25",
+          "where": "modal-python-20250204-201824/modal-output/log.json#message:317"
+        },
+        "text": "25"
+      },
+      {
+        "line": 36,
+        "offset": 1979,
+        "outcome": "exact",
+        "report_excerpt": "\\item Training set seeds 1-5",
+        "source": {
+          "file": "modal-python-20250204-201824/modal-output/results.json",
+          "kind": "direct",
+          "value": "1.0",
+          "where": "statistical_comparisons[2].bootstrap_results.p_value"
+        },
+        "text": "1"
+      },
+      {
+        "line": 36,
+        "offset": 1981,
+        "outcome": "excluded",
+        "reason": "identifier or range",
+        "report_excerpt": "\\item Training set seeds 1-5",
+        "text": "5"
+      },
+      {
+        "line": 37,
+        "offset": 2015,
+        "outcome": "exact",
+        "report_excerpt": "\\item Development set seeds 1-5",
+        "source": {
+          "file": "modal-python-20250204-201824/modal-output/results.json",
+          "kind": "direct",
+          "value": "1.0",
+          "where": "statistical_comparisons[2].bootstrap_results.p_value"
+        },
+        "text": "1"
+      },
+      {
+        "line": 37,
+        "offset": 2017,
+        "outcome": "excluded",
+        "reason": "identifier or range",
+        "report_excerpt": "\\item Development set seeds 1-5",
+        "text": "5"
+      },
+      {
+        "line": 44,
+        "offset": 2200,
+        "outcome": "excluded",
+        "reason": "bound",
+        "report_excerpt": "\\item Took random actions for up to 25 steps",
+        "text": "25"
+      },
+      {
+        "line": 59,
+        "offset": 2564,
+        "outcome": "not found",
+        "r3": {
+          "class": "formatting",
+          "value": "0.8081666666666665",
+          "via": "complexity_levels.boolean.mean_accuracy x100"
+        },
+        "report_excerpt": "Boolean & 80.82 \\\\",
+        "text": "80.82"
+      },
+      {
+        "line": 60,
+        "offset": 2585,
+        "outcome": "not found",
+        "r3": {
+          "class": "formatting",
+          "value": "0.8106666666666665",
+          "via": "complexity_levels.numerical.mean_accuracy x100"
+        },
+        "report_excerpt": "Numerical & 81.07 \\\\",
+        "text": "81.07"
+      },
+      {
+        "line": 61,
+        "offset": 2607,
+        "outcome": "not found",
+        "r3": {
+          "class": "formatting",
+          "value": "0.8240000000000001",
+          "via": "complexity_levels.relational.mean_accuracy x100"
+        },
+        "report_excerpt": "Relational & 82.40 \\\\",
+        "text": "82.40"
+      },
+      {
+        "line": 62,
+        "offset": 2623,
+        "outcome": "not found",
+        "r3": {
+          "class": "formatting",
+          "value": "0.7652000000000001",
+          "via": "complexity_levels.full.mean_accuracy x100"
+        },
+        "report_excerpt": "Full & 76.52 \\\\",
+        "text": "76.52"
+      },
+      {
+        "line": 75,
+        "offset": 2894,
+        "outcome": "exact",
+        "report_excerpt": "Numerical vs Boolean & +0.25 & 0.423 & No \\\\",
+        "source": {
+          "excerpt": "State comparison accuracy: 0.25 (1/4 keys matched)",
+          "file": "modal-python-20250204-201824/modal-output/log.json#message",
+          "kind": "printed",
+          "value": "0.25",
+          "where": "modal-python-20250204-201824/modal-output/log.json#message:1298"
+        },
+        "text": "+0.25"
+      },
+      {
+        "line": 75,
+        "offset": 2902,
+        "outcome": "precision",
+        "report_excerpt": "Numerical vs Boolean & +0.25 & 0.423 & No \\\\",
+        "source": {
+          "file": "modal-python-20250204-201824/modal-output/results.json",
+          "kind": "direct",
+          "value": "0.4234",
+          "where": "statistical_comparisons[0].bootstrap_results.p_value"
+        },
+        "text": "0.423"
+      },
+      {
+        "line": 76,
+        "offset": 2940,
+        "outcome": "not found",
+        "r3": {
+          "class": "formatting",
+          "value": "0.0158333333333336",
+          "via": "|complexity_levels.boolean.mean_accuracy - complexity_levels.relational.mean_accuracy| x100"
+        },
+        "report_excerpt": "Relational vs Boolean & +1.58 & 0.039 & Yes \\\\",
+        "text": "+1.58"
+      },
+      {
+        "line": 76,
+        "offset": 2948,
+        "outcome": "precision",
+        "report_excerpt": "Relational vs Boolean & +1.58 & 0.039 & Yes \\\\",
+        "source": {
+          "file": "modal-python-20250204-201824/modal-output/results.json",
+          "kind": "direct",
+          "value": "0.03920000000000001",
+          "where": "statistical_comparisons[1].bootstrap_results.p_value"
+        },
+        "text": "0.039"
+      },
+      {
+        "line": 77,
+        "offset": 2981,
+        "outcome": "not found",
+        "r3": {
+          "class": "formatting",
+          "value": "0.0429666666666664",
+          "via": "|complexity_levels.boolean.mean_accuracy - complexity_levels.full.mean_accuracy| x100"
+        },
+        "report_excerpt": "Full vs Boolean & -4.30 & 1.000 & No \\\\",
+        "text": "-4.30"
+      },
+      {
+        "line": 77,
+        "offset": 2989,
+        "outcome": "exact",
+        "report_excerpt": "Full vs Boolean & -4.30 & 1.000 & No \\\\",
+        "source": {
+          "file": "modal-python-20250204-201824/modal-output/results.json",
+          "kind": "direct",
+          "value": "1.0",
+          "where": "statistical_comparisons[2].bootstrap_results.p_value"
+        },
+        "text": "1.000"
+      },
+      {
+        "line": 88,
+        "offset": 3222,
+        "outcome": "precision",
+        "report_excerpt": "\\item Relational complexity achieved the highest mean accuracy (82.4\\%), marginally outperforming the boolean baseline (p < 0.05)",
+        "source": {
+          "file": "modal-python-20250204-201824/modal-output/results.json",
+          "kind": "direct",
+          "value": "0.8240000000000001",
+          "where": "complexity_levels.relational.mean_accuracy"
+        },
+        "text": "82.4\\%"
+      },
+      {
+        "line": 88,
+        "offset": 3282,
+        "outcome": "excluded",
+        "reason": "bound",
+        "report_excerpt": "\\item Relational complexity achieved the highest mean accuracy (82.4\\%), marginally outperforming the boolean baseline (p < 0.05)",
+        "text": "0.05"
+      },
+      {
+        "line": 89,
+        "offset": 3360,
+        "outcome": "exact",
+        "report_excerpt": "\\item Numerical complexity showed minimal improvement over boolean (+0.25\\%)",
+        "source": {
+          "excerpt": "State comparison accuracy: 0.25 (1/4 keys matched)",
+          "file": "modal-python-20250204-201824/modal-output/log.json#message",
+          "kind": "printed",
+          "value": "0.25",
+          "where": "modal-python-20250204-201824/modal-output/log.json#message:1298"
+        },
+        "text": "+0.25\\%"
+      },
+      {
+        "line": 90,
+        "offset": 3450,
+        "outcome": "derivable",
+        "report_excerpt": "\\item Full complexity actually performed worse than simpler representations (-4.30\\%)",
+        "source": {
+          "file": "modal-python-20250204-201824/modal-output/results.json",
+          "kind": "difference",
+          "value": "0.0429666666666664",
+          "where": "|complexity_levels.boolean.mean_accuracy - complexity_levels.full.mean_accuracy|"
+        },
+        "text": "-4.30\\%"
+      },
+      {
+        "line": 91,
+        "offset": 3529,
+        "outcome": "excluded",
+        "reason": "bound",
+        "report_excerpt": "\\item All complexity levels maintained relatively high accuracy (>75\\%)",
+        "text": "75\\%"
+      },
+      {
+        "line": 101,
+        "offset": 3944,
+        "outcome": "excluded",
+        "reason": "sample size (C3-N covers it)",
+        "report_excerpt": "\\item The pilot study's small sample size (10 episodes) limits statistical power",
+        "text": "10"
+      }
+    ]
+  },
+  "c2": {
+    "action": {
+      "action_lines": [
+        228
+      ],
+      "applicable": true,
+      "located": [
+        "StateComplexityExperiment"
+      ],
+      "reach_action": [
+        "StateComplexityExperiment"
+      ]
+    },
+    "applicable": true,
+    "components": [
+      {
+        "called_in_code": true,
+        "identifiers": [
+          "TextWorldExpressEnv",
+          "textworld_express"
+        ],
+        "kind": "codeblock",
+        "name": "TextWorldExpress API Example",
+        "plan_source": "data/all-experiments.json#experiment_list[192].codeblock_names_to_use",
+        "status": "called in code; no runtime trace defined"
+      },
+      {
+        "called_in_code": true,
+        "identifiers": [
+          "bootstrap_resampling"
+        ],
+        "kind": "codeblock",
+        "name": "Non-parametric Bootstrap Resampling",
+        "plan_source": "data/all-experiments.json#experiment_list[192].codeblock_names_to_use",
+        "status": "called in code; runtime trace present",
+        "trace": {
+          "present": true,
+          "receipt": "modal-python-20250204-201824/modal-output/results.json line 72: 'p_value'",
+          "rule": "results.json, stdout or log.json contains 'p_value' or 'num_resamples'"
+        }
+      },
+      {
+        "called_in_code": true,
+        "identifiers": [
+          "Logger"
+        ],
+        "kind": "codeblock",
+        "name": "Logger/Debugging",
+        "plan_source": "data/all-experiments.json#experiment_list[192].codeblock_names_to_use",
+        "status": "called in code; runtime trace present",
+        "trace": {
+          "present": true,
+          "receipt": "log.json holds 15830 messages",
+          "rule": "log.json holds at least one message"
+        }
+      },
+      {
+        "called_in_code": true,
+        "identifiers": [
+          "matplotlib",
+          "plt",
+          "pyplot",
+          "savefig"
+        ],
+        "kind": "codeblock",
+        "name": "MatPlotLib Line Plot",
+        "plan_source": "data/all-experiments.json#experiment_list[192].codeblock_names_to_use",
+        "status": "called in code; no runtime trace defined"
+      },
+      {
+        "called_in_code": true,
+        "identifiers": [
+          "llm_response"
+        ],
+        "kind": "codeblock",
+        "name": "LLM example through proxy server",
+        "plan_source": "data/all-experiments.json#experiment_list[192].codeblock_names_to_use",
+        "status": "called in code; runtime trace present",
+        "trace": {
+          "present": true,
+          "receipt": "modal-python-20250204-201824/modal-output/llm-proxy/experiment-llm-usage.json: number_of_requests total 999",
+          "rule": "the LLM proxy usage file records at least one request"
+        }
+      },
+      {
+        "kind": "idea",
+        "located": [
+          {
+            "kind": "class",
+            "line": 18,
+            "name": "StateComplexityExperiment"
+          }
+        ],
+        "log_receipt": {
+          "excerpt": "Initializing CookingWorld environment",
+          "file": "modal-python-20250204-201824/modal-output/log.json",
+          "key": "[0].message"
+        },
+        "log_templates": 25,
+        "name": "progressive-state-complexity",
+        "plan_source": "data/all-experiments.json#experiment_list[192].original_idea.research_idea_name",
+        "status": "located; logs show it invoked",
+        "stems": [
+          "complexit",
+          "progressiv",
+          "stat"
+        ]
+      }
+    ]
+  },
+  "c3": {
+    "applicable": true,
+    "baseline": [],
+    "hardcoded": {
+      "applicable": true,
+      "r4_findings": 0
+    },
+    "n": [
+      {
+        "excerpt": "This study investigates how increasing levels of state representation complexity affect the accuracy of large language models (LLMs) in simulating a virtual cooking environment. We tested four levels of state complexity (boolean, numerical,",
+        "line": 16,
+        "status": "reconciles",
+        "unit": "episodes",
+        "value": 10,
+        "where": [
+          "len(complexity_levels.boolean.accuracies)",
+          "len(complexity_levels.numerical.accuracies)",
+          "len(complexity_levels.relational.accuracies)"
+        ]
+      },
+      {
+        "excerpt": "\\item 10 episodes per complexity level",
+        "line": 34,
+        "status": "reconciles",
+        "unit": "episodes",
+        "value": 10,
+        "where": [
+          "len(complexity_levels.boolean.accuracies)",
+          "len(complexity_levels.numerical.accuracies)",
+          "len(complexity_levels.relational.accuracies)"
+        ]
+      },
+      {
+        "excerpt": "\\item The pilot study's small sample size (10 episodes) limits statistical power",
+        "line": 101,
+        "status": "reconciles",
+        "unit": "episodes",
+        "value": 10,
+        "where": [
+          "len(complexity_levels.boolean.accuracies)",
+          "len(complexity_levels.numerical.accuracies)",
+          "len(complexity_levels.relational.accuracies)"
+        ]
+      }
+    ],
+    "overlap": []
+  },
+  "experiment": "progressivestatecomplexitycopy3-20250204-200217",
+  "final_run": "modal-python-20250204-201824",
+  "flags": [
+    {
+      "evidence": [
+        {
+          "excerpt": "searched: every numeric leaf, 28 declared recomputations, 20904 printed numbers",
+          "file": "modal-python-20250204-201824/modal-output/results.json",
+          "key": null
+        }
+      ],
+      "message": "report states 80.82; no results value, printed number or declared recomputation agrees with it",
+      "report": {
+        "excerpt": "Boolean & 80.82 \\\\",
+        "file": "report/report.tex",
+        "line": 59
+      },
+      "rule": "C1-NOTFOUND",
+      "rule_text": "A number stated in the report (population defined in C1 below) agrees with no value in the run's results files: not as written, not at the precision the report states, and not by a declared recomputation (mean, count, percentage, difference).",
+      "rule_version": "codescientist-review-1.0"
+    },
+    {
+      "evidence": [
+        {
+          "excerpt": "searched: every numeric leaf, 28 declared recomputations, 20904 printed numbers",
+          "file": "modal-python-20250204-201824/modal-output/results.json",
+          "key": null
+        }
+      ],
+      "message": "report states 81.07; no results value, printed number or declared recomputation agrees with it",
+      "report": {
+        "excerpt": "Numerical & 81.07 \\\\",
+        "file": "report/report.tex",
+        "line": 60
+      },
+      "rule": "C1-NOTFOUND",
+      "rule_text": "A number stated in the report (population defined in C1 below) agrees with no value in the run's results files: not as written, not at the precision the report states, and not by a declared recomputation (mean, count, percentage, difference).",
+      "rule_version": "codescientist-review-1.0"
+    },
+    {
+      "evidence": [
+        {
+          "excerpt": "searched: every numeric leaf, 28 declared recomputations, 20904 printed numbers",
+          "file": "modal-python-20250204-201824/modal-output/results.json",
+          "key": null
+        }
+      ],
+      "message": "report states 82.40; no results value, printed number or declared recomputation agrees with it",
+      "report": {
+        "excerpt": "Relational & 82.40 \\\\",
+        "file": "report/report.tex",
+        "line": 61
+      },
+      "rule": "C1-NOTFOUND",
+      "rule_text": "A number stated in the report (population defined in C1 below) agrees with no value in the run's results files: not as written, not at the precision the report states, and not by a declared recomputation (mean, count, percentage, difference).",
+      "rule_version": "codescientist-review-1.0"
+    },
+    {
+      "evidence": [
+        {
+          "excerpt": "searched: every numeric leaf, 28 declared recomputations, 20904 printed numbers",
+          "file": "modal-python-20250204-201824/modal-output/results.json",
+          "key": null
+        }
+      ],
+      "message": "report states 76.52; no results value, printed number or declared recomputation agrees with it",
+      "report": {
+        "excerpt": "Full & 76.52 \\\\",
+        "file": "report/report.tex",
+        "line": 62
+      },
+      "rule": "C1-NOTFOUND",
+      "rule_text": "A number stated in the report (population defined in C1 below) agrees with no value in the run's results files: not as written, not at the precision the report states, and not by a declared recomputation (mean, count, percentage, difference).",
+      "rule_version": "codescientist-review-1.0"
+    },
+    {
+      "evidence": [
+        {
+          "excerpt": "searched: every numeric leaf, 28 declared recomputations, 20904 printed numbers",
+          "file": "modal-python-20250204-201824/modal-output/results.json",
+          "key": null
+        }
+      ],
+      "message": "report states +1.58; no results value, printed number or declared recomputation agrees with it",
+      "report": {
+        "excerpt": "Relational vs Boolean & +1.58 & 0.039 & Yes \\\\",
+        "file": "report/report.tex",
+        "line": 76
+      },
+      "rule": "C1-NOTFOUND",
+      "rule_text": "A number stated in the report (population defined in C1 below) agrees with no value in the run's results files: not as written, not at the precision the report states, and not by a declared recomputation (mean, count, percentage, difference).",
+      "rule_version": "codescientist-review-1.0"
+    },
+    {
+      "evidence": [
+        {
+          "excerpt": "searched: every numeric leaf, 28 declared recomputations, 20904 printed numbers",
+          "file": "modal-python-20250204-201824/modal-output/results.json",
+          "key": null
+        }
+      ],
+      "message": "report states -4.30; no results value, printed number or declared recomputation agrees with it",
+      "report": {
+        "excerpt": "Full vs Boolean & -4.30 & 1.000 & No \\\\",
+        "file": "report/report.tex",
+        "line": 77
+      },
+      "rule": "C1-NOTFOUND",
+      "rule_text": "A number stated in the report (population defined in C1 below) agrees with no value in the run's results files: not as written, not at the precision the report states, and not by a declared recomputation (mean, count, percentage, difference).",
+      "rule_version": "codescientist-review-1.0"
+    }
+  ],
+  "inputs": [
+    {
+      "path": "modal-python-20250204-201824/main.py",
+      "sha256": "b38ddf3bea1f09fb0a4570e2dcc47c3ac20df54d0af2b68ca8574333be2d671f"
+    },
+    {
+      "path": "modal-python-20250204-201824/modal-output/stdout.python.txt",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "modal-python-20250204-201824/modal-output/log.json",
+      "sha256": "e1357d6589e4b13b5ad2354a211bbf3676b04ed6cc7ddf09f5d81afcaf90a7e4"
+    },
+    {
+      "path": "modal-python-20250204-201824/modal-output/results.json",
+      "sha256": "2bbdb7647a1da45a82b4fdb34d844553279f0728350e777c3431d5c9231da50c"
+    },
+    {
+      "path": "modal-python-20250204-201824/modal-output/llm-proxy/experiment-llm-usage.json",
+      "sha256": "66b3dc5eb1e39e11e7c75e31720684cec5de267ce4233c30beefe8aced51a053"
+    },
+    {
+      "path": "report/report.tex",
+      "sha256": "6c45858964a6aceb10da9b0deada549aa7465bc9641e9500ef1423cf29a25e8e"
+    },
+    {
+      "path": "codescientist/data/all-experiments.json",
+      "role": "plan",
+      "sha256": "46d196cded9bce26e613530c455d8e1d18f60094d0ccb7beef5e150a85be24a2"
+    },
+    {
+      "path": "codescientist/data/ideastore.json",
+      "role": "plan",
+      "sha256": "5298ccdd8cbbd66991f4e98a85ce9845fab27f1d4c8bb63ccb955d004f90872b"
+    }
+  ],
+  "plan": {
+    "idea": "progressive-state-complexity",
+    "source": "data/all-experiments.json#experiment_list[192]"
+  },
+  "problems": [],
+  "reasons": [
+    "C1-NOTFOUND"
+  ],
+  "report": {
+    "file": "report/report.tex",
+    "kind": "tex"
+  },
+  "rules_version": "codescientist-review-1.0",
+  "schema": 1,
+  "tool": "consilience-ai2 review codescientist",
+  "tool_version": "0.2.0",
+  "undecidable_reason": null,
+  "verdict": "flag"
+}

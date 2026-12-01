@@ -1,0 +1,168 @@
+{
+  "c1": {
+    "applicable": false,
+    "counts": {},
+    "numbers": [],
+    "reason": "results.json is not valid JSON: Expecting value: line 1 column 1 (char 0)"
+  },
+  "c2": {
+    "action": {
+      "applicable": false,
+      "reason": "no action passed to an environment step call"
+    },
+    "applicable": true,
+    "components": [
+      {
+        "called_in_code": true,
+        "identifiers": [
+          "llm_response"
+        ],
+        "kind": "codeblock",
+        "name": "LLM example through proxy server",
+        "plan_source": "data/all-experiments.json#experiment_list[61].codeblock_names_to_use",
+        "status": "called in code; runtime trace present",
+        "trace": {
+          "present": true,
+          "receipt": "modal-python-20250204-194525/modal-output/llm-proxy/experiment-llm-usage.json: number_of_requests total 45",
+          "rule": "the LLM proxy usage file records at least one request"
+        }
+      },
+      {
+        "called_in_code": true,
+        "identifiers": [
+          "Logger"
+        ],
+        "kind": "codeblock",
+        "name": "Logger/Debugging",
+        "plan_source": "data/all-experiments.json#experiment_list[61].codeblock_names_to_use",
+        "status": "called in code; runtime trace present",
+        "trace": {
+          "present": true,
+          "receipt": "log.json holds 540 messages",
+          "rule": "log.json holds at least one message"
+        }
+      },
+      {
+        "called_in_code": true,
+        "identifiers": [
+          "matplotlib",
+          "plt",
+          "pyplot",
+          "savefig"
+        ],
+        "kind": "codeblock",
+        "name": "MatPlotLib Line Plot",
+        "plan_source": "data/all-experiments.json#experiment_list[61].codeblock_names_to_use",
+        "status": "called in code; no runtime trace defined"
+      },
+      {
+        "kind": "idea",
+        "located": [],
+        "name": "two-stage-game-generation",
+        "plan_source": "data/all-experiments.json#experiment_list[61].original_idea.research_idea_name",
+        "status": "not located (no top-level definition shares a name stem)",
+        "stems": [
+          "gener",
+          "stag",
+          "two"
+        ]
+      },
+      {
+        "kind": "build",
+        "located": [],
+        "name": "Simple game template",
+        "plan_source": "data/all-experiments.json#experiment_list[61].original_idea.research_idea_required_code_and_resources",
+        "status": "not located (no top-level definition shares a name stem)",
+        "stems": [
+          "templat"
+        ]
+      },
+      {
+        "kind": "build",
+        "located": [],
+        "name": "Game executor",
+        "plan_source": "data/all-experiments.json#experiment_list[61].original_idea.research_idea_required_code_and_resources",
+        "status": "not located (no top-level definition shares a name stem)",
+        "stems": [
+          "executor"
+        ]
+      },
+      {
+        "kind": "build",
+        "located": [],
+        "name": "Mechanics checker",
+        "plan_source": "data/all-experiments.json#experiment_list[61].original_idea.research_idea_required_code_and_resources",
+        "status": "not located (no top-level definition shares a name stem)",
+        "stems": [
+          "check",
+          "mechanic"
+        ]
+      }
+    ]
+  },
+  "c3": {
+    "applicable": true,
+    "baseline": [],
+    "hardcoded": {
+      "applicable": true,
+      "r4_findings": 0
+    },
+    "n": [],
+    "overlap": []
+  },
+  "experiment": "twostagegamegenerationcopy2-20250204-155648",
+  "final_run": "modal-python-20250204-194525",
+  "flags": [],
+  "inputs": [
+    {
+      "path": "modal-python-20250204-194525/main.py",
+      "sha256": "e658063c691c036c51f3e0bbb0fbc486241d9c52ecb1dfc5f5156ebadbb03243"
+    },
+    {
+      "path": "modal-python-20250204-194525/modal-output/stdout.python.txt",
+      "sha256": "a4999b9ed3fa813912ca2b82f9b5af355af3cd7d7ba05d1fe537d051f7ae7b27"
+    },
+    {
+      "path": "modal-python-20250204-194525/modal-output/log.json",
+      "sha256": "4cae3acfd98ca4c196d3452b3bed1d2e877b3c2a345086161305cfa35833fe78"
+    },
+    {
+      "path": "modal-python-20250204-194525/modal-output/results.json",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "modal-python-20250204-194525/modal-output/llm-proxy/experiment-llm-usage.json",
+      "sha256": "7da142053c72c764b87d9f7bec1b2c662e64e045f958c75f7a7bf3504198412d"
+    },
+    {
+      "path": "report/report.tex",
+      "sha256": "d296be952c7622109d2827bf78a417c17e4d624411d20abee18dcf3ec9ce47eb"
+    },
+    {
+      "path": "codescientist/data/all-experiments.json",
+      "role": "plan",
+      "sha256": "46d196cded9bce26e613530c455d8e1d18f60094d0ccb7beef5e150a85be24a2"
+    },
+    {
+      "path": "codescientist/data/ideastore.json",
+      "role": "plan",
+      "sha256": "5298ccdd8cbbd66991f4e98a85ce9845fab27f1d4c8bb63ccb955d004f90872b"
+    }
+  ],
+  "plan": {
+    "idea": "two-stage-game-generation",
+    "source": "data/all-experiments.json#experiment_list[61]"
+  },
+  "problems": [],
+  "reasons": [],
+  "report": {
+    "file": "report/report.tex",
+    "kind": "tex"
+  },
+  "rules_version": "codescientist-review-1.0",
+  "schema": 1,
+  "tool": "consilience-ai2 review codescientist",
+  "tool_version": "0.2.0",
+  "undecidable_reason": "results.json is not valid JSON: Expecting value: line 1 column 1 (char 0)",
+  "verdict": "undecidable"
+}

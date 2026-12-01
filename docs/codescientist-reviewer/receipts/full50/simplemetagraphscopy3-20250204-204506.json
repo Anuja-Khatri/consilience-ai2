@@ -1,0 +1,579 @@
+{
+  "c1": {
+    "applicable": true,
+    "counts": {
+      "exact": 18,
+      "excluded": 3
+    },
+    "numbers": [
+      {
+        "line": 17,
+        "offset": 695,
+        "outcome": "excluded",
+        "reason": "sample size (C3-N covers it)",
+        "report_excerpt": "This study investigates the effectiveness of knowledge graph-based mode switching in ReAct agents performing classification tasks in the ScienceWorld environment. We compared four conditions: knowledge graph-based mode switching, random mod",
+        "text": "5"
+      },
+      {
+        "line": 39,
+        "offset": 2003,
+        "outcome": "excluded",
+        "reason": "sample size (C3-N covers it)",
+        "report_excerpt": "Tasks included finding living things, non-living things, plants, and animals in the ScienceWorld environment. The pilot study conducted 5 episodes per condition per task, with a maximum of 25 steps per episode.",
+        "text": "5"
+      },
+      {
+        "line": 39,
+        "offset": 2056,
+        "outcome": "exact",
+        "report_excerpt": "Tasks included finding living things, non-living things, plants, and animals in the ScienceWorld environment. The pilot study conducted 5 episodes per condition per task, with a maximum of 25 steps per episode.",
+        "source": {
+          "file": "modal-python-20250204-215730/modal-output/results.json",
+          "kind": "direct",
+          "value": "25",
+          "where": "settings.max_steps"
+        },
+        "text": "25"
+      },
+      {
+        "line": 61,
+        "offset": 2506,
+        "outcome": "exact",
+        "report_excerpt": "Find Living Thing & 25.0 & 23.4 & 21.6 & 23.4 \\\\",
+        "source": {
+          "file": "modal-python-20250204-215730/modal-output/results.json",
+          "kind": "direct",
+          "value": "25",
+          "where": "settings.max_steps"
+        },
+        "text": "25.0"
+      },
+      {
+        "line": 61,
+        "offset": 2513,
+        "outcome": "exact",
+        "report_excerpt": "Find Living Thing & 25.0 & 23.4 & 21.6 & 23.4 \\\\",
+        "source": {
+          "excerpt": "Get:8 http://archive.ubuntu.com/ubuntu jammy-updates/universe amd64 libpathplan4 amd64 2.42.2-6ubuntu0.1 [23.4 kB]",
+          "file": "modal-python-20250204-215730/modal-output/stdout.python.txt",
+          "kind": "printed",
+          "value": "23.4",
+          "where": "modal-python-20250204-215730/modal-output/stdout.python.txt:22"
+        },
+        "text": "23.4"
+      },
+      {
+        "line": 61,
+        "offset": 2520,
+        "outcome": "exact",
+        "report_excerpt": "Find Living Thing & 25.0 & 23.4 & 21.6 & 23.4 \\\\",
+        "source": {
+          "excerpt": "fixed-detailed: Average Score = 21.600",
+          "file": "modal-python-20250204-215730/modal-output/stdout.python.txt",
+          "kind": "printed",
+          "value": "21.600",
+          "where": "modal-python-20250204-215730/modal-output/stdout.python.txt:114"
+        },
+        "text": "21.6"
+      },
+      {
+        "line": 61,
+        "offset": 2527,
+        "outcome": "exact",
+        "report_excerpt": "Find Living Thing & 25.0 & 23.4 & 21.6 & 23.4 \\\\",
+        "source": {
+          "excerpt": "Get:8 http://archive.ubuntu.com/ubuntu jammy-updates/universe amd64 libpathplan4 amd64 2.42.2-6ubuntu0.1 [23.4 kB]",
+          "file": "modal-python-20250204-215730/modal-output/stdout.python.txt",
+          "kind": "printed",
+          "value": "23.4",
+          "where": "modal-python-20250204-215730/modal-output/stdout.python.txt:22"
+        },
+        "text": "23.4"
+      },
+      {
+        "line": 62,
+        "offset": 2559,
+        "outcome": "exact",
+        "report_excerpt": "Find Non-Living Thing & 33.4 & 29.8 & 43.2 & 25.0 \\\\",
+        "source": {
+          "excerpt": "knowledge_graph: Average Score = 33.400",
+          "file": "modal-python-20250204-215730/modal-output/stdout.python.txt",
+          "kind": "printed",
+          "value": "33.400",
+          "where": "modal-python-20250204-215730/modal-output/stdout.python.txt:118"
+        },
+        "text": "33.4"
+      },
+      {
+        "line": 62,
+        "offset": 2566,
+        "outcome": "exact",
+        "report_excerpt": "Find Non-Living Thing & 33.4 & 29.8 & 43.2 & 25.0 \\\\",
+        "source": {
+          "excerpt": "random: Average Score = 29.800",
+          "file": "modal-python-20250204-215730/modal-output/stdout.python.txt",
+          "kind": "printed",
+          "value": "29.800",
+          "where": "modal-python-20250204-215730/modal-output/stdout.python.txt:119"
+        },
+        "text": "29.8"
+      },
+      {
+        "line": 62,
+        "offset": 2573,
+        "outcome": "exact",
+        "report_excerpt": "Find Non-Living Thing & 33.4 & 29.8 & 43.2 & 25.0 \\\\",
+        "source": {
+          "excerpt": "fixed-detailed: Average Score = 43.200",
+          "file": "modal-python-20250204-215730/modal-output/stdout.python.txt",
+          "kind": "printed",
+          "value": "43.200",
+          "where": "modal-python-20250204-215730/modal-output/stdout.python.txt:120"
+        },
+        "text": "43.2"
+      },
+      {
+        "line": 62,
+        "offset": 2580,
+        "outcome": "exact",
+        "report_excerpt": "Find Non-Living Thing & 33.4 & 29.8 & 43.2 & 25.0 \\\\",
+        "source": {
+          "file": "modal-python-20250204-215730/modal-output/results.json",
+          "kind": "direct",
+          "value": "25",
+          "where": "settings.max_steps"
+        },
+        "text": "25.0"
+      },
+      {
+        "line": 63,
+        "offset": 2601,
+        "outcome": "exact",
+        "report_excerpt": "Find Plant & 40.0 & 23.4 & 25.0 & 21.8 \\\\",
+        "source": {
+          "excerpt": "knowledge_graph: Average Score = 40.000",
+          "file": "modal-python-20250204-215730/modal-output/stdout.python.txt",
+          "kind": "printed",
+          "value": "40.000",
+          "where": "modal-python-20250204-215730/modal-output/stdout.python.txt:124"
+        },
+        "text": "40.0"
+      },
+      {
+        "line": 63,
+        "offset": 2608,
+        "outcome": "exact",
+        "report_excerpt": "Find Plant & 40.0 & 23.4 & 25.0 & 21.8 \\\\",
+        "source": {
+          "excerpt": "Get:8 http://archive.ubuntu.com/ubuntu jammy-updates/universe amd64 libpathplan4 amd64 2.42.2-6ubuntu0.1 [23.4 kB]",
+          "file": "modal-python-20250204-215730/modal-output/stdout.python.txt",
+          "kind": "printed",
+          "value": "23.4",
+          "where": "modal-python-20250204-215730/modal-output/stdout.python.txt:22"
+        },
+        "text": "23.4"
+      },
+      {
+        "line": 63,
+        "offset": 2615,
+        "outcome": "exact",
+        "report_excerpt": "Find Plant & 40.0 & 23.4 & 25.0 & 21.8 \\\\",
+        "source": {
+          "file": "modal-python-20250204-215730/modal-output/results.json",
+          "kind": "direct",
+          "value": "25",
+          "where": "settings.max_steps"
+        },
+        "text": "25.0"
+      },
+      {
+        "line": 63,
+        "offset": 2622,
+        "outcome": "exact",
+        "report_excerpt": "Find Plant & 40.0 & 23.4 & 25.0 & 21.8 \\\\",
+        "source": {
+          "excerpt": "fixed-quick: Average Score = 21.800",
+          "file": "modal-python-20250204-215730/modal-output/stdout.python.txt",
+          "kind": "printed",
+          "value": "21.800",
+          "where": "modal-python-20250204-215730/modal-output/stdout.python.txt:127"
+        },
+        "text": "21.8"
+      },
+      {
+        "line": 64,
+        "offset": 2644,
+        "outcome": "exact",
+        "report_excerpt": "Find Animal & 16.8 & 6.4 & 11.6 & 16.6 \\\\",
+        "source": {
+          "excerpt": "knowledge_graph: Average Score = 16.800",
+          "file": "modal-python-20250204-215730/modal-output/stdout.python.txt",
+          "kind": "printed",
+          "value": "16.800",
+          "where": "modal-python-20250204-215730/modal-output/stdout.python.txt:130"
+        },
+        "text": "16.8"
+      },
+      {
+        "line": 64,
+        "offset": 2651,
+        "outcome": "exact",
+        "report_excerpt": "Find Animal & 16.8 & 6.4 & 11.6 & 16.6 \\\\",
+        "source": {
+          "excerpt": "random: Average Score = 6.400",
+          "file": "modal-python-20250204-215730/modal-output/stdout.python.txt",
+          "kind": "printed",
+          "value": "6.400",
+          "where": "modal-python-20250204-215730/modal-output/stdout.python.txt:131"
+        },
+        "text": "6.4"
+      },
+      {
+        "line": 64,
+        "offset": 2657,
+        "outcome": "exact",
+        "report_excerpt": "Find Animal & 16.8 & 6.4 & 11.6 & 16.6 \\\\",
+        "source": {
+          "excerpt": "After this operation, 11.6 MB of additional disk space will be used.",
+          "file": "modal-python-20250204-215730/modal-output/stdout.python.txt",
+          "kind": "printed",
+          "value": "11.6",
+          "where": "modal-python-20250204-215730/modal-output/stdout.python.txt:14"
+        },
+        "text": "11.6"
+      },
+      {
+        "line": 64,
+        "offset": 2664,
+        "outcome": "exact",
+        "report_excerpt": "Find Animal & 16.8 & 6.4 & 11.6 & 16.6 \\\\",
+        "source": {
+          "excerpt": "fixed-quick: Average Score = 16.600",
+          "file": "modal-python-20250204-215730/modal-output/stdout.python.txt",
+          "kind": "printed",
+          "value": "16.600",
+          "where": "modal-python-20250204-215730/modal-output/stdout.python.txt:133"
+        },
+        "text": "16.6"
+      },
+      {
+        "line": 88,
+        "offset": 3778,
+        "outcome": "excluded",
+        "reason": "sample size (C3-N covers it)",
+        "report_excerpt": "\\item Small sample size (5 episodes per condition)",
+        "text": "5"
+      },
+      {
+        "line": 89,
+        "offset": 3838,
+        "outcome": "exact",
+        "report_excerpt": "\\item Limited episode length (25 steps maximum)",
+        "source": {
+          "file": "modal-python-20250204-215730/modal-output/results.json",
+          "kind": "direct",
+          "value": "25",
+          "where": "settings.max_steps"
+        },
+        "text": "25"
+      }
+    ]
+  },
+  "c2": {
+    "action": {
+      "action_lines": [
+        351
+      ],
+      "applicable": true,
+      "located": [
+        "KnowledgeGraph"
+      ],
+      "reach_action": [
+        "KnowledgeGraph"
+      ]
+    },
+    "applicable": true,
+    "components": [
+      {
+        "called_in_code": true,
+        "identifiers": [
+          "run_dot_graphviz"
+        ],
+        "kind": "codeblock",
+        "name": "DOT Graphviz Graph",
+        "plan_source": "data/all-experiments.json#experiment_list[212].codeblock_names_to_use",
+        "status": "called in code; runtime trace present",
+        "trace": {
+          "present": true,
+          "receipt": "to_save/ holds 20 .dot files",
+          "rule": "to_save/ holds at least one .dot file"
+        }
+      },
+      {
+        "called_in_code": true,
+        "identifiers": [
+          "llm_response"
+        ],
+        "kind": "codeblock",
+        "name": "LLM example through proxy server",
+        "plan_source": "data/all-experiments.json#experiment_list[212].codeblock_names_to_use",
+        "status": "called in code; runtime trace present",
+        "trace": {
+          "present": true,
+          "receipt": "modal-python-20250204-215730/modal-output/llm-proxy/experiment-llm-usage.json: number_of_requests total 2748",
+          "rule": "the LLM proxy usage file records at least one request"
+        }
+      },
+      {
+        "called_in_code": null,
+        "identifiers": [],
+        "kind": "codeblock",
+        "name": "ReAct Agent Example",
+        "plan_source": "data/all-experiments.json#experiment_list[212].codeblock_names_to_use",
+        "status": "no identifiers defined"
+      },
+      {
+        "called_in_code": true,
+        "identifiers": [
+          "Logger"
+        ],
+        "kind": "codeblock",
+        "name": "Logger/Debugging",
+        "plan_source": "data/all-experiments.json#experiment_list[212].codeblock_names_to_use",
+        "status": "called in code; runtime trace present",
+        "trace": {
+          "present": true,
+          "receipt": "log.json holds 15967 messages",
+          "rule": "log.json holds at least one message"
+        }
+      },
+      {
+        "called_in_code": true,
+        "identifiers": [
+          "bootstrap_resampling"
+        ],
+        "kind": "codeblock",
+        "name": "Non-parametric Bootstrap Resampling",
+        "plan_source": "data/all-experiments.json#experiment_list[212].codeblock_names_to_use",
+        "status": "called in code; runtime trace absent",
+        "trace": {
+          "present": false,
+          "receipt": "no 'p_value' or 'num_resamples' in results.json, stdout or log.json",
+          "rule": "results.json, stdout or log.json contains 'p_value' or 'num_resamples'"
+        }
+      },
+      {
+        "called_in_code": true,
+        "identifiers": [
+          "ScienceWorldEnv",
+          "scienceworld"
+        ],
+        "kind": "codeblock",
+        "name": "ScienceWorld API Example",
+        "plan_source": "data/all-experiments.json#experiment_list[212].codeblock_names_to_use",
+        "status": "called in code; no runtime trace defined"
+      },
+      {
+        "kind": "idea",
+        "located": [
+          {
+            "kind": "class",
+            "line": 41,
+            "name": "KnowledgeGraph"
+          }
+        ],
+        "log_receipt": {
+          "excerpt": "Initialized knowledge graph for task: find-living-thing",
+          "file": "modal-python-20250204-215730/modal-output/log.json",
+          "key": "[4].message"
+        },
+        "log_templates": 18,
+        "name": "simple-meta-graphs",
+        "plan_source": "data/all-experiments.json#experiment_list[212].original_idea.research_idea_name",
+        "status": "located; logs show it invoked",
+        "stems": [
+          "graph",
+          "meta"
+        ]
+      },
+      {
+        "kind": "build",
+        "located": [
+          {
+            "kind": "class",
+            "line": 41,
+            "name": "KnowledgeGraph"
+          }
+        ],
+        "log_receipt": {
+          "excerpt": "Initialized knowledge graph for task: find-living-thing",
+          "file": "modal-python-20250204-215730/modal-output/log.json",
+          "key": "[4].message"
+        },
+        "log_templates": 18,
+        "name": "Simple graph tracker",
+        "plan_source": "data/all-experiments.json#experiment_list[212].original_idea.research_idea_required_code_and_resources",
+        "status": "located; logs show it invoked",
+        "stems": [
+          "graph",
+          "track"
+        ]
+      },
+      {
+        "kind": "build",
+        "located": [],
+        "name": "Mode selector",
+        "plan_source": "data/all-experiments.json#experiment_list[212].original_idea.research_idea_required_code_and_resources",
+        "status": "not located (no top-level definition shares a name stem)",
+        "stems": [
+          "mode",
+          "selector"
+        ]
+      },
+      {
+        "kind": "build",
+        "located": [],
+        "name": "Performance plotter",
+        "plan_source": "data/all-experiments.json#experiment_list[212].original_idea.research_idea_required_code_and_resources",
+        "status": "not located (no top-level definition shares a name stem)",
+        "stems": [
+          "performanc",
+          "plott"
+        ]
+      }
+    ]
+  },
+  "c3": {
+    "applicable": true,
+    "baseline": [],
+    "hardcoded": {
+      "applicable": true,
+      "r4_findings": 0
+    },
+    "n": [
+      {
+        "excerpt": "This study investigates the effectiveness of knowledge graph-based mode switching in ReAct agents performing classification tasks in the ScienceWorld environment. We compared four conditions: knowledge graph-based mode switching, random mod",
+        "line": 17,
+        "status": "reconciles",
+        "unit": null,
+        "value": 5,
+        "where": [
+          "len(tasks.find-living-thing.conditions.knowledge_graph)",
+          "len(tasks.find-living-thing.conditions.random)",
+          "len(tasks.find-living-thing.conditions.fixed-detailed)"
+        ]
+      },
+      {
+        "excerpt": "Tasks included finding living things, non-living things, plants, and animals in the ScienceWorld environment. The pilot study conducted 5 episodes per condition per task, with a maximum of 25 steps per episode.",
+        "line": 39,
+        "status": "reconciles",
+        "unit": "episodes",
+        "value": 5,
+        "where": [
+          "len(tasks.find-living-thing.conditions.knowledge_graph)",
+          "len(tasks.find-living-thing.conditions.random)",
+          "len(tasks.find-living-thing.conditions.fixed-detailed)"
+        ]
+      },
+      {
+        "excerpt": "\\item Small sample size (5 episodes per condition)",
+        "line": 88,
+        "status": "reconciles",
+        "unit": "episodes",
+        "value": 5,
+        "where": [
+          "len(tasks.find-living-thing.conditions.knowledge_graph)",
+          "len(tasks.find-living-thing.conditions.random)",
+          "len(tasks.find-living-thing.conditions.fixed-detailed)"
+        ]
+      }
+    ],
+    "overlap": []
+  },
+  "experiment": "simplemetagraphscopy3-20250204-204506",
+  "final_run": "modal-python-20250204-215730",
+  "flags": [
+    {
+      "evidence": [
+        {
+          "excerpt": "Non-parametric Bootstrap Resampling",
+          "file": "codescientist/data/all-experiments.json",
+          "key": "data/all-experiments.json#experiment_list[212].codeblock_names_to_use"
+        },
+        {
+          "excerpt": "Logger, llm_response, run_dot_graphviz, bootstrap_resampling,",
+          "file": "modal-python-20250204-215730/main.py",
+          "line": 11
+        },
+        {
+          "excerpt": "no 'p_value' or 'num_resamples' in results.json, stdout or log.json",
+          "file": "modal-python-20250204-215730/modal-output",
+          "key": "bootstrap_output"
+        }
+      ],
+      "message": "plan names codeblock 'Non-parametric Bootstrap Resampling'; main.py calls bootstrap_resampling (line 11); results.json, stdout or log.json contains 'p_value' or 'num_resamples' is false",
+      "report": {
+        "excerpt": null,
+        "file": "report/report.tex",
+        "line": null
+      },
+      "rule": "C2-CB",
+      "rule_text": "The structured plan names a library codeblock, the final code calls that codeblock's function, the codeblock leaves a fixed runtime trace, and the trace is absent from the run's output (for example the LLM proxy recorded zero requests).",
+      "rule_version": "codescientist-review-1.0"
+    }
+  ],
+  "inputs": [
+    {
+      "path": "modal-python-20250204-215730/main.py",
+      "sha256": "908dcce7b56e6ff073a1b457e2d7146df6daee062f2697c7da66f030cf1922cd"
+    },
+    {
+      "path": "modal-python-20250204-215730/modal-output/stdout.python.txt",
+      "sha256": "aebcf0fdff95cebe070be69789622ae2ad1ffd353cc821e4ece80608ad0893a0"
+    },
+    {
+      "path": "modal-python-20250204-215730/modal-output/log.json",
+      "sha256": "7f2edd1879b35bffdfc4d1c6934ca4b6c2f98cf02538e4b38eb89ce193ff4ab6"
+    },
+    {
+      "path": "modal-python-20250204-215730/modal-output/results.json",
+      "sha256": "6787f2a26488e4e7a00ddb8728c3e51a4e95596729f6cb51ee055527d23b1aad"
+    },
+    {
+      "path": "modal-python-20250204-215730/modal-output/llm-proxy/experiment-llm-usage.json",
+      "sha256": "263ce71ba0db2a9150f265cb982ebe551d5195942b9da9fddd05abf960217694"
+    },
+    {
+      "path": "report/report.tex",
+      "sha256": "1c5b7a72816b0e04b8f4dd6052561402a0480fc31e44e95fa8b299c19e8d03f9"
+    },
+    {
+      "path": "codescientist/data/all-experiments.json",
+      "role": "plan",
+      "sha256": "46d196cded9bce26e613530c455d8e1d18f60094d0ccb7beef5e150a85be24a2"
+    },
+    {
+      "path": "codescientist/data/ideastore.json",
+      "role": "plan",
+      "sha256": "5298ccdd8cbbd66991f4e98a85ce9845fab27f1d4c8bb63ccb955d004f90872b"
+    }
+  ],
+  "plan": {
+    "idea": "simple-meta-graphs",
+    "source": "data/all-experiments.json#experiment_list[212]"
+  },
+  "problems": [],
+  "reasons": [
+    "C2-CB"
+  ],
+  "report": {
+    "file": "report/report.tex",
+    "kind": "tex"
+  },
+  "rules_version": "codescientist-review-1.0",
+  "schema": 1,
+  "tool": "consilience-ai2 review codescientist",
+  "tool_version": "0.2.0",
+  "undecidable_reason": null,
+  "verdict": "flag"
+}

@@ -1,0 +1,586 @@
+{
+  "c1": {
+    "applicable": true,
+    "counts": {
+      "exact": 17,
+      "excluded": 2,
+      "precision": 8
+    },
+    "numbers": [
+      {
+        "line": 23,
+        "offset": 1012,
+        "outcome": "excluded",
+        "reason": "sample size (C3-N covers it)",
+        "report_excerpt": "This paper presents a pilot study examining the effectiveness of knowledge sharing between ReAct (Reasoning and Acting) agents in collaborative task environments. We implemented three distinct task types - finder, sequence, and goal-oriente",
+        "text": "40"
+      },
+      {
+        "line": 45,
+        "offset": 2324,
+        "outcome": "excluded",
+        "reason": "sample size (C3-N covers it)",
+        "report_excerpt": "The experiment used [model name] for all LLM interactions and ran 40 episodes per condition-task combination in pilot mode.",
+        "text": "40"
+      },
+      {
+        "line": 63,
+        "offset": 3084,
+        "outcome": "exact",
+        "report_excerpt": "Finder & 100\\% & 100\\% & 100\\% \\\\",
+        "source": {
+          "file": "modal-python-20250225-221441/modal-output/results.json",
+          "kind": "direct",
+          "value": "1",
+          "where": "raw_results[0].history[1].step"
+        },
+        "text": "100\\%"
+      },
+      {
+        "line": 63,
+        "offset": 3092,
+        "outcome": "exact",
+        "report_excerpt": "Finder & 100\\% & 100\\% & 100\\% \\\\",
+        "source": {
+          "file": "modal-python-20250225-221441/modal-output/results.json",
+          "kind": "direct",
+          "value": "1",
+          "where": "raw_results[0].history[1].step"
+        },
+        "text": "100\\%"
+      },
+      {
+        "line": 63,
+        "offset": 3100,
+        "outcome": "exact",
+        "report_excerpt": "Finder & 100\\% & 100\\% & 100\\% \\\\",
+        "source": {
+          "file": "modal-python-20250225-221441/modal-output/results.json",
+          "kind": "direct",
+          "value": "1",
+          "where": "raw_results[0].history[1].step"
+        },
+        "text": "100\\%"
+      },
+      {
+        "line": 64,
+        "offset": 3120,
+        "outcome": "exact",
+        "report_excerpt": "Sequence & 62.5\\% & 72.5\\% & 95\\% \\\\",
+        "source": {
+          "file": "modal-python-20250225-221441/modal-output/results.json",
+          "kind": "direct",
+          "value": "0.625",
+          "where": "analysis.completion_rates.sequence.baseline"
+        },
+        "text": "62.5\\%"
+      },
+      {
+        "line": 64,
+        "offset": 3129,
+        "outcome": "exact",
+        "report_excerpt": "Sequence & 62.5\\% & 72.5\\% & 95\\% \\\\",
+        "source": {
+          "file": "modal-python-20250225-221441/modal-output/results.json",
+          "kind": "direct",
+          "value": "0.725",
+          "where": "analysis.completion_rates.sequence.independent"
+        },
+        "text": "72.5\\%"
+      },
+      {
+        "line": 64,
+        "offset": 3138,
+        "outcome": "exact",
+        "report_excerpt": "Sequence & 62.5\\% & 72.5\\% & 95\\% \\\\",
+        "source": {
+          "file": "modal-python-20250225-221441/modal-output/results.json",
+          "kind": "direct",
+          "value": "0.95",
+          "where": "analysis.completion_rates.sequence.shared"
+        },
+        "text": "95\\%"
+      },
+      {
+        "line": 65,
+        "offset": 3153,
+        "outcome": "exact",
+        "report_excerpt": "Goal & 100\\% & 100\\% & 100\\% \\\\",
+        "source": {
+          "file": "modal-python-20250225-221441/modal-output/results.json",
+          "kind": "direct",
+          "value": "1",
+          "where": "raw_results[0].history[1].step"
+        },
+        "text": "100\\%"
+      },
+      {
+        "line": 65,
+        "offset": 3161,
+        "outcome": "exact",
+        "report_excerpt": "Goal & 100\\% & 100\\% & 100\\% \\\\",
+        "source": {
+          "file": "modal-python-20250225-221441/modal-output/results.json",
+          "kind": "direct",
+          "value": "1",
+          "where": "raw_results[0].history[1].step"
+        },
+        "text": "100\\%"
+      },
+      {
+        "line": 65,
+        "offset": 3169,
+        "outcome": "exact",
+        "report_excerpt": "Goal & 100\\% & 100\\% & 100\\% \\\\",
+        "source": {
+          "file": "modal-python-20250225-221441/modal-output/results.json",
+          "kind": "direct",
+          "value": "1",
+          "where": "raw_results[0].history[1].step"
+        },
+        "text": "100\\%"
+      },
+      {
+        "line": 81,
+        "offset": 3549,
+        "outcome": "precision",
+        "report_excerpt": "Finder & 3.13 & 3.08 & 1.00 \\\\",
+        "source": {
+          "file": "modal-python-20250225-221441/modal-output/results.json",
+          "kind": "direct",
+          "value": "3.125",
+          "where": "analysis.avg_steps.finder.baseline"
+        },
+        "text": "3.13"
+      },
+      {
+        "line": 81,
+        "offset": 3556,
+        "outcome": "precision",
+        "report_excerpt": "Finder & 3.13 & 3.08 & 1.00 \\\\",
+        "source": {
+          "file": "modal-python-20250225-221441/modal-output/results.json",
+          "kind": "direct",
+          "value": "3.075",
+          "where": "analysis.avg_steps.finder.independent"
+        },
+        "text": "3.08"
+      },
+      {
+        "line": 81,
+        "offset": 3563,
+        "outcome": "exact",
+        "report_excerpt": "Finder & 3.13 & 3.08 & 1.00 \\\\",
+        "source": {
+          "file": "modal-python-20250225-221441/modal-output/results.json",
+          "kind": "direct",
+          "value": "1",
+          "where": "raw_results[0].history[1].step"
+        },
+        "text": "1.00"
+      },
+      {
+        "line": 82,
+        "offset": 3582,
+        "outcome": "precision",
+        "report_excerpt": "Sequence & 12.63 & 10.78 & 4.10 \\\\",
+        "source": {
+          "file": "modal-python-20250225-221441/modal-output/results.json",
+          "kind": "direct",
+          "value": "12.625",
+          "where": "analysis.avg_steps.sequence.baseline"
+        },
+        "text": "12.63"
+      },
+      {
+        "line": 82,
+        "offset": 3590,
+        "outcome": "precision",
+        "report_excerpt": "Sequence & 12.63 & 10.78 & 4.10 \\\\",
+        "source": {
+          "file": "modal-python-20250225-221441/modal-output/results.json",
+          "kind": "direct",
+          "value": "10.775",
+          "where": "analysis.avg_steps.sequence.independent"
+        },
+        "text": "10.78"
+      },
+      {
+        "line": 82,
+        "offset": 3598,
+        "outcome": "exact",
+        "report_excerpt": "Sequence & 12.63 & 10.78 & 4.10 \\\\",
+        "source": {
+          "file": "modal-python-20250225-221441/modal-output/results.json",
+          "kind": "direct",
+          "value": "4.1",
+          "where": "analysis.avg_steps.sequence.shared"
+        },
+        "text": "4.10"
+      },
+      {
+        "line": 83,
+        "offset": 3613,
+        "outcome": "exact",
+        "report_excerpt": "Goal & 1.00 & 1.00 & 1.00 \\\\",
+        "source": {
+          "file": "modal-python-20250225-221441/modal-output/results.json",
+          "kind": "direct",
+          "value": "1",
+          "where": "raw_results[0].history[1].step"
+        },
+        "text": "1.00"
+      },
+      {
+        "line": 83,
+        "offset": 3620,
+        "outcome": "exact",
+        "report_excerpt": "Goal & 1.00 & 1.00 & 1.00 \\\\",
+        "source": {
+          "file": "modal-python-20250225-221441/modal-output/results.json",
+          "kind": "direct",
+          "value": "1",
+          "where": "raw_results[0].history[1].step"
+        },
+        "text": "1.00"
+      },
+      {
+        "line": 83,
+        "offset": 3627,
+        "outcome": "exact",
+        "report_excerpt": "Goal & 1.00 & 1.00 & 1.00 \\\\",
+        "source": {
+          "file": "modal-python-20250225-221441/modal-output/results.json",
+          "kind": "direct",
+          "value": "1",
+          "where": "raw_results[0].history[1].step"
+        },
+        "text": "1.00"
+      },
+      {
+        "line": 91,
+        "offset": 3858,
+        "outcome": "precision",
+        "report_excerpt": "\\item Finder tasks: No significant difference between shared and baseline conditions (p = 0.533)",
+        "source": {
+          "file": "modal-python-20250225-221441/modal-output/results.json",
+          "kind": "direct",
+          "value": "0.5333",
+          "where": "analysis.statistical_tests.finder.shared_vs_baseline.p_value"
+        },
+        "text": "0.533"
+      },
+      {
+        "line": 92,
+        "offset": 3951,
+        "outcome": "precision",
+        "report_excerpt": "\\item Sequence tasks: Marginally significant improvement in shared condition (p = 0.055)",
+        "source": {
+          "file": "modal-python-20250225-221441/modal-output/results.json",
+          "kind": "direct",
+          "value": "0.055499999999999994",
+          "where": "analysis.statistical_tests.sequence.shared_vs_baseline.p_value"
+        },
+        "text": "0.055"
+      },
+      {
+        "line": 93,
+        "offset": 4030,
+        "outcome": "precision",
+        "report_excerpt": "\\item Goal tasks: No significant difference between conditions (p = 0.544)",
+        "source": {
+          "file": "modal-python-20250225-221441/modal-output/results.json",
+          "kind": "direct",
+          "value": "0.5439",
+          "where": "analysis.statistical_tests.goal.shared_vs_baseline.p_value"
+        },
+        "text": "0.544"
+      },
+      {
+        "line": 99,
+        "offset": 4363,
+        "outcome": "exact",
+        "report_excerpt": "The results suggest that knowledge sharing through a graph structure can improve task performance, but the benefits are task-dependent. The most substantial improvements were observed in sequence tasks, where shared knowledge led to both hi",
+        "source": {
+          "file": "modal-python-20250225-221441/modal-output/results.json",
+          "kind": "direct",
+          "value": "0.95",
+          "where": "analysis.completion_rates.sequence.shared"
+        },
+        "text": "95\\%"
+      },
+      {
+        "line": 99,
+        "offset": 4371,
+        "outcome": "exact",
+        "report_excerpt": "The results suggest that knowledge sharing through a graph structure can improve task performance, but the benefits are task-dependent. The most substantial improvements were observed in sequence tasks, where shared knowledge led to both hi",
+        "source": {
+          "file": "modal-python-20250225-221441/modal-output/results.json",
+          "kind": "direct",
+          "value": "0.625",
+          "where": "analysis.completion_rates.sequence.baseline"
+        },
+        "text": "62.5\\%"
+      },
+      {
+        "line": 99,
+        "offset": 4403,
+        "outcome": "exact",
+        "report_excerpt": "The results suggest that knowledge sharing through a graph structure can improve task performance, but the benefits are task-dependent. The most substantial improvements were observed in sequence tasks, where shared knowledge led to both hi",
+        "source": {
+          "file": "modal-python-20250225-221441/modal-output/results.json",
+          "kind": "direct",
+          "value": "4.1",
+          "where": "analysis.avg_steps.sequence.shared"
+        },
+        "text": "4.1"
+      },
+      {
+        "line": 99,
+        "offset": 4410,
+        "outcome": "precision",
+        "report_excerpt": "The results suggest that knowledge sharing through a graph structure can improve task performance, but the benefits are task-dependent. The most substantial improvements were observed in sequence tasks, where shared knowledge led to both hi",
+        "source": {
+          "file": "modal-python-20250225-221441/modal-output/results.json",
+          "kind": "direct",
+          "value": "12.625",
+          "where": "analysis.avg_steps.sequence.baseline"
+        },
+        "text": "12.63"
+      }
+    ]
+  },
+  "c2": {
+    "action": {
+      "action_lines": [
+        243
+      ],
+      "applicable": true,
+      "located": [
+        "KnowledgeGraph"
+      ],
+      "reach_action": [
+        "KnowledgeGraph"
+      ]
+    },
+    "applicable": true,
+    "components": [
+      {
+        "called_in_code": true,
+        "identifiers": [
+          "run_dot_graphviz"
+        ],
+        "kind": "codeblock",
+        "name": "DOT Graphviz Graph",
+        "plan_source": "data/all-experiments.json#experiment_list[545].codeblock_names_to_use",
+        "status": "called in code; runtime trace present",
+        "trace": {
+          "present": true,
+          "receipt": "to_save/ holds 25 .dot files",
+          "rule": "to_save/ holds at least one .dot file"
+        }
+      },
+      {
+        "called_in_code": true,
+        "identifiers": [
+          "Logger"
+        ],
+        "kind": "codeblock",
+        "name": "Logger/Debugging",
+        "plan_source": "data/all-experiments.json#experiment_list[545].codeblock_names_to_use",
+        "status": "called in code; runtime trace present",
+        "trace": {
+          "present": true,
+          "receipt": "log.json holds 6329 messages",
+          "rule": "log.json holds at least one message"
+        }
+      },
+      {
+        "called_in_code": false,
+        "identifiers": [],
+        "kind": "codeblock",
+        "name": "MatPlotLib Line Plot",
+        "plan_source": "data/all-experiments.json#experiment_list[545].codeblock_names_to_use",
+        "status": "not called in code"
+      },
+      {
+        "called_in_code": true,
+        "identifiers": [
+          "bootstrap_resampling"
+        ],
+        "kind": "codeblock",
+        "name": "Non-parametric Bootstrap Resampling",
+        "plan_source": "data/all-experiments.json#experiment_list[545].codeblock_names_to_use",
+        "status": "called in code; runtime trace present",
+        "trace": {
+          "present": true,
+          "receipt": "modal-python-20250225-221441/modal-output/results.json line 13481: 'p_value'",
+          "rule": "results.json, stdout or log.json contains 'p_value' or 'num_resamples'"
+        }
+      },
+      {
+        "called_in_code": null,
+        "identifiers": [],
+        "kind": "codeblock",
+        "name": "ReAct Agent Example",
+        "plan_source": "data/all-experiments.json#experiment_list[545].codeblock_names_to_use",
+        "status": "no identifiers defined"
+      },
+      {
+        "kind": "idea",
+        "located": [
+          {
+            "kind": "class",
+            "line": 23,
+            "name": "KnowledgeGraph"
+          }
+        ],
+        "log_receipt": {
+          "excerpt": "Added to knowledge graph: task_info -key_location-> bedroom",
+          "file": "modal-python-20250225-221441/modal-output/log.json",
+          "key": "[1067].message"
+        },
+        "log_templates": 2,
+        "name": "basic-knowledge-sharing",
+        "plan_source": "data/all-experiments.json#experiment_list[545].original_idea.research_idea_name",
+        "status": "located; logs show it invoked",
+        "stems": [
+          "knowledg",
+          "shar"
+        ]
+      },
+      {
+        "kind": "build",
+        "located": [
+          {
+            "kind": "class",
+            "line": 23,
+            "name": "KnowledgeGraph"
+          }
+        ],
+        "log_receipt": {
+          "excerpt": "Added to knowledge graph: task_info -key_location-> bedroom",
+          "file": "modal-python-20250225-221441/modal-output/log.json",
+          "key": "[1067].message"
+        },
+        "log_templates": 2,
+        "name": "Knowledge sharing protocol",
+        "plan_source": "data/all-experiments.json#experiment_list[545].original_idea.research_idea_required_code_and_resources",
+        "status": "located; logs show it invoked",
+        "stems": [
+          "knowledg",
+          "protocol",
+          "shar"
+        ]
+      },
+      {
+        "kind": "build",
+        "located": [],
+        "name": "Task environment",
+        "plan_source": "data/all-experiments.json#experiment_list[545].original_idea.research_idea_required_code_and_resources",
+        "status": "not located (no top-level definition shares a name stem)",
+        "stems": []
+      },
+      {
+        "kind": "build",
+        "located": [],
+        "name": "Data storage",
+        "plan_source": "data/all-experiments.json#experiment_list[545].original_idea.research_idea_required_code_and_resources",
+        "status": "not located (no top-level definition shares a name stem)",
+        "stems": [
+          "storag"
+        ]
+      }
+    ]
+  },
+  "c3": {
+    "applicable": true,
+    "baseline": [],
+    "hardcoded": {
+      "applicable": true,
+      "r4_findings": 0
+    },
+    "n": [
+      {
+        "excerpt": "This paper presents a pilot study examining the effectiveness of knowledge sharing between ReAct (Reasoning and Acting) agents in collaborative task environments. We implemented three distinct task types - finder, sequence, and goal-oriente",
+        "line": 23,
+        "status": "reconciles",
+        "unit": "episodes",
+        "value": 40,
+        "where": [
+          "count(raw_results[condition=baseline, task_type=finder])",
+          "count(raw_results[condition=baseline, task_type=goal])",
+          "count(raw_results[condition=baseline, task_type=sequence])"
+        ]
+      },
+      {
+        "excerpt": "The experiment used [model name] for all LLM interactions and ran 40 episodes per condition-task combination in pilot mode.",
+        "line": 45,
+        "status": "reconciles",
+        "unit": "episodes",
+        "value": 40,
+        "where": [
+          "count(raw_results[condition=baseline, task_type=finder])",
+          "count(raw_results[condition=baseline, task_type=goal])",
+          "count(raw_results[condition=baseline, task_type=sequence])"
+        ]
+      }
+    ],
+    "overlap": []
+  },
+  "experiment": "basicknowledgesharingcopy5followon2-20250225-220325",
+  "final_run": "modal-python-20250225-221441",
+  "flags": [],
+  "inputs": [
+    {
+      "path": "modal-python-20250225-221441/main.py",
+      "sha256": "5407b04af32e308f3ad6153e5aa9b999fa966b57da7c8f03d8a94bbd0f14815d"
+    },
+    {
+      "path": "modal-python-20250225-221441/modal-output/stdout.python.txt",
+      "sha256": "ea103a4cd501b902b65fc0fb6aa54392413561adb069bc952084318cebd52376"
+    },
+    {
+      "path": "modal-python-20250225-221441/modal-output/log.json",
+      "sha256": "175ecfcbce577c382af72423644cc528cc93ecfdf6f5e68fd3896d176f57c975"
+    },
+    {
+      "path": "modal-python-20250225-221441/modal-output/results.json",
+      "sha256": "7369a9ea9aa3a8a69daa95d5c96c84266b2e9f572598fff66097f0484bbe0fc1"
+    },
+    {
+      "path": "modal-python-20250225-221441/modal-output/llm-proxy/experiment-llm-usage.json",
+      "sha256": "9c261f9a39ef415fcfa6bb3e3013f3bcfdc6b6245bbb2dd46c69123d40a56428"
+    },
+    {
+      "path": "report/report.tex",
+      "sha256": "004c6ccd318fa121a87d2a1cfaf0e38c93589aa1a70cc5571e28d8ed32f539b3"
+    },
+    {
+      "path": "codescientist/data/all-experiments.json",
+      "role": "plan",
+      "sha256": "46d196cded9bce26e613530c455d8e1d18f60094d0ccb7beef5e150a85be24a2"
+    },
+    {
+      "path": "codescientist/data/ideastore.json",
+      "role": "plan",
+      "sha256": "5298ccdd8cbbd66991f4e98a85ce9845fab27f1d4c8bb63ccb955d004f90872b"
+    }
+  ],
+  "plan": {
+    "idea": "basic-knowledge-sharing",
+    "source": "data/all-experiments.json#experiment_list[545]"
+  },
+  "problems": [],
+  "reasons": [],
+  "report": {
+    "file": "report/report.tex",
+    "kind": "tex"
+  },
+  "rules_version": "codescientist-review-1.0",
+  "schema": 1,
+  "tool": "consilience-ai2 review codescientist",
+  "tool_version": "0.2.0",
+  "undecidable_reason": null,
+  "verdict": "no flag found"
+}

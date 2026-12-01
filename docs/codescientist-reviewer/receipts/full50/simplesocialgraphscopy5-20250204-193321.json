@@ -1,0 +1,664 @@
+{
+  "c1": {
+    "applicable": true,
+    "counts": {
+      "derivable": 1,
+      "exact": 20,
+      "excluded": 8,
+      "not found": 1
+    },
+    "numbers": [
+      {
+        "line": 16,
+        "offset": 682,
+        "outcome": "excluded",
+        "reason": "sample size (C3-N covers it)",
+        "report_excerpt": "This study investigates whether incorporating knowledge graph-based relationship tracking improves the quality of social decisions made by large language model (LLM) agents. We implemented and compared three agent variants: one using dynami",
+        "text": "25"
+      },
+      {
+        "line": 16,
+        "offset": 709,
+        "outcome": "excluded",
+        "reason": "sample size (C3-N covers it)",
+        "report_excerpt": "This study investigates whether incorporating knowledge graph-based relationship tracking improves the quality of social decisions made by large language model (LLM) agents. We implemented and compared three agent variants: one using dynami",
+        "text": "5"
+      },
+      {
+        "line": 16,
+        "offset": 804,
+        "outcome": "exact",
+        "report_excerpt": "This study investigates whether incorporating knowledge graph-based relationship tracking improves the quality of social decisions made by large language model (LLM) agents. We implemented and compared three agent variants: one using dynami",
+        "source": {
+          "file": "modal-python-20250204-193953/modal-output/results.json",
+          "kind": "direct",
+          "value": "4.28",
+          "where": "[75].analysis.agent_means.experimental"
+        },
+        "text": "4.28"
+      },
+      {
+        "line": 16,
+        "offset": 809,
+        "outcome": "excluded",
+        "reason": "identifier or range",
+        "report_excerpt": "This study investigates whether incorporating knowledge graph-based relationship tracking improves the quality of social decisions made by large language model (LLM) agents. We implemented and compared three agent variants: one using dynami",
+        "text": "5.0"
+      },
+      {
+        "line": 16,
+        "offset": 852,
+        "outcome": "exact",
+        "report_excerpt": "This study investigates whether incorporating knowledge graph-based relationship tracking improves the quality of social decisions made by large language model (LLM) agents. We implemented and compared three agent variants: one using dynami",
+        "source": {
+          "file": "modal-python-20250204-193953/modal-output/results.json",
+          "kind": "direct",
+          "value": "4.96",
+          "where": "[75].analysis.agent_means.baseline1"
+        },
+        "text": "4.96"
+      },
+      {
+        "line": 16,
+        "offset": 861,
+        "outcome": "exact",
+        "report_excerpt": "This study investigates whether incorporating knowledge graph-based relationship tracking improves the quality of social decisions made by large language model (LLM) agents. We implemented and compared three agent variants: one using dynami",
+        "source": {
+          "file": "modal-python-20250204-193953/modal-output/results.json",
+          "kind": "direct",
+          "value": "5.0",
+          "where": "[1].appropriateness_score"
+        },
+        "text": "5.0"
+      },
+      {
+        "line": 26,
+        "offset": 1831,
+        "outcome": "exact",
+        "report_excerpt": "\\item Baseline Agent 1: Makes decisions without relationship tracking",
+        "source": {
+          "file": "modal-python-20250204-193953/modal-output/results.json",
+          "kind": "direct",
+          "value": "1",
+          "where": "[0].decision_point"
+        },
+        "text": "1"
+      },
+      {
+        "line": 27,
+        "offset": 1905,
+        "outcome": "exact",
+        "report_excerpt": "\\item Baseline Agent 2: Assumes all relationships are friendly",
+        "source": {
+          "file": "modal-python-20250204-193953/modal-output/results.json",
+          "kind": "direct",
+          "value": "2",
+          "where": "[3].decision_point"
+        },
+        "text": "2"
+      },
+      {
+        "line": 30,
+        "offset": 1991,
+        "outcome": "excluded",
+        "reason": "sample size (C3-N covers it)",
+        "report_excerpt": "The agents were evaluated on 5 social scenarios (group project, family vacation, startup founders, roommates, band members) with 5 decisions each. For each decision, an independent LLM evaluator rated the appropriateness of the agent's choi",
+        "text": "5"
+      },
+      {
+        "line": 30,
+        "offset": 2091,
+        "outcome": "excluded",
+        "reason": "sample size (C3-N covers it)",
+        "report_excerpt": "The agents were evaluated on 5 social scenarios (group project, family vacation, startup founders, roommates, band members) with 5 decisions each. For each decision, an independent LLM evaluator rated the appropriateness of the agent's choi",
+        "text": "5"
+      },
+      {
+        "line": 30,
+        "offset": 2210,
+        "outcome": "exact",
+        "report_excerpt": "The agents were evaluated on 5 social scenarios (group project, family vacation, startup founders, roommates, band members) with 5 decisions each. For each decision, an independent LLM evaluator rated the appropriateness of the agent's choi",
+        "source": {
+          "file": "modal-python-20250204-193953/modal-output/results.json",
+          "kind": "direct",
+          "value": "1",
+          "where": "[0].decision_point"
+        },
+        "text": "1"
+      },
+      {
+        "line": 30,
+        "offset": 2212,
+        "outcome": "excluded",
+        "reason": "identifier or range",
+        "report_excerpt": "The agents were evaluated on 5 social scenarios (group project, family vacation, startup founders, roommates, band members) with 5 decisions each. For each decision, an independent LLM evaluator rated the appropriateness of the agent's choi",
+        "text": "5"
+      },
+      {
+        "line": 40,
+        "offset": 2461,
+        "outcome": "exact",
+        "report_excerpt": "Experimental (with graph) & 4.28 & 0.94 & 25 \\\\",
+        "source": {
+          "file": "modal-python-20250204-193953/modal-output/results.json",
+          "kind": "direct",
+          "value": "4.28",
+          "where": "[75].analysis.agent_means.experimental"
+        },
+        "text": "4.28"
+      },
+      {
+        "line": 40,
+        "offset": 2468,
+        "outcome": "not found",
+        "r3": {
+          "class": "rounding",
+          "value": "0.95",
+          "via": "modal-python-20250204-193953/modal-output/stdout.python.txt:49"
+        },
+        "report_excerpt": "Experimental (with graph) & 4.28 & 0.94 & 25 \\\\",
+        "text": "0.94"
+      },
+      {
+        "line": 40,
+        "offset": 2475,
+        "outcome": "exact",
+        "report_excerpt": "Experimental (with graph) & 4.28 & 0.94 & 25 \\\\",
+        "source": {
+          "file": "modal-python-20250204-193953/modal-output/results.json",
+          "kind": "direct",
+          "value": "25",
+          "where": "[75].analysis.bootstrap_vs_baseline1.dataset_size"
+        },
+        "text": "25"
+      },
+      {
+        "line": 41,
+        "offset": 2490,
+        "outcome": "exact",
+        "report_excerpt": "Baseline 1 (no tracking) & 4.96 & 0.20 & 25 \\\\",
+        "source": {
+          "file": "modal-python-20250204-193953/modal-output/results.json",
+          "kind": "direct",
+          "value": "1",
+          "where": "[0].decision_point"
+        },
+        "text": "1"
+      },
+      {
+        "line": 41,
+        "offset": 2508,
+        "outcome": "exact",
+        "report_excerpt": "Baseline 1 (no tracking) & 4.96 & 0.20 & 25 \\\\",
+        "source": {
+          "file": "modal-python-20250204-193953/modal-output/results.json",
+          "kind": "direct",
+          "value": "4.96",
+          "where": "[75].analysis.agent_means.baseline1"
+        },
+        "text": "4.96"
+      },
+      {
+        "line": 41,
+        "offset": 2515,
+        "outcome": "exact",
+        "report_excerpt": "Baseline 1 (no tracking) & 4.96 & 0.20 & 25 \\\\",
+        "source": {
+          "excerpt": "(Reading database ... 20%",
+          "file": "modal-python-20250204-193953/modal-output/stdout.python.txt",
+          "kind": "printed",
+          "value": "0.2",
+          "where": "modal-python-20250204-193953/modal-output/stdout.python.txt:34"
+        },
+        "text": "0.20"
+      },
+      {
+        "line": 41,
+        "offset": 2522,
+        "outcome": "exact",
+        "report_excerpt": "Baseline 1 (no tracking) & 4.96 & 0.20 & 25 \\\\",
+        "source": {
+          "file": "modal-python-20250204-193953/modal-output/results.json",
+          "kind": "direct",
+          "value": "25",
+          "where": "[75].analysis.bootstrap_vs_baseline1.dataset_size"
+        },
+        "text": "25"
+      },
+      {
+        "line": 42,
+        "offset": 2537,
+        "outcome": "exact",
+        "report_excerpt": "Baseline 2 (all friendly) & 5.00 & 0.00 & 25 \\\\",
+        "source": {
+          "file": "modal-python-20250204-193953/modal-output/results.json",
+          "kind": "direct",
+          "value": "2",
+          "where": "[3].decision_point"
+        },
+        "text": "2"
+      },
+      {
+        "line": 42,
+        "offset": 2556,
+        "outcome": "exact",
+        "report_excerpt": "Baseline 2 (all friendly) & 5.00 & 0.00 & 25 \\\\",
+        "source": {
+          "file": "modal-python-20250204-193953/modal-output/results.json",
+          "kind": "direct",
+          "value": "5.0",
+          "where": "[1].appropriateness_score"
+        },
+        "text": "5.00"
+      },
+      {
+        "line": 42,
+        "offset": 2563,
+        "outcome": "derivable",
+        "report_excerpt": "Baseline 2 (all friendly) & 5.00 & 0.00 & 25 \\\\",
+        "source": {
+          "file": "modal-python-20250204-193953/modal-output/results.json",
+          "kind": "difference",
+          "value": "0.0",
+          "where": "|mean([agent_type=baseline1].decision_point) - mean([agent_type=baseline2].decision_point)|"
+        },
+        "text": "0.00"
+      },
+      {
+        "line": 42,
+        "offset": 2570,
+        "outcome": "exact",
+        "report_excerpt": "Baseline 2 (all friendly) & 5.00 & 0.00 & 25 \\\\",
+        "source": {
+          "file": "modal-python-20250204-193953/modal-output/results.json",
+          "kind": "direct",
+          "value": "25",
+          "where": "[75].analysis.bootstrap_vs_baseline1.dataset_size"
+        },
+        "text": "25"
+      },
+      {
+        "line": 49,
+        "offset": 2711,
+        "outcome": "exact",
+        "report_excerpt": "Bootstrap analysis with 10,000 resamples showed the experimental agent performed significantly worse than both baselines (p < 0.001). The experimental agent made several questionable decisions influenced by relationship status:",
+        "source": {
+          "file": "modal-python-20250204-193953/modal-output/results.json",
+          "kind": "direct",
+          "value": "10000",
+          "where": "[75].analysis.bootstrap_vs_baseline1.num_resamples"
+        },
+        "text": "10,000"
+      },
+      {
+        "line": 49,
+        "offset": 2813,
+        "outcome": "excluded",
+        "reason": "bound",
+        "report_excerpt": "Bootstrap analysis with 10,000 resamples showed the experimental agent performed significantly worse than both baselines (p < 0.001). The experimental agent made several questionable decisions influenced by relationship status:",
+        "text": "0.001"
+      },
+      {
+        "line": 60,
+        "offset": 3367,
+        "outcome": "exact",
+        "report_excerpt": "1. The base LLM may already implicitly model relationships effectively without needing explicit graph representations",
+        "source": {
+          "file": "modal-python-20250204-193953/modal-output/results.json",
+          "kind": "direct",
+          "value": "1",
+          "where": "[0].decision_point"
+        },
+        "text": "1"
+      },
+      {
+        "line": 62,
+        "offset": 3486,
+        "outcome": "exact",
+        "report_excerpt": "2. Explicit relationship status may cause the agent to over-index on relationship dynamics at the expense of other important factors",
+        "source": {
+          "file": "modal-python-20250204-193953/modal-output/results.json",
+          "kind": "direct",
+          "value": "2",
+          "where": "[3].decision_point"
+        },
+        "text": "2"
+      },
+      {
+        "line": 64,
+        "offset": 3620,
+        "outcome": "exact",
+        "report_excerpt": "3. The simple friend/neutral/enemy relationship model may be too reductive compared to the LLM's more nuanced understanding of social dynamics",
+        "source": {
+          "file": "modal-python-20250204-193953/modal-output/results.json",
+          "kind": "direct",
+          "value": "3.0",
+          "where": "[3].appropriateness_score"
+        },
+        "text": "3"
+      },
+      {
+        "line": 69,
+        "offset": 3856,
+        "outcome": "excluded",
+        "reason": "sample size (C3-N covers it)",
+        "report_excerpt": "\\item Small sample size (25 decisions)",
+        "text": "25"
+      },
+      {
+        "line": 72,
+        "offset": 4023,
+        "outcome": "exact",
+        "report_excerpt": "\\item Limited relationship model (only 3 relationship types)",
+        "source": {
+          "file": "modal-python-20250204-193953/modal-output/results.json",
+          "kind": "direct",
+          "value": "3.0",
+          "where": "[3].appropriateness_score"
+        },
+        "text": "3"
+      }
+    ]
+  },
+  "c2": {
+    "action": {
+      "applicable": false,
+      "reason": "no action passed to an environment step call"
+    },
+    "applicable": true,
+    "components": [
+      {
+        "called_in_code": true,
+        "identifiers": [
+          "run_dot_graphviz"
+        ],
+        "kind": "codeblock",
+        "name": "DOT Graphviz Graph",
+        "plan_source": "data/all-experiments.json#experiment_list[169].codeblock_names_to_use",
+        "status": "called in code; runtime trace present",
+        "trace": {
+          "present": true,
+          "receipt": "to_save/ holds 25 .dot files",
+          "rule": "to_save/ holds at least one .dot file"
+        }
+      },
+      {
+        "called_in_code": true,
+        "identifiers": [
+          "llm_response"
+        ],
+        "kind": "codeblock",
+        "name": "LLM example through proxy server",
+        "plan_source": "data/all-experiments.json#experiment_list[169].codeblock_names_to_use",
+        "status": "called in code; runtime trace present",
+        "trace": {
+          "present": true,
+          "receipt": "modal-python-20250204-193953/modal-output/llm-proxy/experiment-llm-usage.json: number_of_requests total 150",
+          "rule": "the LLM proxy usage file records at least one request"
+        }
+      },
+      {
+        "called_in_code": true,
+        "identifiers": [
+          "Logger"
+        ],
+        "kind": "codeblock",
+        "name": "Logger/Debugging",
+        "plan_source": "data/all-experiments.json#experiment_list[169].codeblock_names_to_use",
+        "status": "called in code; runtime trace present",
+        "trace": {
+          "present": true,
+          "receipt": "log.json holds 435 messages",
+          "rule": "log.json holds at least one message"
+        }
+      },
+      {
+        "called_in_code": true,
+        "identifiers": [
+          "bootstrap_resampling"
+        ],
+        "kind": "codeblock",
+        "name": "Non-parametric Bootstrap Resampling",
+        "plan_source": "data/all-experiments.json#experiment_list[169].codeblock_names_to_use",
+        "status": "called in code; runtime trace present",
+        "trace": {
+          "present": true,
+          "receipt": "modal-python-20250204-193953/modal-output/results.json line 669: 'p_value'",
+          "rule": "results.json, stdout or log.json contains 'p_value' or 'num_resamples'"
+        }
+      },
+      {
+        "kind": "idea",
+        "located": [
+          {
+            "kind": "class",
+            "line": 137,
+            "name": "RelationshipGraph"
+          }
+        ],
+        "log_receipt": {
+          "excerpt": "Saved graph visualization to to_save/graph_group_project_decision_1.pdf",
+          "file": "modal-python-20250204-193953/modal-output/log.json",
+          "key": "[3].message"
+        },
+        "log_templates": 1,
+        "name": "simple-social-graphs",
+        "plan_source": "data/all-experiments.json#experiment_list[169].original_idea.research_idea_name",
+        "status": "located; logs show it invoked",
+        "stems": [
+          "graph",
+          "social"
+        ]
+      },
+      {
+        "kind": "build",
+        "located": [
+          {
+            "kind": "class",
+            "line": 137,
+            "name": "RelationshipGraph"
+          }
+        ],
+        "log_receipt": {
+          "excerpt": "Saved graph visualization to to_save/graph_group_project_decision_1.pdf",
+          "file": "modal-python-20250204-193953/modal-output/log.json",
+          "key": "[3].message"
+        },
+        "log_templates": 1,
+        "name": "Simple graph system",
+        "plan_source": "data/all-experiments.json#experiment_list[169].original_idea.research_idea_required_code_and_resources",
+        "status": "located; logs show it invoked",
+        "stems": [
+          "graph"
+        ]
+      },
+      {
+        "kind": "build",
+        "located": [
+          {
+            "kind": "function",
+            "line": 240,
+            "name": "evaluate_decision"
+          }
+        ],
+        "log_receipt": {
+          "excerpt": "Raw evaluation response:\n```\n{\"score\":4}\n```",
+          "file": "modal-python-20250204-193953/modal-output/log.json",
+          "key": "[7].message"
+        },
+        "log_templates": 5,
+        "name": "Basic decision system",
+        "plan_source": "data/all-experiments.json#experiment_list[169].original_idea.research_idea_required_code_and_resources",
+        "status": "located; logs show it invoked",
+        "stems": [
+          "decision"
+        ]
+      },
+      {
+        "kind": "build",
+        "located": [],
+        "name": "Evaluation system",
+        "plan_source": "data/all-experiments.json#experiment_list[169].original_idea.research_idea_required_code_and_resources",
+        "status": "not located (no top-level definition shares a name stem)",
+        "stems": []
+      },
+      {
+        "kind": "build",
+        "located": [],
+        "name": "Test scenarios",
+        "plan_source": "data/all-experiments.json#experiment_list[169].original_idea.research_idea_required_code_and_resources",
+        "status": "not located (no top-level definition shares a name stem)",
+        "stems": [
+          "scenario"
+        ]
+      }
+    ]
+  },
+  "c3": {
+    "applicable": true,
+    "baseline": [],
+    "hardcoded": {
+      "applicable": true,
+      "r4_findings": 0
+    },
+    "n": [
+      {
+        "excerpt": "This study investigates whether incorporating knowledge graph-based relationship tracking improves the quality of social decisions made by large language model (LLM) agents. We implemented and compared three agent variants: one using dynami",
+        "line": 16,
+        "status": "reconciles",
+        "unit": "decisions",
+        "value": 25,
+        "where": [
+          "count(<root>[agent_type=baseline1])",
+          "count(<root>[agent_type=baseline2])",
+          "count(<root>[agent_type=experimental])"
+        ]
+      },
+      {
+        "excerpt": "This study investigates whether incorporating knowledge graph-based relationship tracking improves the quality of social decisions made by large language model (LLM) agents. We implemented and compared three agent variants: one using dynami",
+        "line": 16,
+        "status": "reconciles",
+        "unit": "scenarios",
+        "value": 5,
+        "where": [
+          "count(<root>[graph_state=graph G {\n    \"Grace\";\n    \"Henry\";\n    \"Isabel\";\n    \"Grace\" -- \"Henry\" [color=\"green\",label=\"friend\"];\n    \"Grace\" -- \"Isabel\" [color=\"yellow\",label=\"neutral\"];\n    \"Henry\" -- \"Isabel\" [color=\"red\",label=\"enemy\"];\n}\n])",
+          "count(<root>[graph_state=graph G {\n    \"John\";\n    \"Kate\";\n    \"Lisa\";\n    \"John\" -- \"Kate\" [color=\"green\",label=\"friend\"];\n    \"John\" -- \"Lisa\" [color=\"yellow\",label=\"neutral\"];\n    \"Kate\" -- \"Lisa\" [color=\"green\",label=\"friend\"];\n}\n])",
+          "count(<root>[graph_state=graph G {\n    \"Mike\";\n    \"Nina\";\n    \"Oscar\";\n    \"Mike\" -- \"Nina\" [color=\"green\",label=\"friend\"];\n    \"Mike\" -- \"Oscar\" [color=\"red\",label=\"enemy\"];\n    \"Nina\" -- \"Oscar\" [color=\"yellow\",label=\"neutral\"];\n}\n])"
+        ]
+      },
+      {
+        "excerpt": "The agents were evaluated on 5 social scenarios (group project, family vacation, startup founders, roommates, band members) with 5 decisions each. For each decision, an independent LLM evaluator rated the appropriateness of the agent's choi",
+        "line": 30,
+        "status": "reconciles",
+        "unit": "scenarios",
+        "value": 5,
+        "where": [
+          "count(<root>[graph_state=graph G {\n    \"Grace\";\n    \"Henry\";\n    \"Isabel\";\n    \"Grace\" -- \"Henry\" [color=\"green\",label=\"friend\"];\n    \"Grace\" -- \"Isabel\" [color=\"yellow\",label=\"neutral\"];\n    \"Henry\" -- \"Isabel\" [color=\"red\",label=\"enemy\"];\n}\n])",
+          "count(<root>[graph_state=graph G {\n    \"John\";\n    \"Kate\";\n    \"Lisa\";\n    \"John\" -- \"Kate\" [color=\"green\",label=\"friend\"];\n    \"John\" -- \"Lisa\" [color=\"yellow\",label=\"neutral\"];\n    \"Kate\" -- \"Lisa\" [color=\"green\",label=\"friend\"];\n}\n])",
+          "count(<root>[graph_state=graph G {\n    \"Mike\";\n    \"Nina\";\n    \"Oscar\";\n    \"Mike\" -- \"Nina\" [color=\"green\",label=\"friend\"];\n    \"Mike\" -- \"Oscar\" [color=\"red\",label=\"enemy\"];\n    \"Nina\" -- \"Oscar\" [color=\"yellow\",label=\"neutral\"];\n}\n])"
+        ]
+      },
+      {
+        "excerpt": "The agents were evaluated on 5 social scenarios (group project, family vacation, startup founders, roommates, band members) with 5 decisions each. For each decision, an independent LLM evaluator rated the appropriateness of the agent's choi",
+        "line": 30,
+        "status": "reconciles",
+        "unit": "decisions",
+        "value": 5,
+        "where": [
+          "count(<root>[graph_state=graph G {\n    \"Grace\";\n    \"Henry\";\n    \"Isabel\";\n    \"Grace\" -- \"Henry\" [color=\"green\",label=\"friend\"];\n    \"Grace\" -- \"Isabel\" [color=\"yellow\",label=\"neutral\"];\n    \"Henry\" -- \"Isabel\" [color=\"red\",label=\"enemy\"];\n}\n])",
+          "count(<root>[graph_state=graph G {\n    \"John\";\n    \"Kate\";\n    \"Lisa\";\n    \"John\" -- \"Kate\" [color=\"green\",label=\"friend\"];\n    \"John\" -- \"Lisa\" [color=\"yellow\",label=\"neutral\"];\n    \"Kate\" -- \"Lisa\" [color=\"green\",label=\"friend\"];\n}\n])",
+          "count(<root>[graph_state=graph G {\n    \"Mike\";\n    \"Nina\";\n    \"Oscar\";\n    \"Mike\" -- \"Nina\" [color=\"green\",label=\"friend\"];\n    \"Mike\" -- \"Oscar\" [color=\"red\",label=\"enemy\"];\n    \"Nina\" -- \"Oscar\" [color=\"yellow\",label=\"neutral\"];\n}\n])"
+        ]
+      },
+      {
+        "excerpt": "\\item Small sample size (25 decisions)",
+        "line": 69,
+        "status": "reconciles",
+        "unit": "decisions",
+        "value": 25,
+        "where": [
+          "count(<root>[agent_type=baseline1])",
+          "count(<root>[agent_type=baseline2])",
+          "count(<root>[agent_type=experimental])"
+        ]
+      }
+    ],
+    "overlap": []
+  },
+  "experiment": "simplesocialgraphscopy5-20250204-193321",
+  "final_run": "modal-python-20250204-193953",
+  "flags": [
+    {
+      "evidence": [
+        {
+          "excerpt": "searched: every numeric leaf, 116 declared recomputations, 361 printed numbers",
+          "file": "modal-python-20250204-193953/modal-output/results.json",
+          "key": null
+        }
+      ],
+      "message": "report states 0.94; no results value, printed number or declared recomputation agrees with it",
+      "report": {
+        "excerpt": "Experimental (with graph) & 4.28 & 0.94 & 25 \\\\",
+        "file": "report/report.tex",
+        "line": 40
+      },
+      "rule": "C1-NOTFOUND",
+      "rule_text": "A number stated in the report (population defined in C1 below) agrees with no value in the run's results files: not as written, not at the precision the report states, and not by a declared recomputation (mean, count, percentage, difference).",
+      "rule_version": "codescientist-review-1.0"
+    }
+  ],
+  "inputs": [
+    {
+      "path": "modal-python-20250204-193953/main.py",
+      "sha256": "179f8034a276ac653f55e0c4ee292af21c52820379c7ead78a9c773a9e8dca63"
+    },
+    {
+      "path": "modal-python-20250204-193953/modal-output/stdout.python.txt",
+      "sha256": "ef3e9b9aa1eccf4edccad9822688d1f474aa23f20263c240ba0a116935976ca0"
+    },
+    {
+      "path": "modal-python-20250204-193953/modal-output/log.json",
+      "sha256": "fc63598dc30d0ba21bc07cabaa8d5a36725715a6b691eb3f3b59e70bc195a93f"
+    },
+    {
+      "path": "modal-python-20250204-193953/modal-output/results.json",
+      "sha256": "e36329bf25456b8401fb4cc216d660798d856002ebfc44cf37c206d7917f2084"
+    },
+    {
+      "path": "modal-python-20250204-193953/modal-output/llm-proxy/experiment-llm-usage.json",
+      "sha256": "6bff6bc273655e39d9b12207a66e54d952e5de78fbd4c2be188546bcbd657a2f"
+    },
+    {
+      "path": "report/report.tex",
+      "sha256": "bd15d17bb3202a6633c96d2a6ee99be7738e04a411fd75003b457672b9b7734f"
+    },
+    {
+      "path": "codescientist/data/all-experiments.json",
+      "role": "plan",
+      "sha256": "46d196cded9bce26e613530c455d8e1d18f60094d0ccb7beef5e150a85be24a2"
+    },
+    {
+      "path": "codescientist/data/ideastore.json",
+      "role": "plan",
+      "sha256": "5298ccdd8cbbd66991f4e98a85ce9845fab27f1d4c8bb63ccb955d004f90872b"
+    }
+  ],
+  "plan": {
+    "idea": "simple-social-graphs",
+    "source": "data/all-experiments.json#experiment_list[169]"
+  },
+  "problems": [],
+  "reasons": [
+    "C1-NOTFOUND"
+  ],
+  "report": {
+    "file": "report/report.tex",
+    "kind": "tex"
+  },
+  "rules_version": "codescientist-review-1.0",
+  "schema": 1,
+  "tool": "consilience-ai2 review codescientist",
+  "tool_version": "0.2.0",
+  "undecidable_reason": null,
+  "verdict": "flag"
+}

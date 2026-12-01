@@ -1,0 +1,644 @@
+{
+  "c1": {
+    "applicable": true,
+    "counts": {
+      "derivable": 3,
+      "exact": 12,
+      "excluded": 3,
+      "not found": 2,
+      "precision": 7
+    },
+    "numbers": [
+      {
+        "line": 22,
+        "offset": 944,
+        "outcome": "excluded",
+        "reason": "sample size (C3-N covers it)",
+        "report_excerpt": "This paper evaluates whether Large Language Model (LLM) verification can improve the accuracy of automatically extracted knowledge graphs in text-based game environments. Using a controlled experiment in the CookingWorld domain, we compare ",
+        "text": "10"
+      },
+      {
+        "line": 22,
+        "offset": 1030,
+        "outcome": "precision",
+        "report_excerpt": "This paper evaluates whether Large Language Model (LLM) verification can improve the accuracy of automatically extracted knowledge graphs in text-based game environments. Using a controlled experiment in the CookingWorld domain, we compare ",
+        "source": {
+          "file": "modal-python-20250204-153813/modal-output/results.json",
+          "kind": "direct",
+          "value": "0.8194444444444444",
+          "where": "experimental_metrics[9].verification_stats.verification_rate"
+        },
+        "text": "81.9\\%"
+      },
+      {
+        "line": 22,
+        "offset": 1095,
+        "outcome": "excluded",
+        "reason": "bound",
+        "report_excerpt": "This paper evaluates whether Large Language Model (LLM) verification can improve the accuracy of automatically extracted knowledge graphs in text-based game environments. Using a controlled experiment in the CookingWorld domain, we compare ",
+        "text": "0.001"
+      },
+      {
+        "line": 36,
+        "offset": 1917,
+        "outcome": "exact",
+        "report_excerpt": "The experiment used CookingWorld from TextWorldExpress with parameters: numLocations=3, numIngredients=2, numDistractorItems=2, includeDoors=0. We ran 10 episodes of 30 steps each (PILOT mode).",
+        "source": {
+          "file": "modal-python-20250204-153813/modal-output/results.json",
+          "kind": "direct",
+          "value": "3",
+          "where": "experimental_metrics[6].verification_stats.verified_incorrect"
+        },
+        "text": "3"
+      },
+      {
+        "line": 36,
+        "offset": 1935,
+        "outcome": "exact",
+        "report_excerpt": "The experiment used CookingWorld from TextWorldExpress with parameters: numLocations=3, numIngredients=2, numDistractorItems=2, includeDoors=0. We ran 10 episodes of 30 steps each (PILOT mode).",
+        "source": {
+          "file": "modal-python-20250204-153813/modal-output/results.json",
+          "kind": "direct",
+          "value": "2",
+          "where": "experiment_params.seeds[1]"
+        },
+        "text": "2"
+      },
+      {
+        "line": 36,
+        "offset": 1957,
+        "outcome": "exact",
+        "report_excerpt": "The experiment used CookingWorld from TextWorldExpress with parameters: numLocations=3, numIngredients=2, numDistractorItems=2, includeDoors=0. We ran 10 episodes of 30 steps each (PILOT mode).",
+        "source": {
+          "file": "modal-python-20250204-153813/modal-output/results.json",
+          "kind": "direct",
+          "value": "2",
+          "where": "experiment_params.seeds[1]"
+        },
+        "text": "2"
+      },
+      {
+        "line": 36,
+        "offset": 1973,
+        "outcome": "exact",
+        "report_excerpt": "The experiment used CookingWorld from TextWorldExpress with parameters: numLocations=3, numIngredients=2, numDistractorItems=2, includeDoors=0. We ran 10 episodes of 30 steps each (PILOT mode).",
+        "source": {
+          "file": "modal-python-20250204-153813/modal-output/results.json",
+          "kind": "direct",
+          "value": "0.0",
+          "where": "baseline_metrics[0].score"
+        },
+        "text": "0"
+      },
+      {
+        "line": 36,
+        "offset": 1983,
+        "outcome": "exact",
+        "report_excerpt": "The experiment used CookingWorld from TextWorldExpress with parameters: numLocations=3, numIngredients=2, numDistractorItems=2, includeDoors=0. We ran 10 episodes of 30 steps each (PILOT mode).",
+        "source": {
+          "file": "modal-python-20250204-153813/modal-output/results.json",
+          "kind": "direct",
+          "value": "10",
+          "where": "baseline_metrics[5].steps"
+        },
+        "text": "10"
+      },
+      {
+        "line": 36,
+        "offset": 1998,
+        "outcome": "exact",
+        "report_excerpt": "The experiment used CookingWorld from TextWorldExpress with parameters: numLocations=3, numIngredients=2, numDistractorItems=2, includeDoors=0. We ran 10 episodes of 30 steps each (PILOT mode).",
+        "source": {
+          "file": "modal-python-20250204-153813/modal-output/results.json",
+          "kind": "direct",
+          "value": "30",
+          "where": "baseline_metrics[0].steps"
+        },
+        "text": "30"
+      },
+      {
+        "line": 52,
+        "offset": 2590,
+        "outcome": "exact",
+        "report_excerpt": "\\item Total triples verified: 1,108",
+        "source": {
+          "file": "modal-python-20250204-153813/modal-output/results.json",
+          "kind": "direct",
+          "value": "1108",
+          "where": "aggregate_verification_stats.total_triples"
+        },
+        "text": "1,108"
+      },
+      {
+        "line": 53,
+        "offset": 2626,
+        "outcome": "exact",
+        "report_excerpt": "\\item Correctly verified: 875 (79.0\\%)",
+        "source": {
+          "file": "modal-python-20250204-153813/modal-output/results.json",
+          "kind": "direct",
+          "value": "875",
+          "where": "aggregate_verification_stats.verified_correct"
+        },
+        "text": "875"
+      },
+      {
+        "line": 53,
+        "offset": 2631,
+        "outcome": "derivable",
+        "report_excerpt": "\\item Correctly verified: 875 (79.0\\%)",
+        "source": {
+          "file": "modal-python-20250204-153813/modal-output/results.json",
+          "kind": "percentage",
+          "value": "0.7897111913357400722021660650",
+          "where": "aggregate_verification_stats.verified_correct / aggregate_verification_stats.total_triples"
+        },
+        "text": "79.0\\%"
+      },
+      {
+        "line": 54,
+        "offset": 2670,
+        "outcome": "exact",
+        "report_excerpt": "\\item Incorrect/corrected: 233 (21.0\\%)",
+        "source": {
+          "file": "modal-python-20250204-153813/modal-output/results.json",
+          "kind": "direct",
+          "value": "233",
+          "where": "aggregate_verification_stats.verified_incorrect"
+        },
+        "text": "233"
+      },
+      {
+        "line": 54,
+        "offset": 2675,
+        "outcome": "exact",
+        "report_excerpt": "\\item Incorrect/corrected: 233 (21.0\\%)",
+        "source": {
+          "file": "modal-python-20250204-153813/modal-output/results.json",
+          "kind": "direct",
+          "value": "21",
+          "where": "experimental_metrics[4].graph_metrics.num_nodes"
+        },
+        "text": "21.0\\%"
+      },
+      {
+        "line": 55,
+        "offset": 2720,
+        "outcome": "precision",
+        "report_excerpt": "\\item Average verification rate: 79.5\\%",
+        "source": {
+          "file": "modal-python-20250204-153813/modal-output/results.json",
+          "kind": "direct",
+          "value": "0.7946685892679518",
+          "where": "aggregate_verification_stats.avg_verification_rate"
+        },
+        "text": "79.5\\%"
+      },
+      {
+        "line": 69,
+        "offset": 3038,
+        "outcome": "derivable",
+        "report_excerpt": "Nodes & 40.2 & 32.5 \\\\",
+        "source": {
+          "file": "modal-python-20250204-153813/modal-output/results.json",
+          "kind": "mean",
+          "value": "40.2",
+          "where": "mean(baseline_metrics[*].graph_metrics.num_nodes)"
+        },
+        "text": "40.2"
+      },
+      {
+        "line": 69,
+        "offset": 3045,
+        "outcome": "not found",
+        "r3": {
+          "class": "rounding",
+          "value": "32.4",
+          "via": "mean(experimental_metrics[*].graph_metrics.num_nodes)"
+        },
+        "report_excerpt": "Nodes & 40.2 & 32.5 \\\\",
+        "text": "32.5"
+      },
+      {
+        "line": 70,
+        "offset": 3061,
+        "outcome": "derivable",
+        "report_excerpt": "Edges & 54.5 & 44.3 \\\\",
+        "source": {
+          "file": "modal-python-20250204-153813/modal-output/results.json",
+          "kind": "mean",
+          "value": "54.5",
+          "where": "mean(baseline_metrics[*].graph_size)"
+        },
+        "text": "54.5"
+      },
+      {
+        "line": 70,
+        "offset": 3068,
+        "outcome": "exact",
+        "report_excerpt": "Edges & 54.5 & 44.3 \\\\",
+        "source": {
+          "excerpt": "Get:13 http://archive.ubuntu.com/ubuntu jammy/universe amd64 libgts-bin amd64 0.7.6+darcs121130-5 [44.3 kB]",
+          "file": "modal-python-20250204-153813/modal-output/stdout.python.txt",
+          "kind": "printed",
+          "value": "44.3",
+          "where": "modal-python-20250204-153813/modal-output/stdout.python.txt:27"
+        },
+        "text": "44.3"
+      },
+      {
+        "line": 71,
+        "offset": 3086,
+        "outcome": "precision",
+        "report_excerpt": "Density & 0.034 & 0.042 \\\\",
+        "source": {
+          "file": "modal-python-20250204-153813/modal-output/results.json",
+          "kind": "direct",
+          "value": "0.03434343434343434",
+          "where": "baseline_metrics[1].graph_metrics.density"
+        },
+        "text": "0.034"
+      },
+      {
+        "line": 71,
+        "offset": 3094,
+        "outcome": "not found",
+        "r3": {
+          "class": "true mismatch"
+        },
+        "report_excerpt": "Density & 0.034 & 0.042 \\\\",
+        "text": "0.042"
+      },
+      {
+        "line": 77,
+        "offset": 3192,
+        "outcome": "exact",
+        "report_excerpt": "Bootstrap analysis (10,000 resamples) showed significantly better game performance with LLM verification:",
+        "source": {
+          "file": "modal-python-20250204-153813/modal-output/results.json",
+          "kind": "direct",
+          "value": "10000",
+          "where": "bootstrap_analysis.num_resamples"
+        },
+        "text": "10,000"
+      },
+      {
+        "line": 79,
+        "offset": 3325,
+        "outcome": "precision",
+        "report_excerpt": "\\item Baseline mean score: 0.067",
+        "source": {
+          "file": "modal-python-20250204-153813/modal-output/results.json",
+          "kind": "direct",
+          "value": "0.06666666666666667",
+          "where": "bootstrap_analysis.mean_baseline"
+        },
+        "text": "0.067"
+      },
+      {
+        "line": 80,
+        "offset": 3366,
+        "outcome": "precision",
+        "report_excerpt": "\\item Experimental mean score: 0.152",
+        "source": {
+          "file": "modal-python-20250204-153813/modal-output/results.json",
+          "kind": "direct",
+          "value": "0.15178571428571427",
+          "where": "bootstrap_analysis.mean_experimental"
+        },
+        "text": "0.152"
+      },
+      {
+        "line": 81,
+        "offset": 3391,
+        "outcome": "precision",
+        "report_excerpt": "\\item p-value: 0.001",
+        "source": {
+          "file": "modal-python-20250204-153813/modal-output/results.json",
+          "kind": "direct",
+          "value": "0.0010000000000000009",
+          "where": "bootstrap_analysis.p_value"
+        },
+        "text": "0.001"
+      },
+      {
+        "line": 89,
+        "offset": 3632,
+        "outcome": "precision",
+        "report_excerpt": "\\item High verification rate (79.5\\%) indicating effective error detection",
+        "source": {
+          "file": "modal-python-20250204-153813/modal-output/results.json",
+          "kind": "direct",
+          "value": "0.7946685892679518",
+          "where": "aggregate_verification_stats.avg_verification_rate"
+        },
+        "text": "79.5\\%"
+      },
+      {
+        "line": 97,
+        "offset": 3946,
+        "outcome": "excluded",
+        "reason": "sample size (C3-N covers it)",
+        "report_excerpt": "\\item Small sample size (10 episodes) limits statistical power",
+        "text": "10"
+      }
+    ]
+  },
+  "c2": {
+    "action": {
+      "action_lines": [
+        226,
+        257
+      ],
+      "applicable": true,
+      "located": [
+        "VerificationStats",
+        "KnowledgeGraph",
+        "verify_triple"
+      ],
+      "reach_action": []
+    },
+    "applicable": true,
+    "components": [
+      {
+        "called_in_code": true,
+        "identifiers": [
+          "llm_response"
+        ],
+        "kind": "codeblock",
+        "name": "LLM example through proxy server",
+        "plan_source": "data/all-experiments.json#experiment_list[12].codeblock_names_to_use",
+        "status": "called in code; runtime trace present",
+        "trace": {
+          "present": true,
+          "receipt": "modal-python-20250204-153813/modal-output/llm-proxy/experiment-llm-usage.json: number_of_requests total 1630",
+          "rule": "the LLM proxy usage file records at least one request"
+        }
+      },
+      {
+        "called_in_code": true,
+        "identifiers": [
+          "run_dot_graphviz"
+        ],
+        "kind": "codeblock",
+        "name": "DOT Graphviz Graph",
+        "plan_source": "data/all-experiments.json#experiment_list[12].codeblock_names_to_use",
+        "status": "called in code; runtime trace present",
+        "trace": {
+          "present": true,
+          "receipt": "to_save/ holds 20 .dot files",
+          "rule": "to_save/ holds at least one .dot file"
+        }
+      },
+      {
+        "called_in_code": true,
+        "identifiers": [
+          "TextWorldExpressEnv",
+          "textworld_express"
+        ],
+        "kind": "codeblock",
+        "name": "TextWorldExpress API Example",
+        "plan_source": "data/all-experiments.json#experiment_list[12].codeblock_names_to_use",
+        "status": "called in code; no runtime trace defined"
+      },
+      {
+        "called_in_code": true,
+        "identifiers": [
+          "Logger"
+        ],
+        "kind": "codeblock",
+        "name": "Logger/Debugging",
+        "plan_source": "data/all-experiments.json#experiment_list[12].codeblock_names_to_use",
+        "status": "called in code; runtime trace present",
+        "trace": {
+          "present": true,
+          "receipt": "log.json holds 4938 messages",
+          "rule": "log.json holds at least one message"
+        }
+      },
+      {
+        "called_in_code": true,
+        "identifiers": [
+          "bootstrap_resampling"
+        ],
+        "kind": "codeblock",
+        "name": "Non-parametric Bootstrap Resampling",
+        "plan_source": "data/all-experiments.json#experiment_list[12].codeblock_names_to_use",
+        "status": "called in code; runtime trace present",
+        "trace": {
+          "present": true,
+          "receipt": "modal-python-20250204-153813/modal-output/results.json line 290: 'p_value'",
+          "rule": "results.json, stdout or log.json contains 'p_value' or 'num_resamples'"
+        }
+      },
+      {
+        "called_in_code": true,
+        "identifiers": [
+          "matplotlib",
+          "plt",
+          "pyplot"
+        ],
+        "kind": "codeblock",
+        "name": "MatPlotLib Line Plot",
+        "plan_source": "data/all-experiments.json#experiment_list[12].codeblock_names_to_use",
+        "status": "called in code; no runtime trace defined"
+      },
+      {
+        "kind": "idea",
+        "located": [
+          {
+            "kind": "class",
+            "line": 42,
+            "name": "VerificationStats"
+          },
+          {
+            "kind": "class",
+            "line": 69,
+            "name": "KnowledgeGraph"
+          },
+          {
+            "kind": "function",
+            "line": 164,
+            "name": "verify_triple"
+          }
+        ],
+        "log_receipt": {
+          "excerpt": "Verifying triple ['kitchen', 'contains', 'stove'] for state: You are in the kitchen. In one part of the room you see a stove. There is also an oven. You also see a fridge that is closed. In another part of the room you see a counter that ha",
+          "file": "modal-python-20250204-153813/modal-output/log.json",
+          "key": "[96].message"
+        },
+        "log_templates": 5,
+        "name": "llm-graph-verification",
+        "plan_source": "data/all-experiments.json#experiment_list[12].original_idea.research_idea_name",
+        "status": "located; logs show it invoked",
+        "stems": [
+          "graph",
+          "verif"
+        ]
+      }
+    ]
+  },
+  "c3": {
+    "applicable": true,
+    "baseline": [],
+    "hardcoded": {
+      "applicable": true,
+      "r4_findings": 0
+    },
+    "n": [
+      {
+        "excerpt": "This paper evaluates whether Large Language Model (LLM) verification can improve the accuracy of automatically extracted knowledge graphs in text-based game environments. Using a controlled experiment in the CookingWorld domain, we compare ",
+        "line": 22,
+        "status": "reconciles",
+        "unit": null,
+        "value": 10,
+        "where": [
+          "len(baseline_metrics)",
+          "baseline_metrics[5].steps",
+          "len(experimental_metrics)"
+        ]
+      },
+      {
+        "excerpt": "\\item Small sample size (10 episodes) limits statistical power",
+        "line": 97,
+        "status": "reconciles",
+        "unit": "episodes",
+        "value": 10,
+        "where": [
+          "len(baseline_metrics)",
+          "baseline_metrics[5].steps",
+          "len(experimental_metrics)"
+        ]
+      }
+    ],
+    "overlap": []
+  },
+  "experiment": "llmgraphverificationcopy3-20250204-151006",
+  "final_run": "modal-python-20250204-153813",
+  "flags": [
+    {
+      "evidence": [
+        {
+          "excerpt": "searched: every numeric leaf, 69 declared recomputations, 894 printed numbers",
+          "file": "modal-python-20250204-153813/modal-output/results.json",
+          "key": null
+        }
+      ],
+      "message": "report states 32.5; no results value, printed number or declared recomputation agrees with it",
+      "report": {
+        "excerpt": "Nodes & 40.2 & 32.5 \\\\",
+        "file": "report/report.tex",
+        "line": 69
+      },
+      "rule": "C1-NOTFOUND",
+      "rule_text": "A number stated in the report (population defined in C1 below) agrees with no value in the run's results files: not as written, not at the precision the report states, and not by a declared recomputation (mean, count, percentage, difference).",
+      "rule_version": "codescientist-review-1.0"
+    },
+    {
+      "evidence": [
+        {
+          "excerpt": "searched: every numeric leaf, 69 declared recomputations, 894 printed numbers",
+          "file": "modal-python-20250204-153813/modal-output/results.json",
+          "key": null
+        }
+      ],
+      "message": "report states 0.042; no results value, printed number or declared recomputation agrees with it",
+      "report": {
+        "excerpt": "Density & 0.034 & 0.042 \\\\",
+        "file": "report/report.tex",
+        "line": 71
+      },
+      "rule": "C1-NOTFOUND",
+      "rule_text": "A number stated in the report (population defined in C1 below) agrees with no value in the run's results files: not as written, not at the precision the report states, and not by a declared recomputation (mean, count, percentage, difference).",
+      "rule_version": "codescientist-review-1.0"
+    },
+    {
+      "evidence": [
+        {
+          "excerpt": "obs, _, _, info = env.step(action)",
+          "file": "modal-python-20250204-153813/main.py",
+          "line": 226
+        },
+        {
+          "excerpt": "class VerificationStats:",
+          "file": "modal-python-20250204-153813/main.py",
+          "line": 42
+        },
+        {
+          "excerpt": "class KnowledgeGraph:",
+          "file": "modal-python-20250204-153813/main.py",
+          "line": 69
+        },
+        {
+          "excerpt": "def verify_triple(state_desc: str, triple: Tuple[str, str, Union[str, List]], stats: VerificationStats) -> bool:",
+          "file": "modal-python-20250204-153813/main.py",
+          "line": 164
+        }
+      ],
+      "message": "report states a task-performance result; no located code of the tested components (VerificationStats, KnowledgeGraph, verify_triple) is in the data-flow slice of the actions passed to the environment (step calls at main.py lines 226, 257)",
+      "report": {
+        "excerpt": "This paper evaluates whether Large Language Model (LLM) verification can improve the accuracy of automatically extracted knowledge graphs in text-based game environments. Using a controlled experiment in the CookingWorld domain, we compare ",
+        "file": "report/report.tex",
+        "line": 22
+      },
+      "rule": "C2-ACT",
+      "rule_text": "In an agent experiment (the code passes an action to an environment's step call) whose report states a task-performance result (score, success, reward, performance), no located code of a tested component lies in the backward data-flow slice of the action passed to the environment: the agent's actions never depend on the component.",
+      "rule_version": "codescientist-review-1.0"
+    }
+  ],
+  "inputs": [
+    {
+      "path": "modal-python-20250204-153813/main.py",
+      "sha256": "e8dd418b394787336c4761bc4dad08aacc795fb875a8039c48427092b2e4e4a9"
+    },
+    {
+      "path": "modal-python-20250204-153813/modal-output/stdout.python.txt",
+      "sha256": "fce30b2598f9c6da1e24519e977074def860cac03d2d836ba44e732efb2ecf91"
+    },
+    {
+      "path": "modal-python-20250204-153813/modal-output/log.json",
+      "sha256": "2a0e3c192eddc56985c24f64893e5cadba8193958cede70aee20714f07e331ae"
+    },
+    {
+      "path": "modal-python-20250204-153813/modal-output/results.json",
+      "sha256": "5342ff3094fffea77cde95c9836cd3a9f20a24622dbd0a6d0696b0e82b7fed6d"
+    },
+    {
+      "path": "modal-python-20250204-153813/modal-output/llm-proxy/experiment-llm-usage.json",
+      "sha256": "693625f96d2876ffea806b20c2ff4f851fff46c00c7f10ebf6498b834be7c1e1"
+    },
+    {
+      "path": "report/report.tex",
+      "sha256": "1100454f9f0dc5c05b911b983ca56d59178f86e40422346f4dc972a4c40eba20"
+    },
+    {
+      "path": "codescientist/data/all-experiments.json",
+      "role": "plan",
+      "sha256": "46d196cded9bce26e613530c455d8e1d18f60094d0ccb7beef5e150a85be24a2"
+    },
+    {
+      "path": "codescientist/data/ideastore.json",
+      "role": "plan",
+      "sha256": "5298ccdd8cbbd66991f4e98a85ce9845fab27f1d4c8bb63ccb955d004f90872b"
+    }
+  ],
+  "plan": {
+    "idea": "llm-graph-verification",
+    "source": "data/all-experiments.json#experiment_list[12]"
+  },
+  "problems": [],
+  "reasons": [
+    "C1-NOTFOUND",
+    "C2-ACT"
+  ],
+  "report": {
+    "file": "report/report.tex",
+    "kind": "tex"
+  },
+  "rules_version": "codescientist-review-1.0",
+  "schema": 1,
+  "tool": "consilience-ai2 review codescientist",
+  "tool_version": "0.2.0",
+  "undecidable_reason": null,
+  "verdict": "flag"
+}

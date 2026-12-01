@@ -1,0 +1,453 @@
+{
+  "c1": {
+    "applicable": true,
+    "counts": {
+      "derivable": 9,
+      "exact": 6,
+      "excluded": 1,
+      "precision": 1
+    },
+    "numbers": [
+      {
+        "line": 32,
+        "offset": 1828,
+        "outcome": "exact",
+        "report_excerpt": "The experiment was run in PILOT mode across three scenarios (seeds 1-3).",
+        "source": {
+          "file": "modal-python-20250204-194937/modal-output/results.json",
+          "kind": "direct",
+          "value": "1",
+          "where": "scenarios[0].seed"
+        },
+        "text": "1"
+      },
+      {
+        "line": 32,
+        "offset": 1830,
+        "outcome": "excluded",
+        "reason": "identifier or range",
+        "report_excerpt": "The experiment was run in PILOT mode across three scenarios (seeds 1-3).",
+        "text": "3"
+      },
+      {
+        "line": 43,
+        "offset": 2016,
+        "outcome": "exact",
+        "report_excerpt": "Average Density & 1.0 & 0.76 & 1.0 \\\\",
+        "source": {
+          "file": "modal-python-20250204-194937/modal-output/results.json",
+          "kind": "direct",
+          "value": "1",
+          "where": "scenarios[0].seed"
+        },
+        "text": "1.0"
+      },
+      {
+        "line": 43,
+        "offset": 2022,
+        "outcome": "derivable",
+        "report_excerpt": "Average Density & 1.0 & 0.76 & 1.0 \\\\",
+        "source": {
+          "file": "modal-python-20250204-194937/modal-output/results.json",
+          "kind": "percentage",
+          "value": "0.7571428571428571428571428571",
+          "where": "summary.total_metaphors / summary.total_cooccurrences"
+        },
+        "text": "0.76"
+      },
+      {
+        "line": 43,
+        "offset": 2029,
+        "outcome": "exact",
+        "report_excerpt": "Average Density & 1.0 & 0.76 & 1.0 \\\\",
+        "source": {
+          "file": "modal-python-20250204-194937/modal-output/results.json",
+          "kind": "direct",
+          "value": "1",
+          "where": "scenarios[0].seed"
+        },
+        "text": "1.0"
+      },
+      {
+        "line": 44,
+        "offset": 2069,
+        "outcome": "exact",
+        "report_excerpt": "Average Clustering Coefficient & 1.0 & 0.77 & 1.0 \\\\",
+        "source": {
+          "file": "modal-python-20250204-194937/modal-output/results.json",
+          "kind": "direct",
+          "value": "1",
+          "where": "scenarios[0].seed"
+        },
+        "text": "1.0"
+      },
+      {
+        "line": 44,
+        "offset": 2075,
+        "outcome": "precision",
+        "report_excerpt": "Average Clustering Coefficient & 1.0 & 0.77 & 1.0 \\\\",
+        "source": {
+          "file": "modal-python-20250204-194937/modal-output/results.json",
+          "kind": "direct",
+          "value": "0.7727272727272727",
+          "where": "graph_metrics[2].random.density"
+        },
+        "text": "0.77"
+      },
+      {
+        "line": 44,
+        "offset": 2082,
+        "outcome": "exact",
+        "report_excerpt": "Average Clustering Coefficient & 1.0 & 0.77 & 1.0 \\\\",
+        "source": {
+          "file": "modal-python-20250204-194937/modal-output/results.json",
+          "kind": "direct",
+          "value": "1",
+          "where": "scenarios[0].seed"
+        },
+        "text": "1.0"
+      },
+      {
+        "line": 45,
+        "offset": 2112,
+        "outcome": "derivable",
+        "report_excerpt": "Objects per Scenario & 12.3 & 12.3 & 12.3 \\\\",
+        "source": {
+          "file": "modal-python-20250204-194937/modal-output/results.json",
+          "kind": "mean",
+          "value": "12.333333333333334",
+          "where": "mean(scenarios[*].num_objects)"
+        },
+        "text": "12.3"
+      },
+      {
+        "line": 45,
+        "offset": 2119,
+        "outcome": "derivable",
+        "report_excerpt": "Objects per Scenario & 12.3 & 12.3 & 12.3 \\\\",
+        "source": {
+          "file": "modal-python-20250204-194937/modal-output/results.json",
+          "kind": "mean",
+          "value": "12.333333333333334",
+          "where": "mean(scenarios[*].num_objects)"
+        },
+        "text": "12.3"
+      },
+      {
+        "line": 45,
+        "offset": 2126,
+        "outcome": "derivable",
+        "report_excerpt": "Objects per Scenario & 12.3 & 12.3 & 12.3 \\\\",
+        "source": {
+          "file": "modal-python-20250204-194937/modal-output/results.json",
+          "kind": "mean",
+          "value": "12.333333333333334",
+          "where": "mean(scenarios[*].num_objects)"
+        },
+        "text": "12.3"
+      },
+      {
+        "line": 46,
+        "offset": 2155,
+        "outcome": "derivable",
+        "report_excerpt": "Edges per Scenario & 70 & 53 & 70 \\\\",
+        "source": {
+          "file": "modal-python-20250204-194937/modal-output/results.json",
+          "kind": "difference",
+          "value": "70.32947635650635",
+          "where": "|summary.total_cooccurrences - summary.processing_time|"
+        },
+        "text": "70"
+      },
+      {
+        "line": 46,
+        "offset": 2160,
+        "outcome": "derivable",
+        "report_excerpt": "Edges per Scenario & 70 & 53 & 70 \\\\",
+        "source": {
+          "file": "modal-python-20250204-194937/modal-output/results.json",
+          "kind": "mean",
+          "value": "53.0",
+          "where": "mean(scenarios[*].num_metaphorical_edges)"
+        },
+        "text": "53"
+      },
+      {
+        "line": 46,
+        "offset": 2165,
+        "outcome": "derivable",
+        "report_excerpt": "Edges per Scenario & 70 & 53 & 70 \\\\",
+        "source": {
+          "file": "modal-python-20250204-194937/modal-output/results.json",
+          "kind": "difference",
+          "value": "70.32947635650635",
+          "where": "|summary.total_cooccurrences - summary.processing_time|"
+        },
+        "text": "70"
+      },
+      {
+        "line": 54,
+        "offset": 2349,
+        "outcome": "derivable",
+        "report_excerpt": "\\item The system identified an average of 53 meaningful metaphorical relationships per scenario",
+        "source": {
+          "file": "modal-python-20250204-194937/modal-output/results.json",
+          "kind": "mean",
+          "value": "53.0",
+          "where": "mean(scenarios[*].num_metaphorical_edges)"
+        },
+        "text": "53"
+      },
+      {
+        "line": 56,
+        "offset": 2573,
+        "outcome": "derivable",
+        "report_excerpt": "\\item Processing time averaged 93.4 seconds per scenario",
+        "source": {
+          "file": "modal-python-20250204-194937/modal-output/results.json",
+          "kind": "mean",
+          "value": "93.44315878550212",
+          "where": "mean(scenarios[*].processing_time)"
+        },
+        "text": "93.4"
+      },
+      {
+        "line": 65,
+        "offset": 3103,
+        "outcome": "exact",
+        "report_excerpt": "\\item Small sample size (3 scenarios)",
+        "source": {
+          "file": "modal-python-20250204-194937/modal-output/results.json",
+          "kind": "direct",
+          "value": "3",
+          "where": "scenarios[2].seed"
+        },
+        "text": "3"
+      }
+    ]
+  },
+  "c2": {
+    "action": {
+      "applicable": false,
+      "reason": "no action passed to an environment step call"
+    },
+    "applicable": true,
+    "components": [
+      {
+        "called_in_code": true,
+        "identifiers": [
+          "TextWorldExpressEnv",
+          "textworld_express"
+        ],
+        "kind": "codeblock",
+        "name": "TextWorldExpress API Example",
+        "plan_source": "data/all-experiments.json#experiment_list[174].codeblock_names_to_use",
+        "status": "called in code; no runtime trace defined"
+      },
+      {
+        "called_in_code": true,
+        "identifiers": [
+          "run_dot_graphviz"
+        ],
+        "kind": "codeblock",
+        "name": "DOT Graphviz Graph",
+        "plan_source": "data/all-experiments.json#experiment_list[174].codeblock_names_to_use",
+        "status": "called in code; runtime trace present",
+        "trace": {
+          "present": true,
+          "receipt": "to_save/ holds 9 .dot files",
+          "rule": "to_save/ holds at least one .dot file"
+        }
+      },
+      {
+        "called_in_code": true,
+        "identifiers": [
+          "llm_response"
+        ],
+        "kind": "codeblock",
+        "name": "LLM example through proxy server",
+        "plan_source": "data/all-experiments.json#experiment_list[174].codeblock_names_to_use",
+        "status": "called in code; runtime trace present",
+        "trace": {
+          "present": true,
+          "receipt": "modal-python-20250204-194937/modal-output/llm-proxy/experiment-llm-usage.json: number_of_requests total 210",
+          "rule": "the LLM proxy usage file records at least one request"
+        }
+      },
+      {
+        "called_in_code": true,
+        "identifiers": [
+          "Logger"
+        ],
+        "kind": "codeblock",
+        "name": "Logger/Debugging",
+        "plan_source": "data/all-experiments.json#experiment_list[174].codeblock_names_to_use",
+        "status": "called in code; runtime trace present",
+        "trace": {
+          "present": true,
+          "receipt": "log.json holds 505 messages",
+          "rule": "log.json holds at least one message"
+        }
+      },
+      {
+        "called_in_code": false,
+        "identifiers": [],
+        "kind": "codeblock",
+        "name": "Non-parametric Bootstrap Resampling",
+        "plan_source": "data/all-experiments.json#experiment_list[174].codeblock_names_to_use",
+        "status": "not called in code",
+        "trace": {
+          "present": false,
+          "receipt": "no 'p_value' or 'num_resamples' in results.json, stdout or log.json",
+          "rule": "results.json, stdout or log.json contains 'p_value' or 'num_resamples'"
+        }
+      },
+      {
+        "kind": "idea",
+        "located": [
+          {
+            "kind": "class",
+            "line": 26,
+            "name": "MetaphorAnalyzer"
+          }
+        ],
+        "log_receipt": {
+          "excerpt": "Collecting data for scenario with seed 1",
+          "file": "modal-python-20250204-194937/modal-output/log.json",
+          "key": "[1].message"
+        },
+        "log_templates": 22,
+        "name": "simple-metaphor-graph",
+        "plan_source": "data/all-experiments.json#experiment_list[174].original_idea.research_idea_name",
+        "status": "located; logs show it invoked",
+        "stems": [
+          "graph",
+          "metaphor"
+        ]
+      },
+      {
+        "kind": "build",
+        "located": [],
+        "name": "Simple Graph Builder",
+        "plan_source": "data/all-experiments.json#experiment_list[174].original_idea.research_idea_required_code_and_resources",
+        "status": "not located (no top-level definition shares a name stem)",
+        "stems": [
+          "graph"
+        ]
+      },
+      {
+        "kind": "build",
+        "located": [
+          {
+            "kind": "class",
+            "line": 26,
+            "name": "MetaphorAnalyzer"
+          }
+        ],
+        "log_receipt": {
+          "excerpt": "Collecting data for scenario with seed 1",
+          "file": "modal-python-20250204-194937/modal-output/log.json",
+          "key": "[1].message"
+        },
+        "log_templates": 22,
+        "name": "Metaphor Detection Prompt",
+        "plan_source": "data/all-experiments.json#experiment_list[174].original_idea.research_idea_required_code_and_resources",
+        "status": "located; logs show it invoked",
+        "stems": [
+          "detection",
+          "metaphor",
+          "prompt"
+        ]
+      },
+      {
+        "kind": "build",
+        "located": [],
+        "name": "Data Collection Script",
+        "plan_source": "data/all-experiments.json#experiment_list[174].original_idea.research_idea_required_code_and_resources",
+        "status": "not located (no top-level definition shares a name stem)",
+        "stems": [
+          "collection",
+          "script"
+        ]
+      },
+      {
+        "kind": "build",
+        "located": [],
+        "name": "Relationship Quality Rating Tool",
+        "plan_source": "data/all-experiments.json#experiment_list[174].original_idea.research_idea_required_code_and_resources",
+        "status": "not located (no top-level definition shares a name stem)",
+        "stems": [
+          "qualit",
+          "rating",
+          "relationship",
+          "tool"
+        ]
+      }
+    ]
+  },
+  "c3": {
+    "applicable": true,
+    "baseline": [],
+    "hardcoded": {
+      "applicable": true,
+      "r4_findings": 0
+    },
+    "n": [],
+    "overlap": []
+  },
+  "experiment": "simplemetaphorgraphcopy5-20250204-194257",
+  "final_run": "modal-python-20250204-194937",
+  "flags": [],
+  "inputs": [
+    {
+      "path": "modal-python-20250204-194937/main.py",
+      "sha256": "8fac72cdb984f609e6c26e06fae587a28de2fa1ee73754b088f03cdffb5d5a70"
+    },
+    {
+      "path": "modal-python-20250204-194937/modal-output/stdout.python.txt",
+      "sha256": "860ff1a9abbaa165e63e149a55909271d7f6c2e753b22d9a94f100708483e673"
+    },
+    {
+      "path": "modal-python-20250204-194937/modal-output/log.json",
+      "sha256": "24bd4cc0ac74663f3653b028cb1105dbffeaf3975c7ba1562e605a70f6ec151d"
+    },
+    {
+      "path": "modal-python-20250204-194937/modal-output/results.json",
+      "sha256": "7c989d5240a30f2685f15033a8c4152af88bfe7968110503d737f0cc7348b1e9"
+    },
+    {
+      "path": "modal-python-20250204-194937/modal-output/llm-proxy/experiment-llm-usage.json",
+      "sha256": "71cf51d24ca67fd8b575433749015b8f278b2537ec13705e23fe157d209d789c"
+    },
+    {
+      "path": "report/report.tex",
+      "sha256": "151e4b575a26cc11afef1189869b540e34fbacfba0d7402ae49d013554868541"
+    },
+    {
+      "path": "codescientist/data/all-experiments.json",
+      "role": "plan",
+      "sha256": "46d196cded9bce26e613530c455d8e1d18f60094d0ccb7beef5e150a85be24a2"
+    },
+    {
+      "path": "codescientist/data/ideastore.json",
+      "role": "plan",
+      "sha256": "5298ccdd8cbbd66991f4e98a85ce9845fab27f1d4c8bb63ccb955d004f90872b"
+    }
+  ],
+  "plan": {
+    "idea": "simple-metaphor-graph",
+    "source": "data/all-experiments.json#experiment_list[174]"
+  },
+  "problems": [],
+  "reasons": [],
+  "report": {
+    "file": "report/report.tex",
+    "kind": "tex"
+  },
+  "rules_version": "codescientist-review-1.0",
+  "schema": 1,
+  "tool": "consilience-ai2 review codescientist",
+  "tool_version": "0.2.0",
+  "undecidable_reason": null,
+  "verdict": "no flag found"
+}

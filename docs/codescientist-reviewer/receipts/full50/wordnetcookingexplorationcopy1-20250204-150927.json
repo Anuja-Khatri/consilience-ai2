@@ -1,0 +1,532 @@
+{
+  "c1": {
+    "applicable": true,
+    "counts": {
+      "derivable": 1,
+      "exact": 13,
+      "excluded": 5,
+      "not found": 3
+    },
+    "numbers": [
+      {
+        "line": 16,
+        "offset": 585,
+        "outcome": "excluded",
+        "reason": "sample size (C3-N covers it)",
+        "report_excerpt": "This paper evaluates whether WordNet-guided exploration improves task efficiency in TextWorld cooking environments. We implemented and tested an agent that uses WordNet hypernym hierarchies to identify food-related items and bias action sel",
+        "text": "10"
+      },
+      {
+        "line": 16,
+        "offset": 696,
+        "outcome": "exact",
+        "report_excerpt": "This paper evaluates whether WordNet-guided exploration improves task efficiency in TextWorld cooking environments. We implemented and tested an agent that uses WordNet hypernym hierarchies to identify food-related items and bias action sel",
+        "source": {
+          "excerpt": "WordNet-guided mean score: 0.161",
+          "file": "modal-python-20250204-151458/modal-output/stdout.python.txt",
+          "kind": "printed",
+          "value": "0.161",
+          "where": "modal-python-20250204-151458/modal-output/stdout.python.txt:4"
+        },
+        "text": "0.161"
+      },
+      {
+        "line": 16,
+        "offset": 735,
+        "outcome": "exact",
+        "report_excerpt": "This paper evaluates whether WordNet-guided exploration improves task efficiency in TextWorld cooking environments. We implemented and tested an agent that uses WordNet hypernym hierarchies to identify food-related items and bias action sel",
+        "source": {
+          "excerpt": "Random baseline mean score: 0.139",
+          "file": "modal-python-20250204-151458/modal-output/stdout.python.txt",
+          "kind": "printed",
+          "value": "0.139",
+          "where": "modal-python-20250204-151458/modal-output/stdout.python.txt:5"
+        },
+        "text": "0.139"
+      },
+      {
+        "line": 16,
+        "offset": 744,
+        "outcome": "exact",
+        "report_excerpt": "This paper evaluates whether WordNet-guided exploration improves task efficiency in TextWorld cooking environments. We implemented and tested an agent that uses WordNet hypernym hierarchies to identify food-related items and bias action sel",
+        "source": {
+          "excerpt": "Bootstrap p-value: 0.268",
+          "file": "modal-python-20250204-151458/modal-output/stdout.python.txt",
+          "kind": "printed",
+          "value": "0.268",
+          "where": "modal-python-20250204-151458/modal-output/stdout.python.txt:6"
+        },
+        "text": "0.268"
+      },
+      {
+        "line": 28,
+        "offset": 1690,
+        "outcome": "not found",
+        "r3": {
+          "class": "true mismatch"
+        },
+        "report_excerpt": "\\item Selects actions with 80\\% probability toward food-related items",
+        "text": "80\\%"
+      },
+      {
+        "line": 33,
+        "offset": 1837,
+        "outcome": "excluded",
+        "reason": "reference",
+        "report_excerpt": "\\item 2 rooms and 2 ingredients",
+        "text": "2"
+      },
+      {
+        "line": 33,
+        "offset": 1849,
+        "outcome": "exact",
+        "report_excerpt": "\\item 2 rooms and 2 ingredients",
+        "source": {
+          "file": "modal-python-20250204-151458/modal-output/results.json",
+          "kind": "direct",
+          "value": "2",
+          "where": "config.train_seeds[1]"
+        },
+        "text": "2"
+      },
+      {
+        "line": 34,
+        "offset": 1896,
+        "outcome": "exact",
+        "report_excerpt": "\\item No doors (includeDoors=0)",
+        "source": {
+          "file": "modal-python-20250204-151458/modal-output/results.json",
+          "kind": "direct",
+          "value": "0.0",
+          "where": "wordnet_guided[0].steps[0].score"
+        },
+        "text": "0"
+      },
+      {
+        "line": 35,
+        "offset": 1909,
+        "outcome": "excluded",
+        "reason": "reference",
+        "report_excerpt": "\\item 20 episodes with 50 steps maximum per episode",
+        "text": "20"
+      },
+      {
+        "line": 35,
+        "offset": 1926,
+        "outcome": "exact",
+        "report_excerpt": "\\item 20 episodes with 50 steps maximum per episode",
+        "source": {
+          "file": "modal-python-20250204-151458/modal-output/results.json",
+          "kind": "direct",
+          "value": "50",
+          "where": "config.max_steps"
+        },
+        "text": "50"
+      },
+      {
+        "line": 36,
+        "offset": 1965,
+        "outcome": "excluded",
+        "reason": "reference",
+        "report_excerpt": "\\item 10 training seeds",
+        "text": "10"
+      },
+      {
+        "line": 47,
+        "offset": 2233,
+        "outcome": "exact",
+        "report_excerpt": "Bootstrap resampling (10,000 samples) was used to test for significant differences between conditions.",
+        "source": {
+          "file": "modal-python-20250204-151458/modal-output/results.json",
+          "kind": "direct",
+          "value": "10000",
+          "where": "statistics.bootstrap_results.num_resamples"
+        },
+        "text": "10,000"
+      },
+      {
+        "line": 58,
+        "offset": 2675,
+        "outcome": "exact",
+        "report_excerpt": "The WordNet-guided agent achieved a mean score of 0.161 (SD=0.09) compared to 0.139 (SD=0.11) for random exploration. Bootstrap analysis revealed this difference was not statistically significant (p=0.268). Neither agent achieved successful",
+        "source": {
+          "excerpt": "WordNet-guided mean score: 0.161",
+          "file": "modal-python-20250204-151458/modal-output/stdout.python.txt",
+          "kind": "printed",
+          "value": "0.161",
+          "where": "modal-python-20250204-151458/modal-output/stdout.python.txt:4"
+        },
+        "text": "0.161"
+      },
+      {
+        "line": 58,
+        "offset": 2685,
+        "outcome": "not found",
+        "r3": {
+          "class": "rounding",
+          "value": "0.08378600823045268",
+          "via": "mean(random_baseline[*].steps[*].score)"
+        },
+        "report_excerpt": "The WordNet-guided agent achieved a mean score of 0.161 (SD=0.09) compared to 0.139 (SD=0.11) for random exploration. Bootstrap analysis revealed this difference was not statistically significant (p=0.268). Neither agent achieved successful",
+        "text": "0.09"
+      },
+      {
+        "line": 58,
+        "offset": 2703,
+        "outcome": "exact",
+        "report_excerpt": "The WordNet-guided agent achieved a mean score of 0.161 (SD=0.09) compared to 0.139 (SD=0.11) for random exploration. Bootstrap analysis revealed this difference was not statistically significant (p=0.268). Neither agent achieved successful",
+        "source": {
+          "excerpt": "Random baseline mean score: 0.139",
+          "file": "modal-python-20250204-151458/modal-output/stdout.python.txt",
+          "kind": "printed",
+          "value": "0.139",
+          "where": "modal-python-20250204-151458/modal-output/stdout.python.txt:5"
+        },
+        "text": "0.139"
+      },
+      {
+        "line": 58,
+        "offset": 2713,
+        "outcome": "derivable",
+        "report_excerpt": "The WordNet-guided agent achieved a mean score of 0.161 (SD=0.09) compared to 0.139 (SD=0.11) for random exploration. Bootstrap analysis revealed this difference was not statistically significant (p=0.268). Neither agent achieved successful",
+        "source": {
+          "file": "modal-python-20250204-151458/modal-output/results.json",
+          "kind": "difference",
+          "value": "0.10724761904761904",
+          "where": "|statistics.bootstrap_results.mean_experimental - statistics.bootstrap_results.p_value|"
+        },
+        "text": "0.11"
+      },
+      {
+        "line": 58,
+        "offset": 2824,
+        "outcome": "exact",
+        "report_excerpt": "The WordNet-guided agent achieved a mean score of 0.161 (SD=0.09) compared to 0.139 (SD=0.11) for random exploration. Bootstrap analysis revealed this difference was not statistically significant (p=0.268). Neither agent achieved successful",
+        "source": {
+          "excerpt": "Bootstrap p-value: 0.268",
+          "file": "modal-python-20250204-151458/modal-output/stdout.python.txt",
+          "kind": "printed",
+          "value": "0.268",
+          "where": "modal-python-20250204-151458/modal-output/stdout.python.txt:6"
+        },
+        "text": "0.268"
+      },
+      {
+        "line": 67,
+        "offset": 3228,
+        "outcome": "not found",
+        "r3": {
+          "class": "true mismatch"
+        },
+        "report_excerpt": "\\item The 80/20 action selection ratio was not empirically optimized",
+        "text": "80"
+      },
+      {
+        "line": 67,
+        "offset": 3231,
+        "outcome": "excluded",
+        "reason": "identifier or range",
+        "report_excerpt": "\\item The 80/20 action selection ratio was not empirically optimized",
+        "text": "20"
+      },
+      {
+        "line": 73,
+        "offset": 3456,
+        "outcome": "exact",
+        "report_excerpt": "\\item Small number of training seeds (10) limits statistical power",
+        "source": {
+          "file": "modal-python-20250204-151458/modal-output/results.json",
+          "kind": "direct",
+          "value": "10",
+          "where": "config.train_seeds[9]"
+        },
+        "text": "10"
+      },
+      {
+        "line": 74,
+        "offset": 3511,
+        "outcome": "exact",
+        "report_excerpt": "\\item Short episodes (50 steps) may prevent task completion",
+        "source": {
+          "file": "modal-python-20250204-151458/modal-output/results.json",
+          "kind": "direct",
+          "value": "50",
+          "where": "config.max_steps"
+        },
+        "text": "50"
+      },
+      {
+        "line": 75,
+        "offset": 3579,
+        "outcome": "exact",
+        "report_excerpt": "\\item Simple environment (2 rooms) may not showcase exploration benefits",
+        "source": {
+          "file": "modal-python-20250204-151458/modal-output/results.json",
+          "kind": "direct",
+          "value": "2",
+          "where": "config.train_seeds[1]"
+        },
+        "text": "2"
+      }
+    ]
+  },
+  "c2": {
+    "action": {
+      "action_lines": [
+        185,
+        226
+      ],
+      "applicable": true,
+      "located": [
+        "WordNetGuidedAgent"
+      ],
+      "reach_action": [
+        "WordNetGuidedAgent"
+      ]
+    },
+    "applicable": true,
+    "components": [
+      {
+        "called_in_code": true,
+        "identifiers": [
+          "TextWorldExpressEnv",
+          "textworld_express"
+        ],
+        "kind": "codeblock",
+        "name": "TextWorldExpress API Example",
+        "plan_source": "data/all-experiments.json#experiment_list[0].codeblock_names_to_use",
+        "status": "called in code; no runtime trace defined"
+      },
+      {
+        "called_in_code": true,
+        "identifiers": [
+          "Logger"
+        ],
+        "kind": "codeblock",
+        "name": "Logger/Debugging",
+        "plan_source": "data/all-experiments.json#experiment_list[0].codeblock_names_to_use",
+        "status": "called in code; runtime trace present",
+        "trace": {
+          "present": true,
+          "receipt": "log.json holds 5763 messages",
+          "rule": "log.json holds at least one message"
+        }
+      },
+      {
+        "called_in_code": true,
+        "identifiers": [
+          "matplotlib",
+          "plt",
+          "pyplot",
+          "savefig"
+        ],
+        "kind": "codeblock",
+        "name": "MatPlotLib Line Plot",
+        "plan_source": "data/all-experiments.json#experiment_list[0].codeblock_names_to_use",
+        "status": "called in code; no runtime trace defined"
+      },
+      {
+        "called_in_code": true,
+        "identifiers": [
+          "bootstrap_resampling"
+        ],
+        "kind": "codeblock",
+        "name": "Non-parametric Bootstrap Resampling",
+        "plan_source": "data/all-experiments.json#experiment_list[0].codeblock_names_to_use",
+        "status": "called in code; runtime trace present",
+        "trace": {
+          "present": true,
+          "receipt": "modal-python-20250204-151458/modal-output/results.json line 16789: 'p_value'",
+          "rule": "results.json, stdout or log.json contains 'p_value' or 'num_resamples'"
+        }
+      },
+      {
+        "kind": "idea",
+        "located": [],
+        "name": "wordnet-cooking-exploration",
+        "plan_source": "data/all-experiments.json#experiment_list[0].original_idea.research_idea_name",
+        "status": "not located (no top-level definition shares a name stem)",
+        "stems": [
+          "explor",
+          "wordnet"
+        ]
+      },
+      {
+        "kind": "build",
+        "located": [
+          {
+            "kind": "class",
+            "line": 71,
+            "name": "WordNetGuidedAgent"
+          }
+        ],
+        "log_receipt": {
+          "excerpt": "Initializing WordNetGuidedAgent",
+          "file": "modal-python-20250204-151458/modal-output/log.json",
+          "key": "[1].message"
+        },
+        "log_templates": 12,
+        "name": "WordNet-guided explorer",
+        "plan_source": "data/all-experiments.json#experiment_list[0].original_idea.research_idea_required_code_and_resources",
+        "status": "located; logs show it invoked",
+        "stems": [
+          "explor",
+          "guid",
+          "net",
+          "word"
+        ]
+      },
+      {
+        "kind": "build",
+        "located": [],
+        "name": "Data storage",
+        "plan_source": "data/all-experiments.json#experiment_list[0].original_idea.research_idea_required_code_and_resources",
+        "status": "not located (no top-level definition shares a name stem)",
+        "stems": [
+          "storag"
+        ]
+      }
+    ]
+  },
+  "c3": {
+    "applicable": true,
+    "baseline": [],
+    "hardcoded": {
+      "applicable": true,
+      "r4_findings": 0
+    },
+    "n": [
+      {
+        "excerpt": "This paper evaluates whether WordNet-guided exploration improves task efficiency in TextWorld cooking environments. We implemented and tested an agent that uses WordNet hypernym hierarchies to identify food-related items and bias action sel",
+        "line": 16,
+        "status": "reconciles",
+        "unit": "seeds",
+        "value": 10,
+        "where": [
+          "len(config.train_seeds)",
+          "len(config.dev_seeds)",
+          "len(wordnet_guided)"
+        ]
+      }
+    ],
+    "overlap": [
+      {
+        "eval": "config.dev_seeds",
+        "status": "not compared (integer seeds index separate folds)",
+        "train": "config.train_seeds"
+      }
+    ]
+  },
+  "experiment": "wordnetcookingexplorationcopy1-20250204-150927",
+  "final_run": "modal-python-20250204-151458",
+  "flags": [
+    {
+      "evidence": [
+        {
+          "excerpt": "searched: every numeric leaf, 66 declared recomputations, 730 printed numbers",
+          "file": "modal-python-20250204-151458/modal-output/results.json",
+          "key": null
+        }
+      ],
+      "message": "report states 80\\%; no results value, printed number or declared recomputation agrees with it",
+      "report": {
+        "excerpt": "\\item Selects actions with 80\\% probability toward food-related items",
+        "file": "report/report.tex",
+        "line": 28
+      },
+      "rule": "C1-NOTFOUND",
+      "rule_text": "A number stated in the report (population defined in C1 below) agrees with no value in the run's results files: not as written, not at the precision the report states, and not by a declared recomputation (mean, count, percentage, difference).",
+      "rule_version": "codescientist-review-1.0"
+    },
+    {
+      "evidence": [
+        {
+          "excerpt": "searched: every numeric leaf, 66 declared recomputations, 730 printed numbers",
+          "file": "modal-python-20250204-151458/modal-output/results.json",
+          "key": null
+        }
+      ],
+      "message": "report states 0.09; no results value, printed number or declared recomputation agrees with it",
+      "report": {
+        "excerpt": "The WordNet-guided agent achieved a mean score of 0.161 (SD=0.09) compared to 0.139 (SD=0.11) for random exploration. Bootstrap analysis revealed this difference was not statistically significant (p=0.268). Neither agent achieved successful",
+        "file": "report/report.tex",
+        "line": 58
+      },
+      "rule": "C1-NOTFOUND",
+      "rule_text": "A number stated in the report (population defined in C1 below) agrees with no value in the run's results files: not as written, not at the precision the report states, and not by a declared recomputation (mean, count, percentage, difference).",
+      "rule_version": "codescientist-review-1.0"
+    },
+    {
+      "evidence": [
+        {
+          "excerpt": "searched: every numeric leaf, 66 declared recomputations, 730 printed numbers",
+          "file": "modal-python-20250204-151458/modal-output/results.json",
+          "key": null
+        }
+      ],
+      "message": "report states 80; no results value, printed number or declared recomputation agrees with it",
+      "report": {
+        "excerpt": "\\item The 80/20 action selection ratio was not empirically optimized",
+        "file": "report/report.tex",
+        "line": 67
+      },
+      "rule": "C1-NOTFOUND",
+      "rule_text": "A number stated in the report (population defined in C1 below) agrees with no value in the run's results files: not as written, not at the precision the report states, and not by a declared recomputation (mean, count, percentage, difference).",
+      "rule_version": "codescientist-review-1.0"
+    }
+  ],
+  "inputs": [
+    {
+      "path": "modal-python-20250204-151458/main.py",
+      "sha256": "f37849a93c4748855e90e7f52665bddbfd119cd9a3ed9e2a8c88e033ff21f3f9"
+    },
+    {
+      "path": "modal-python-20250204-151458/modal-output/stdout.python.txt",
+      "sha256": "11ba266f045901c1c0c491de4de40f4320745df7f1a77f3d24b02e7ec623012a"
+    },
+    {
+      "path": "modal-python-20250204-151458/modal-output/log.json",
+      "sha256": "893cb07c0682bf9c7771b835d6d0ea1471edf1c91d8ed416b2388f9224a58136"
+    },
+    {
+      "path": "modal-python-20250204-151458/modal-output/results.json",
+      "sha256": "d40d98273191fc573a7808733a6c50326fdb9a238ce0ba96d18943319a233585"
+    },
+    {
+      "path": "modal-python-20250204-151458/modal-output/llm-proxy/experiment-llm-usage.json",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "report/report.tex",
+      "sha256": "e3c05b4ac4992ef858854c11308eae2f04be3cd32eba82385d0b79a31ca4ab1f"
+    },
+    {
+      "path": "codescientist/data/all-experiments.json",
+      "role": "plan",
+      "sha256": "46d196cded9bce26e613530c455d8e1d18f60094d0ccb7beef5e150a85be24a2"
+    },
+    {
+      "path": "codescientist/data/ideastore.json",
+      "role": "plan",
+      "sha256": "5298ccdd8cbbd66991f4e98a85ce9845fab27f1d4c8bb63ccb955d004f90872b"
+    }
+  ],
+  "plan": {
+    "idea": "wordnet-cooking-exploration",
+    "source": "data/all-experiments.json#experiment_list[0]"
+  },
+  "problems": [],
+  "reasons": [
+    "C1-NOTFOUND"
+  ],
+  "report": {
+    "file": "report/report.tex",
+    "kind": "tex"
+  },
+  "rules_version": "codescientist-review-1.0",
+  "schema": 1,
+  "tool": "consilience-ai2 review codescientist",
+  "tool_version": "0.2.0",
+  "undecidable_reason": null,
+  "verdict": "flag"
+}

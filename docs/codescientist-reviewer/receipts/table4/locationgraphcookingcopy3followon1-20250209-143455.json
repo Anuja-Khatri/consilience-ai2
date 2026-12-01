@@ -1,0 +1,623 @@
+{
+  "c1": {
+    "applicable": true,
+    "counts": {
+      "exact": 13,
+      "excluded": 8,
+      "precision": 6
+    },
+    "numbers": [
+      {
+        "line": 23,
+        "offset": 867,
+        "outcome": "excluded",
+        "reason": "sample size (C3-N covers it)",
+        "report_excerpt": "This paper evaluates whether augmenting ReAct agents with location-tracking graphs improves their performance in TextWorldExpress cooking games. We implemented and tested two variants of ReAct agents - a baseline version and an experimental",
+        "text": "50"
+      },
+      {
+        "line": 39,
+        "offset": 2021,
+        "outcome": "excluded",
+        "reason": "reference",
+        "report_excerpt": "\\item 5 locations (small map)",
+        "text": "5"
+      },
+      {
+        "line": 40,
+        "offset": 2055,
+        "outcome": "excluded",
+        "reason": "reference",
+        "report_excerpt": "\\item 2 ingredients per recipe",
+        "text": "2"
+      },
+      {
+        "line": 41,
+        "offset": 2090,
+        "outcome": "excluded",
+        "reason": "reference",
+        "report_excerpt": "\\item 3 distractor items",
+        "text": "3"
+      },
+      {
+        "line": 43,
+        "offset": 2164,
+        "outcome": "exact",
+        "report_excerpt": "\\item Inventory size limited to 1 item",
+        "source": {
+          "file": "modal-python-20250209-144657/modal-output/results.json",
+          "kind": "direct",
+          "value": "1",
+          "where": "episode_results[0].history[1].step_idx"
+        },
+        "text": "1"
+      },
+      {
+        "line": 47,
+        "offset": 2222,
+        "outcome": "excluded",
+        "reason": "sample size (C3-N covers it)",
+        "report_excerpt": "We ran 50 episodes total:",
+        "text": "50"
+      },
+      {
+        "line": 49,
+        "offset": 2267,
+        "outcome": "excluded",
+        "reason": "sample size (C3-N covers it)",
+        "report_excerpt": "\\item 40 episodes using training set",
+        "text": "40"
+      },
+      {
+        "line": 50,
+        "offset": 2308,
+        "outcome": "excluded",
+        "reason": "sample size (C3-N covers it)",
+        "report_excerpt": "\\item 10 episodes using development set",
+        "text": "10"
+      },
+      {
+        "line": 51,
+        "offset": 2360,
+        "outcome": "exact",
+        "report_excerpt": "\\item Maximum 50 steps per episode",
+        "source": {
+          "file": "modal-python-20250209-144657/modal-output/results.json",
+          "kind": "direct",
+          "value": "50",
+          "where": "num_episodes"
+        },
+        "text": "50"
+      },
+      {
+        "line": 66,
+        "offset": 2705,
+        "outcome": "exact",
+        "report_excerpt": "Bootstrap analysis (10,000 resamples) of the training set showed:",
+        "source": {
+          "file": "modal-python-20250209-144657/modal-output/results.json",
+          "kind": "direct",
+          "value": "10000",
+          "where": "train_statistics.scores.num_resamples"
+        },
+        "text": "10,000"
+      },
+      {
+        "line": 68,
+        "offset": 2800,
+        "outcome": "precision",
+        "report_excerpt": "\\item Mean score: Baseline = 0.220 vs Experimental = 0.194 (p = 0.645)",
+        "source": {
+          "file": "modal-python-20250209-144657/modal-output/results.json",
+          "kind": "direct",
+          "value": "0.21976190476190477",
+          "where": "train_statistics.scores.mean_baseline"
+        },
+        "text": "0.220"
+      },
+      {
+        "line": 68,
+        "offset": 2824,
+        "outcome": "precision",
+        "report_excerpt": "\\item Mean score: Baseline = 0.220 vs Experimental = 0.194 (p = 0.645)",
+        "source": {
+          "file": "modal-python-20250209-144657/modal-output/results.json",
+          "kind": "direct",
+          "value": "0.19428571428571428",
+          "where": "train_statistics.scores.mean_experimental"
+        },
+        "text": "0.194"
+      },
+      {
+        "line": 68,
+        "offset": 2835,
+        "outcome": "exact",
+        "report_excerpt": "\\item Mean score: Baseline = 0.220 vs Experimental = 0.194 (p = 0.645)",
+        "source": {
+          "file": "modal-python-20250209-144657/modal-output/results.json",
+          "kind": "direct",
+          "value": "0.645",
+          "where": "train_statistics.scores.p_value"
+        },
+        "text": "0.645"
+      },
+      {
+        "line": 69,
+        "offset": 2875,
+        "outcome": "exact",
+        "report_excerpt": "\\item Mean steps: Baseline = 9.25 vs Experimental = 10.85 (p = 0.229)",
+        "source": {
+          "file": "modal-python-20250209-144657/modal-output/results.json",
+          "kind": "direct",
+          "value": "9.25",
+          "where": "train_statistics.steps.mean_baseline"
+        },
+        "text": "9.25"
+      },
+      {
+        "line": 69,
+        "offset": 2898,
+        "outcome": "exact",
+        "report_excerpt": "\\item Mean steps: Baseline = 9.25 vs Experimental = 10.85 (p = 0.229)",
+        "source": {
+          "file": "modal-python-20250209-144657/modal-output/results.json",
+          "kind": "direct",
+          "value": "10.85",
+          "where": "train_statistics.steps.mean_experimental"
+        },
+        "text": "10.85"
+      },
+      {
+        "line": 69,
+        "offset": 2909,
+        "outcome": "precision",
+        "report_excerpt": "\\item Mean steps: Baseline = 9.25 vs Experimental = 10.85 (p = 0.229)",
+        "source": {
+          "file": "modal-python-20250209-144657/modal-output/results.json",
+          "kind": "direct",
+          "value": "0.22909999999999997",
+          "where": "train_statistics.steps.p_value"
+        },
+        "text": "0.229"
+      },
+      {
+        "line": 75,
+        "offset": 3072,
+        "outcome": "precision",
+        "report_excerpt": "\\item Mean score: Baseline = 0.184 vs Experimental = 0.086 (p = 0.840)",
+        "source": {
+          "file": "modal-python-20250209-144657/modal-output/results.json",
+          "kind": "direct",
+          "value": "0.18357142857142858",
+          "where": "dev_statistics.scores.mean_baseline"
+        },
+        "text": "0.184"
+      },
+      {
+        "line": 75,
+        "offset": 3096,
+        "outcome": "precision",
+        "report_excerpt": "\\item Mean score: Baseline = 0.184 vs Experimental = 0.086 (p = 0.840)",
+        "source": {
+          "file": "modal-python-20250209-144657/modal-output/results.json",
+          "kind": "direct",
+          "value": "0.08571428571428572",
+          "where": "dev_statistics.scores.mean_experimental"
+        },
+        "text": "0.086"
+      },
+      {
+        "line": 75,
+        "offset": 3107,
+        "outcome": "precision",
+        "report_excerpt": "\\item Mean score: Baseline = 0.184 vs Experimental = 0.086 (p = 0.840)",
+        "source": {
+          "file": "modal-python-20250209-144657/modal-output/results.json",
+          "kind": "direct",
+          "value": "0.8403",
+          "where": "dev_statistics.scores.p_value"
+        },
+        "text": "0.840"
+      },
+      {
+        "line": 76,
+        "offset": 3147,
+        "outcome": "exact",
+        "report_excerpt": "\\item Mean steps: Baseline = 16.2 vs Experimental = 14.0 (p = 0.626)",
+        "source": {
+          "file": "modal-python-20250209-144657/modal-output/results.json",
+          "kind": "direct",
+          "value": "16.2",
+          "where": "dev_statistics.steps.mean_baseline"
+        },
+        "text": "16.2"
+      },
+      {
+        "line": 76,
+        "offset": 3170,
+        "outcome": "exact",
+        "report_excerpt": "\\item Mean steps: Baseline = 16.2 vs Experimental = 14.0 (p = 0.626)",
+        "source": {
+          "file": "modal-python-20250209-144657/modal-output/results.json",
+          "kind": "direct",
+          "value": "14",
+          "where": "episode_results[7].history[14].step_idx"
+        },
+        "text": "14.0"
+      },
+      {
+        "line": 76,
+        "offset": 3180,
+        "outcome": "exact",
+        "report_excerpt": "\\item Mean steps: Baseline = 16.2 vs Experimental = 14.0 (p = 0.626)",
+        "source": {
+          "file": "modal-python-20250209-144657/modal-output/results.json",
+          "kind": "direct",
+          "value": "0.626",
+          "where": "dev_statistics.steps.p_value"
+        },
+        "text": "0.626"
+      },
+      {
+        "line": 99,
+        "offset": 3941,
+        "outcome": "exact",
+        "report_excerpt": "\\item Small environment size (5 rooms) may not have stressed navigation enough",
+        "source": {
+          "file": "modal-python-20250209-144657/modal-output/results.json",
+          "kind": "direct",
+          "value": "5",
+          "where": "episode_results[1].history[5].step_idx"
+        },
+        "text": "5"
+      },
+      {
+        "line": 100,
+        "offset": 4016,
+        "outcome": "exact",
+        "report_excerpt": "\\item Simple recipes (2 ingredients) reduced exploration needs",
+        "source": {
+          "file": "modal-python-20250209-144657/modal-output/results.json",
+          "kind": "direct",
+          "value": "2",
+          "where": "episode_results[0].steps_taken"
+        },
+        "text": "2"
+      },
+      {
+        "line": 108,
+        "offset": 4356,
+        "outcome": "excluded",
+        "reason": "sample size (C3-N covers it)",
+        "report_excerpt": "\\item Used 50 episodes instead of requested 25 for pilot",
+        "text": "50"
+      },
+      {
+        "line": 108,
+        "offset": 4389,
+        "outcome": "exact",
+        "report_excerpt": "\\item Used 50 episodes instead of requested 25 for pilot",
+        "source": {
+          "file": "modal-python-20250209-144657/modal-output/results.json",
+          "kind": "direct",
+          "value": "25",
+          "where": "episode_results[13].history[25].step_idx"
+        },
+        "text": "25"
+      },
+      {
+        "line": 110,
+        "offset": 4528,
+        "outcome": "exact",
+        "report_excerpt": "\\item Graph visualization saved every 5 steps rather than continuously",
+        "source": {
+          "file": "modal-python-20250209-144657/modal-output/results.json",
+          "kind": "direct",
+          "value": "5",
+          "where": "episode_results[1].history[5].step_idx"
+        },
+        "text": "5"
+      }
+    ]
+  },
+  "c2": {
+    "action": {
+      "action_lines": [
+        374
+      ],
+      "applicable": true,
+      "located": [
+        "LocationGraph",
+        "extract_location"
+      ],
+      "reach_action": [
+        "LocationGraph",
+        "extract_location"
+      ]
+    },
+    "applicable": true,
+    "components": [
+      {
+        "called_in_code": true,
+        "identifiers": [
+          "run_dot_graphviz"
+        ],
+        "kind": "codeblock",
+        "name": "DOT Graphviz Graph",
+        "plan_source": "data/all-experiments.json#experiment_list[251].codeblock_names_to_use",
+        "status": "called in code; runtime trace present",
+        "trace": {
+          "present": true,
+          "receipt": "to_save/ holds 72 .dot files",
+          "rule": "to_save/ holds at least one .dot file"
+        }
+      },
+      {
+        "called_in_code": true,
+        "identifiers": [
+          "llm_response"
+        ],
+        "kind": "codeblock",
+        "name": "LLM example through proxy server",
+        "plan_source": "data/all-experiments.json#experiment_list[251].codeblock_names_to_use",
+        "status": "called in code; runtime trace present",
+        "trace": {
+          "present": true,
+          "receipt": "modal-python-20250209-144657/modal-output/llm-proxy/experiment-llm-usage.json: number_of_requests total 1170",
+          "rule": "the LLM proxy usage file records at least one request"
+        }
+      },
+      {
+        "called_in_code": true,
+        "identifiers": [
+          "Logger"
+        ],
+        "kind": "codeblock",
+        "name": "Logger/Debugging",
+        "plan_source": "data/all-experiments.json#experiment_list[251].codeblock_names_to_use",
+        "status": "called in code; runtime trace present",
+        "trace": {
+          "present": true,
+          "receipt": "log.json holds 4258 messages",
+          "rule": "log.json holds at least one message"
+        }
+      },
+      {
+        "called_in_code": false,
+        "identifiers": [],
+        "kind": "codeblock",
+        "name": "MatPlotLib Line Plot",
+        "plan_source": "data/all-experiments.json#experiment_list[251].codeblock_names_to_use",
+        "status": "not called in code"
+      },
+      {
+        "called_in_code": true,
+        "identifiers": [
+          "bootstrap_resampling"
+        ],
+        "kind": "codeblock",
+        "name": "Non-parametric Bootstrap Resampling",
+        "plan_source": "data/all-experiments.json#experiment_list[251].codeblock_names_to_use",
+        "status": "called in code; runtime trace present",
+        "trace": {
+          "present": true,
+          "receipt": "modal-python-20250209-144657/modal-output/results.json line 4533: 'p_value'",
+          "rule": "results.json, stdout or log.json contains 'p_value' or 'num_resamples'"
+        }
+      },
+      {
+        "called_in_code": null,
+        "identifiers": [],
+        "kind": "codeblock",
+        "name": "ReAct Agent Example",
+        "plan_source": "data/all-experiments.json#experiment_list[251].codeblock_names_to_use",
+        "status": "no identifiers defined"
+      },
+      {
+        "called_in_code": true,
+        "identifiers": [
+          "TextWorldExpressEnv",
+          "textworld_express"
+        ],
+        "kind": "codeblock",
+        "name": "TextWorldExpress API Example",
+        "plan_source": "data/all-experiments.json#experiment_list[251].codeblock_names_to_use",
+        "status": "called in code; no runtime trace defined"
+      },
+      {
+        "kind": "idea",
+        "located": [
+          {
+            "kind": "class",
+            "line": 41,
+            "name": "LocationGraph"
+          },
+          {
+            "kind": "function",
+            "line": 166,
+            "name": "extract_location"
+          }
+        ],
+        "log_receipt": {
+          "excerpt": "Updating graph with location: kitchen",
+          "file": "modal-python-20250209-144657/modal-output/log.json",
+          "key": "[23].message"
+        },
+        "log_templates": 13,
+        "name": "location-graph-cooking",
+        "plan_source": "data/all-experiments.json#experiment_list[251].original_idea.research_idea_name",
+        "status": "located; logs show it invoked",
+        "stems": [
+          "graph",
+          "location"
+        ]
+      },
+      {
+        "kind": "build",
+        "located": [
+          {
+            "kind": "class",
+            "line": 41,
+            "name": "LocationGraph"
+          },
+          {
+            "kind": "function",
+            "line": 166,
+            "name": "extract_location"
+          }
+        ],
+        "log_receipt": {
+          "excerpt": "Updating graph with location: kitchen",
+          "file": "modal-python-20250209-144657/modal-output/log.json",
+          "key": "[23].message"
+        },
+        "log_templates": 13,
+        "name": "Location tracking agent",
+        "plan_source": "data/all-experiments.json#experiment_list[251].original_idea.research_idea_required_code_and_resources",
+        "status": "located; logs show it invoked",
+        "stems": [
+          "location",
+          "track"
+        ]
+      }
+    ]
+  },
+  "c3": {
+    "applicable": true,
+    "baseline": [
+      {
+        "evidence": {
+          "excerpt": "called definition react_agent_step",
+          "file": "modal-python-20250209-144657/main.py",
+          "line": 213
+        },
+        "kind": "react",
+        "line": 23,
+        "phrase": "react agents - a baseline",
+        "status": "executed"
+      }
+    ],
+    "hardcoded": {
+      "applicable": true,
+      "r4_findings": 0
+    },
+    "n": [
+      {
+        "excerpt": "This paper evaluates whether augmenting ReAct agents with location-tracking graphs improves their performance in TextWorldExpress cooking games. We implemented and tested two variants of ReAct agents - a baseline version and an experimental",
+        "line": 23,
+        "status": "reconciles",
+        "unit": "episodes",
+        "value": 50,
+        "where": [
+          "num_episodes",
+          "max_steps",
+          "len(episode_results)"
+        ]
+      },
+      {
+        "excerpt": "We ran 50 episodes total:",
+        "line": 47,
+        "status": "reconciles",
+        "unit": "episodes",
+        "value": 50,
+        "where": [
+          "num_episodes",
+          "max_steps",
+          "len(episode_results)"
+        ]
+      },
+      {
+        "excerpt": "\\item 40 episodes using training set",
+        "line": 49,
+        "status": "reconciles",
+        "unit": "episodes",
+        "value": 40,
+        "where": [
+          "count(episode_results[eval_split=train])",
+          "episode_results[40].episode_idx",
+          "episode_results[40].history[40].step_idx"
+        ]
+      },
+      {
+        "excerpt": "\\item 10 episodes using development set",
+        "line": 50,
+        "status": "reconciles",
+        "unit": "episodes",
+        "value": 10,
+        "where": [
+          "count(episode_results[eval_split=dev])",
+          "episode_results[1].history[10].step_idx",
+          "sum(len(episode_results[2].score_history, episode_results[2].history))"
+        ]
+      },
+      {
+        "excerpt": "\\item Used 50 episodes instead of requested 25 for pilot",
+        "line": 108,
+        "status": "reconciles",
+        "unit": "episodes",
+        "value": 50,
+        "where": [
+          "num_episodes",
+          "max_steps",
+          "len(episode_results)"
+        ]
+      }
+    ],
+    "overlap": []
+  },
+  "experiment": "locationgraphcookingcopy3followon1-20250209-143455",
+  "final_run": "modal-python-20250209-144657",
+  "flags": [],
+  "inputs": [
+    {
+      "path": "modal-python-20250209-144657/main.py",
+      "sha256": "3570df4667b391040336d4302a642677519ff3494639de57023b12cb75ff13c4"
+    },
+    {
+      "path": "modal-python-20250209-144657/modal-output/stdout.python.txt",
+      "sha256": "a34545c10d019bd29a2fe508daa6a38ae32381b0b18b3c52ce9fc9ee69ff9772"
+    },
+    {
+      "path": "modal-python-20250209-144657/modal-output/log.json",
+      "sha256": "d08854ccdbea8dcc502b51dadf45293a2c39620b7661ee2081253cd7c5dcc562"
+    },
+    {
+      "path": "modal-python-20250209-144657/modal-output/results.json",
+      "sha256": "4285809041025c39895ceca51d64f359cc7d6ef08391087cf317cbca0a957484"
+    },
+    {
+      "path": "modal-python-20250209-144657/modal-output/llm-proxy/experiment-llm-usage.json",
+      "sha256": "8255581c20897679a38a2dbc57d0176d4cbb6781f1e61dd852652e3927150373"
+    },
+    {
+      "path": "report/report.tex",
+      "sha256": "4377170af1af46c45268b7fd3fc14253c05ed7bfe97310f39e28d15a8a33981f"
+    },
+    {
+      "path": "codescientist/data/all-experiments.json",
+      "role": "plan",
+      "sha256": "46d196cded9bce26e613530c455d8e1d18f60094d0ccb7beef5e150a85be24a2"
+    },
+    {
+      "path": "codescientist/data/ideastore.json",
+      "role": "plan",
+      "sha256": "5298ccdd8cbbd66991f4e98a85ce9845fab27f1d4c8bb63ccb955d004f90872b"
+    }
+  ],
+  "plan": {
+    "idea": "location-graph-cooking",
+    "source": "data/all-experiments.json#experiment_list[251]"
+  },
+  "problems": [],
+  "reasons": [],
+  "report": {
+    "file": "report/report.tex",
+    "kind": "tex"
+  },
+  "rules_version": "codescientist-review-1.0",
+  "schema": 1,
+  "tool": "consilience-ai2 review codescientist",
+  "tool_version": "0.2.0",
+  "undecidable_reason": null,
+  "verdict": "no flag found"
+}

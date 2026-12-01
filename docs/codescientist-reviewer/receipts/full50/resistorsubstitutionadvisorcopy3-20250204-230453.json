@@ -1,0 +1,594 @@
+{
+  "c1": {
+    "applicable": true,
+    "counts": {
+      "exact": 19,
+      "excluded": 6,
+      "precision": 3
+    },
+    "numbers": [
+      {
+        "line": 14,
+        "offset": 477,
+        "outcome": "excluded",
+        "reason": "sample size (C3-N covers it)",
+        "report_excerpt": "This study evaluates three approaches for selecting resistor combinations to match target resistance values: an LLM-based advisor, a simple baseline using nearest values, and a mathematical optimization approach. Testing on 20 random target",
+        "text": "20"
+      },
+      {
+        "line": 14,
+        "offset": 506,
+        "outcome": "exact",
+        "report_excerpt": "This study evaluates three approaches for selecting resistor combinations to match target resistance values: an LLM-based advisor, a simple baseline using nearest values, and a mathematical optimization approach. Testing on 20 random target",
+        "source": {
+          "file": "modal-python-20250204-234747/modal-output/results.json",
+          "kind": "direct",
+          "value": "3",
+          "where": "[2].num_components"
+        },
+        "text": "3"
+      },
+      {
+        "line": 14,
+        "offset": 598,
+        "outcome": "excluded",
+        "reason": "bound",
+        "report_excerpt": "This study evaluates three approaches for selecting resistor combinations to match target resistance values: an LLM-based advisor, a simple baseline using nearest values, and a mathematical optimization approach. Testing on 20 random target",
+        "text": "0.01\\%"
+      },
+      {
+        "line": 29,
+        "offset": 1626,
+        "outcome": "excluded",
+        "reason": "sample size (C3-N covers it)",
+        "report_excerpt": "The experiment tested 20 random resistance values between 10OHM and 1MOHM, with 3 trials per value. For each target, all three methods attempted to construct combinations using up to 3 resistors from the E24 series. Success was evaluated at",
+        "text": "20"
+      },
+      {
+        "line": 29,
+        "offset": 1662,
+        "outcome": "exact",
+        "report_excerpt": "The experiment tested 20 random resistance values between 10OHM and 1MOHM, with 3 trials per value. For each target, all three methods attempted to construct combinations using up to 3 resistors from the E24 series. Success was evaluated at",
+        "source": {
+          "file": "modal-python-20250204-234747/modal-output/results.json",
+          "kind": "direct",
+          "value": "10",
+          "where": "[55].suggested_components[0]"
+        },
+        "text": "10"
+      },
+      {
+        "line": 29,
+        "offset": 1672,
+        "outcome": "exact",
+        "report_excerpt": "The experiment tested 20 random resistance values between 10OHM and 1MOHM, with 3 trials per value. For each target, all three methods attempted to construct combinations using up to 3 resistors from the E24 series. Success was evaluated at",
+        "source": {
+          "file": "modal-python-20250204-234747/modal-output/results.json",
+          "kind": "direct",
+          "value": "1",
+          "where": "[91].num_components"
+        },
+        "text": "1"
+      },
+      {
+        "line": 29,
+        "offset": 1684,
+        "outcome": "exact",
+        "report_excerpt": "The experiment tested 20 random resistance values between 10OHM and 1MOHM, with 3 trials per value. For each target, all three methods attempted to construct combinations using up to 3 resistors from the E24 series. Success was evaluated at",
+        "source": {
+          "file": "modal-python-20250204-234747/modal-output/results.json",
+          "kind": "direct",
+          "value": "3",
+          "where": "[2].num_components"
+        },
+        "text": "3"
+      },
+      {
+        "line": 29,
+        "offset": 1787,
+        "outcome": "excluded",
+        "reason": "bound",
+        "report_excerpt": "The experiment tested 20 random resistance values between 10OHM and 1MOHM, with 3 trials per value. For each target, all three methods attempted to construct combinations using up to 3 resistors from the E24 series. Success was evaluated at",
+        "text": "3"
+      },
+      {
+        "line": 29,
+        "offset": 1845,
+        "outcome": "exact",
+        "report_excerpt": "The experiment tested 20 random resistance values between 10OHM and 1MOHM, with 3 trials per value. For each target, all three methods attempted to construct combinations using up to 3 resistors from the E24 series. Success was evaluated at",
+        "source": {
+          "file": "modal-python-20250204-234747/modal-output/results.json",
+          "kind": "direct",
+          "value": "1",
+          "where": "[91].num_components"
+        },
+        "text": "1\\%"
+      },
+      {
+        "line": 29,
+        "offset": 1850,
+        "outcome": "precision",
+        "report_excerpt": "The experiment tested 20 random resistance values between 10OHM and 1MOHM, with 3 trials per value. For each target, all three methods attempted to construct combinations using up to 3 resistors from the E24 series. Success was evaluated at",
+        "source": {
+          "file": "modal-python-20250204-234747/modal-output/results.json",
+          "kind": "direct",
+          "value": "4.955125093460083",
+          "where": "[96].computation_time"
+        },
+        "text": "5\\%"
+      },
+      {
+        "line": 29,
+        "offset": 1859,
+        "outcome": "exact",
+        "report_excerpt": "The experiment tested 20 random resistance values between 10OHM and 1MOHM, with 3 trials per value. For each target, all three methods attempted to construct combinations using up to 3 resistors from the E24 series. Success was evaluated at",
+        "source": {
+          "file": "modal-python-20250204-234747/modal-output/results.json",
+          "kind": "direct",
+          "value": "10",
+          "where": "[55].suggested_components[0]"
+        },
+        "text": "10\\%"
+      },
+      {
+        "line": 34,
+        "offset": 2015,
+        "outcome": "exact",
+        "report_excerpt": "The mathematical optimization approach achieved near-perfect accuracy with a mean error of 0.00\\% and 100\\% success rate at all tolerance thresholds. The simple baseline performed surprisingly well, with 90\\% success at 1\\% tolerance and 10",
+        "source": {
+          "file": "modal-python-20250204-234747/modal-output/results.json",
+          "kind": "direct",
+          "value": "0.0",
+          "where": "[90].actual_resistance"
+        },
+        "text": "0.00\\%"
+      },
+      {
+        "line": 34,
+        "offset": 2026,
+        "outcome": "exact",
+        "report_excerpt": "The mathematical optimization approach achieved near-perfect accuracy with a mean error of 0.00\\% and 100\\% success rate at all tolerance thresholds. The simple baseline performed surprisingly well, with 90\\% success at 1\\% tolerance and 10",
+        "source": {
+          "file": "modal-python-20250204-234747/modal-output/results.json",
+          "kind": "direct",
+          "value": "100",
+          "where": "[0].suggested_components[1]"
+        },
+        "text": "100\\%"
+      },
+      {
+        "line": 34,
+        "offset": 2128,
+        "outcome": "exact",
+        "report_excerpt": "The mathematical optimization approach achieved near-perfect accuracy with a mean error of 0.00\\% and 100\\% success rate at all tolerance thresholds. The simple baseline performed surprisingly well, with 90\\% success at 1\\% tolerance and 10",
+        "source": {
+          "excerpt": "Within 1%: 90.0%",
+          "file": "modal-python-20250204-234747/modal-output/log.json#message",
+          "kind": "printed",
+          "value": "0.9",
+          "where": "modal-python-20250204-234747/modal-output/log.json#message:530"
+        },
+        "text": "90\\%"
+      },
+      {
+        "line": 34,
+        "offset": 2144,
+        "outcome": "exact",
+        "report_excerpt": "The mathematical optimization approach achieved near-perfect accuracy with a mean error of 0.00\\% and 100\\% success rate at all tolerance thresholds. The simple baseline performed surprisingly well, with 90\\% success at 1\\% tolerance and 10",
+        "source": {
+          "file": "modal-python-20250204-234747/modal-output/results.json",
+          "kind": "direct",
+          "value": "1",
+          "where": "[91].num_components"
+        },
+        "text": "1\\%"
+      },
+      {
+        "line": 34,
+        "offset": 2162,
+        "outcome": "exact",
+        "report_excerpt": "The mathematical optimization approach achieved near-perfect accuracy with a mean error of 0.00\\% and 100\\% success rate at all tolerance thresholds. The simple baseline performed surprisingly well, with 90\\% success at 1\\% tolerance and 10",
+        "source": {
+          "file": "modal-python-20250204-234747/modal-output/results.json",
+          "kind": "direct",
+          "value": "100",
+          "where": "[0].suggested_components[1]"
+        },
+        "text": "100\\%"
+      },
+      {
+        "line": 34,
+        "offset": 2171,
+        "outcome": "precision",
+        "report_excerpt": "The mathematical optimization approach achieved near-perfect accuracy with a mean error of 0.00\\% and 100\\% success rate at all tolerance thresholds. The simple baseline performed surprisingly well, with 90\\% success at 1\\% tolerance and 10",
+        "source": {
+          "file": "modal-python-20250204-234747/modal-output/results.json",
+          "kind": "direct",
+          "value": "4.955125093460083",
+          "where": "[96].computation_time"
+        },
+        "text": "5\\%"
+      },
+      {
+        "line": 34,
+        "offset": 2179,
+        "outcome": "exact",
+        "report_excerpt": "The mathematical optimization approach achieved near-perfect accuracy with a mean error of 0.00\\% and 100\\% success rate at all tolerance thresholds. The simple baseline performed surprisingly well, with 90\\% success at 1\\% tolerance and 10",
+        "source": {
+          "file": "modal-python-20250204-234747/modal-output/results.json",
+          "kind": "direct",
+          "value": "10",
+          "where": "[55].suggested_components[0]"
+        },
+        "text": "10\\%"
+      },
+      {
+        "line": 34,
+        "offset": 2236,
+        "outcome": "exact",
+        "report_excerpt": "The mathematical optimization approach achieved near-perfect accuracy with a mean error of 0.00\\% and 100\\% success rate at all tolerance thresholds. The simple baseline performed surprisingly well, with 90\\% success at 1\\% tolerance and 10",
+        "source": {
+          "excerpt": "Within 1%: 21.7%",
+          "file": "modal-python-20250204-234747/modal-output/log.json#message",
+          "kind": "printed",
+          "value": "0.217",
+          "where": "modal-python-20250204-234747/modal-output/log.json#message:522"
+        },
+        "text": "21.7\\%"
+      },
+      {
+        "line": 34,
+        "offset": 2254,
+        "outcome": "exact",
+        "report_excerpt": "The mathematical optimization approach achieved near-perfect accuracy with a mean error of 0.00\\% and 100\\% success rate at all tolerance thresholds. The simple baseline performed surprisingly well, with 90\\% success at 1\\% tolerance and 10",
+        "source": {
+          "file": "modal-python-20250204-234747/modal-output/results.json",
+          "kind": "direct",
+          "value": "1",
+          "where": "[91].num_components"
+        },
+        "text": "1\\%"
+      },
+      {
+        "line": 34,
+        "offset": 2272,
+        "outcome": "exact",
+        "report_excerpt": "The mathematical optimization approach achieved near-perfect accuracy with a mean error of 0.00\\% and 100\\% success rate at all tolerance thresholds. The simple baseline performed surprisingly well, with 90\\% success at 1\\% tolerance and 10",
+        "source": {
+          "excerpt": "Within 10%: 45.0%",
+          "file": "modal-python-20250204-234747/modal-output/log.json#message",
+          "kind": "printed",
+          "value": "0.45",
+          "where": "modal-python-20250204-234747/modal-output/log.json#message:524"
+        },
+        "text": "45\\%"
+      },
+      {
+        "line": 34,
+        "offset": 2280,
+        "outcome": "exact",
+        "report_excerpt": "The mathematical optimization approach achieved near-perfect accuracy with a mean error of 0.00\\% and 100\\% success rate at all tolerance thresholds. The simple baseline performed surprisingly well, with 90\\% success at 1\\% tolerance and 10",
+        "source": {
+          "file": "modal-python-20250204-234747/modal-output/results.json",
+          "kind": "direct",
+          "value": "10",
+          "where": "[55].suggested_components[0]"
+        },
+        "text": "10\\%"
+      },
+      {
+        "line": 44,
+        "offset": 2685,
+        "outcome": "excluded",
+        "reason": "bound",
+        "report_excerpt": "Error analysis shows consistent sub-1\\% errors for the mathematical approach, while the LLM produced highly variable results with some errors exceeding 100\\%.",
+        "text": "100\\%"
+      },
+      {
+        "line": 56,
+        "offset": 2978,
+        "outcome": "exact",
+        "report_excerpt": "\\item Mathematical: 3.001 seconds",
+        "source": {
+          "excerpt": "Mean computation time: 3.001 seconds",
+          "file": "modal-python-20250204-234747/modal-output/log.json#message",
+          "kind": "printed",
+          "value": "3.001",
+          "where": "modal-python-20250204-234747/modal-output/log.json#message:541"
+        },
+        "text": "3.001"
+      },
+      {
+        "line": 57,
+        "offset": 3003,
+        "outcome": "exact",
+        "report_excerpt": "\\item LLM: 1.279 seconds",
+        "source": {
+          "excerpt": "Mean computation time: 1.279 seconds",
+          "file": "modal-python-20250204-234747/modal-output/log.json#message",
+          "kind": "printed",
+          "value": "1.279",
+          "where": "modal-python-20250204-234747/modal-output/log.json#message:525"
+        },
+        "text": "1.279"
+      },
+      {
+        "line": 58,
+        "offset": 3031,
+        "outcome": "precision",
+        "report_excerpt": "\\item Simple: 0.003 seconds",
+        "source": {
+          "file": "modal-python-20250204-234747/modal-output/results.json",
+          "kind": "direct",
+          "value": "0.0031936168670654297",
+          "where": "[1].computation_time"
+        },
+        "text": "0.003"
+      },
+      {
+        "line": 73,
+        "offset": 3705,
+        "outcome": "excluded",
+        "reason": "sample size (C3-N covers it)",
+        "report_excerpt": "\\item Limited sample size (20 values × 3 trials)",
+        "text": "20"
+      },
+      {
+        "line": 73,
+        "offset": 3717,
+        "outcome": "exact",
+        "report_excerpt": "\\item Limited sample size (20 values × 3 trials)",
+        "source": {
+          "file": "modal-python-20250204-234747/modal-output/results.json",
+          "kind": "direct",
+          "value": "3",
+          "where": "[2].num_components"
+        },
+        "text": "3"
+      }
+    ]
+  },
+  "c2": {
+    "action": {
+      "applicable": false,
+      "reason": "no action passed to an environment step call"
+    },
+    "applicable": true,
+    "components": [
+      {
+        "called_in_code": true,
+        "identifiers": [
+          "llm_response"
+        ],
+        "kind": "codeblock",
+        "name": "LLM example through proxy server",
+        "plan_source": "data/all-experiments.json#experiment_list[242].codeblock_names_to_use",
+        "status": "called in code; runtime trace present",
+        "trace": {
+          "present": true,
+          "receipt": "modal-python-20250204-234747/modal-output/llm-proxy/experiment-llm-usage.json: number_of_requests total 60",
+          "rule": "the LLM proxy usage file records at least one request"
+        }
+      },
+      {
+        "called_in_code": true,
+        "identifiers": [
+          "Logger"
+        ],
+        "kind": "codeblock",
+        "name": "Logger/Debugging",
+        "plan_source": "data/all-experiments.json#experiment_list[242].codeblock_names_to_use",
+        "status": "called in code; runtime trace present",
+        "trace": {
+          "present": true,
+          "receipt": "log.json holds 542 messages",
+          "rule": "log.json holds at least one message"
+        }
+      },
+      {
+        "called_in_code": true,
+        "identifiers": [
+          "bootstrap_resampling"
+        ],
+        "kind": "codeblock",
+        "name": "Non-parametric Bootstrap Resampling",
+        "plan_source": "data/all-experiments.json#experiment_list[242].codeblock_names_to_use",
+        "status": "called in code; runtime trace present",
+        "trace": {
+          "present": true,
+          "receipt": "modal-python-20250204-234747/modal-output/log.json line 2560: 'p_value'",
+          "rule": "results.json, stdout or log.json contains 'p_value' or 'num_resamples'"
+        }
+      },
+      {
+        "called_in_code": true,
+        "identifiers": [
+          "matplotlib",
+          "plt",
+          "pyplot",
+          "savefig"
+        ],
+        "kind": "codeblock",
+        "name": "MatPlotLib Line Plot",
+        "plan_source": "data/all-experiments.json#experiment_list[242].codeblock_names_to_use",
+        "status": "called in code; no runtime trace defined"
+      },
+      {
+        "kind": "idea",
+        "located": [
+          {
+            "kind": "class",
+            "line": 20,
+            "name": "ResistorSeries"
+          }
+        ],
+        "log_templates": 0,
+        "name": "resistor-substitution-advisor",
+        "plan_source": "data/all-experiments.json#experiment_list[242].original_idea.research_idea_name",
+        "status": "located; writes no fixed log text (runtime not traceable)",
+        "stems": [
+          "advisor",
+          "resistor",
+          "substitution"
+        ]
+      },
+      {
+        "kind": "build",
+        "located": [],
+        "name": "Standard value generator",
+        "plan_source": "data/all-experiments.json#experiment_list[242].original_idea.research_idea_required_code_and_resources",
+        "status": "not located (no top-level definition shares a name stem)",
+        "stems": [
+          "generator",
+          "standard",
+          "valu"
+        ]
+      },
+      {
+        "kind": "build",
+        "located": [
+          {
+            "kind": "function",
+            "line": 38,
+            "name": "calculate_parallel_resistance"
+          },
+          {
+            "kind": "function",
+            "line": 41,
+            "name": "calculate_series_resistance"
+          },
+          {
+            "kind": "function",
+            "line": 44,
+            "name": "calculate_total_resistance"
+          }
+        ],
+        "log_templates": 0,
+        "name": "Resistance calculator",
+        "plan_source": "data/all-experiments.json#experiment_list[242].original_idea.research_idea_required_code_and_resources",
+        "status": "located; writes no fixed log text (runtime not traceable)",
+        "stems": [
+          "calculator",
+          "resistanc"
+        ]
+      },
+      {
+        "kind": "build",
+        "located": [],
+        "name": "Response parser",
+        "plan_source": "data/all-experiments.json#experiment_list[242].original_idea.research_idea_required_code_and_resources",
+        "status": "not located (no top-level definition shares a name stem)",
+        "stems": [
+          "pars",
+          "respons"
+        ]
+      },
+      {
+        "kind": "build",
+        "located": [],
+        "name": "Baseline calculator",
+        "plan_source": "data/all-experiments.json#experiment_list[242].original_idea.research_idea_required_code_and_resources",
+        "status": "not located (no top-level definition shares a name stem)",
+        "stems": [
+          "calculator"
+        ]
+      }
+    ]
+  },
+  "c3": {
+    "applicable": true,
+    "baseline": [],
+    "hardcoded": {
+      "applicable": true,
+      "r4_findings": 0
+    },
+    "n": [
+      {
+        "excerpt": "This study evaluates three approaches for selecting resistor combinations to match target resistance values: an LLM-based advisor, a simple baseline using nearest values, and a mathematical optimization approach. Testing on 20 random target",
+        "line": 14,
+        "status": "reconciles",
+        "unit": "values",
+        "value": 20,
+        "where": [
+          "distinct(<root>[*].target_value)"
+        ]
+      },
+      {
+        "excerpt": "The experiment tested 20 random resistance values between 10OHM and 1MOHM, with 3 trials per value. For each target, all three methods attempted to construct combinations using up to 3 resistors from the E24 series. Success was evaluated at",
+        "line": 29,
+        "status": "reconciles",
+        "unit": "values",
+        "value": 20,
+        "where": [
+          "distinct(<root>[*].target_value)"
+        ]
+      },
+      {
+        "excerpt": "\\item Limited sample size (20 values × 3 trials)",
+        "line": 73,
+        "status": "reconciles",
+        "unit": "values",
+        "value": 20,
+        "where": [
+          "distinct(<root>[*].target_value)"
+        ]
+      }
+    ],
+    "overlap": []
+  },
+  "experiment": "resistorsubstitutionadvisorcopy3-20250204-230453",
+  "final_run": "modal-python-20250204-234747",
+  "flags": [],
+  "inputs": [
+    {
+      "path": "modal-python-20250204-234747/main.py",
+      "sha256": "4e6b9da2057d3117231fbf8ae9ee19eb603484915ac83912c21a17c8654c4132"
+    },
+    {
+      "path": "modal-python-20250204-234747/modal-output/stdout.python.txt",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "modal-python-20250204-234747/modal-output/log.json",
+      "sha256": "8e3929693100831ae8e9538719a9f4eb74e9944844a401676dfb7d59710a9c12"
+    },
+    {
+      "path": "modal-python-20250204-234747/modal-output/results.json",
+      "sha256": "e8e7554ba7bad3e132dc841572be63ae066572b92cd3d283e9ab0c3c6cd44ee5"
+    },
+    {
+      "path": "modal-python-20250204-234747/modal-output/llm-proxy/experiment-llm-usage.json",
+      "sha256": "49fd2bb112fadabb4f3e2010c6b64650b38ebde5afba552b90f967a7c332f0cf"
+    },
+    {
+      "path": "report/report.tex",
+      "sha256": "6e8d5306822cc6a8af4cdb53554e2f08b1dd046f29298b817fc13c1160c798e3"
+    },
+    {
+      "path": "codescientist/data/all-experiments.json",
+      "role": "plan",
+      "sha256": "46d196cded9bce26e613530c455d8e1d18f60094d0ccb7beef5e150a85be24a2"
+    },
+    {
+      "path": "codescientist/data/ideastore.json",
+      "role": "plan",
+      "sha256": "5298ccdd8cbbd66991f4e98a85ce9845fab27f1d4c8bb63ccb955d004f90872b"
+    }
+  ],
+  "plan": {
+    "idea": "resistor-substitution-advisor",
+    "source": "data/all-experiments.json#experiment_list[242]"
+  },
+  "problems": [],
+  "reasons": [],
+  "report": {
+    "file": "report/report.tex",
+    "kind": "tex"
+  },
+  "rules_version": "codescientist-review-1.0",
+  "schema": 1,
+  "tool": "consilience-ai2 review codescientist",
+  "tool_version": "0.2.0",
+  "undecidable_reason": null,
+  "verdict": "no flag found"
+}
