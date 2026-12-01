@@ -50,7 +50,7 @@ EXAMPLES_PREFIX = "example-experiments/"
 SRC_T4 = "fetch:codescientist-example-experiments + fetch:codescientist (data/, example_papers/)"
 SRC_F50 = "fetch:codescientist-full50 + fetch:codescientist (data/)"
 DEV = "development: the rules were written while looking at these 20 directories"
-FROZEN = "frozen rules codescientist-review-1.0, unseen data, descriptive (no human verdicts)"
+FROZEN = "frozen rules codescientist-review-1.0, unseen data, descriptive"
 LABEL_T4 = "development"
 LABEL_F50 = "frozen rules, unseen data, descriptive"
 _DIR_RX = re.compile(r"^(?P<idea>[a-z]+?)copy\d+")
@@ -151,10 +151,12 @@ def run_r1() -> dict:
         rows.append(summary_row(rec))
     by_idea = {idea_of(r["dir"]): r for r in rows}
     t4 = []
-    for num, idea, human, reason in table4():
+    # Table 4 rows are used only to count what is in the folders and to find the paper's
+    # own example (discovery 12). Flags are not compared with the human verdicts.
+    for num, idea, _human, _reason in table4():
         r = by_idea[idea]
-        t4.append({"table4": num, "idea": idea, "dir": r["dir"], "human": human,
-                   "reason": reason, "verdict": r["verdict"], "reasons": r["reasons"]})
+        t4.append({"table4": num, "idea": idea, "dir": r["dir"], "verdict": r["verdict"],
+                   "reasons": r["reasons"]})
     extra = sorted(set(by_idea) - {i for _, i, _, _ in table4()})
     # the PDF route: every example_papers PDF, read with pdftotext in place of the LaTeX
     repo = require("codescientist")
@@ -243,8 +245,6 @@ DESC = {
     "r1.flagged": "Table 4 archive experiments flagged",
     "r1.verdict.no_flag_found": "Table 4 archive experiments with no flag found",
     "r1.verdict.undecidable": "Table 4 archive experiments undecidable",
-    "r1.accepted_flagged": "accepted discoveries flagged",
-    "r1.rejected_flagged": "rejected discoveries flagged",
     "r1.graph_case_c2act": "the graph case (discovery 12) flagged by C2-ACT",
     "r1.pdf_route_same_verdict": "PDF route gives the same verdict as the LaTeX route",
     "r2.dirs_in_archive": "completed directories in the full50 archive",
@@ -269,9 +269,6 @@ DESC = {
 def _desc(mid: str) -> str:
     if mid in DESC:
         return DESC[mid]
-    m = re.match(r"r1\.(accepted|rejected)\.(.+)", mid)
-    if m:
-        return f"{m.group(1)} discoveries flagged by {m.group(2).upper()}"
     m = re.match(r"r2\.rule\.(.+)", mid)
     if m:
         return f"raw runs flagged by {m.group(1).upper()}"
@@ -300,7 +297,7 @@ def run_results() -> None:
     r2p = DETAILS / "r2.json"
     r2 = json.loads(r2p.read_text(encoding="utf-8")) if r2p.exists() else None
     ms = []
-    # R1: counts in the folders, then flags against the human verdicts
+    # R1: counts in the folders, then flags (never compared with human verdicts)
     cav = [DEV]
     ms.append(_m("r1.dirs_example_experiments", len(r1["dirs"]), None, "descriptive", SRC_T4,
                  ["directories in the example-experiments archive"], unit="directories"))
@@ -318,17 +315,7 @@ def run_results() -> None:
         ms.append(_m(f"r1.verdict.{v.replace(' ', '_')}",
                      sum(r["verdict"] == v for r in r1["dirs"]), n_all, "dev", SRC_T4, cav,
                      unit="experiments"))
-    for human, n in (("accepted", 6), ("rejected", 13)):
-        rows = [t for t in r1["table4"] if t["human"] == human]
-        assert len(rows) == n
-        ms.append(_m(f"r1.{human}_flagged", sum(t["verdict"] == "flag" for t in rows), n,
-                     "dev", SRC_T4, cav + ["19 discoveries of CodeScientist Table 4"],
-                     unit="discoveries"))
-        for rule in sorted(RULES):
-            k = sum(rule in t["reasons"] for t in rows)
-            ms.append(_m(f"r1.{human}.{rule.lower()}", k, n, "dev", SRC_T4, cav,
-                         unit="discoveries"))
-    graph = [t for t in r1["table4"] if t["reason"] == "built_but_unused"]
+    graph = [t for t in r1["table4"] if t["table4"] == 12]
     ms.append(_m("r1.graph_case_c2act", sum("C2-ACT" in t["reasons"] for t in graph),
                  len(graph), "dev", SRC_T4,
                  cav + ["Table 4 discovery 12: the agents never use the graph they build"],
@@ -489,7 +476,7 @@ def numbers_md(ms: list[dict]) -> str:
          "Labels:", "",
          "- **development**: Table 4 archive. The rules were written while looking at it.",
          "- **frozen-unseen, descriptive**: the 93 raw runs, scored with rules v1.0 frozen in "
-         "PREREGISTRATION.md. No human verdicts exist for them.",
+         "PREREGISTRATION.md.",
          "- **descriptive**: a count of what is in a folder.",
          "- **synthetic**: planted fixtures, true by construction.", "",
          f"Rules: `{RULES_VERSION}`.", "",

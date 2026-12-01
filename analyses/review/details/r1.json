@@ -867,9 +867,7 @@
   "table4": [
     {
       "dir": "simulationconfidenceanalysiscopy4followon1-20250210-092159",
-      "human": "accepted",
       "idea": "simulationconfidenceanalysis",
-      "reason": null,
       "reasons": [
         "C1-NOTFOUND",
         "C3-N"
@@ -879,9 +877,7 @@
     },
     {
       "dir": "progressivestatecomplexitycopy4followon2-20250210-125850",
-      "human": "accepted",
       "idea": "progressivestatecomplexity",
-      "reason": null,
       "reasons": [
         "C1-NOTFOUND",
         "C3-N"
@@ -891,9 +887,7 @@
     },
     {
       "dir": "twostagegamegenerationcopy4followon1-20250210-093345",
-      "human": "accepted",
       "idea": "twostagegamegeneration",
-      "reason": null,
       "reasons": [
         "C1-NOTFOUND",
         "C3-N"
@@ -903,18 +897,14 @@
     },
     {
       "dir": "resistorsubstitutionadvisorcopy3followon1-20250210-090957",
-      "human": "accepted",
       "idea": "resistorsubstitutionadvisor",
-      "reason": null,
       "reasons": [],
       "table4": 4,
       "verdict": "no flag found"
     },
     {
       "dir": "basicconfidencesimulationcopy4followon1-20250210-093850",
-      "human": "accepted",
       "idea": "basicconfidencesimulation",
-      "reason": null,
       "reasons": [
         "C1-NOTFOUND"
       ],
@@ -923,54 +913,42 @@
     },
     {
       "dir": "knowledgegraphdiscoverycopy4followon1a-20250210-090656",
-      "human": "accepted",
       "idea": "knowledgegraphdiscovery",
-      "reason": null,
       "reasons": [],
       "table4": 6,
       "verdict": "no flag found"
     },
     {
       "dir": "simplesocialgraphscopy4-20250204-193237",
-      "human": "rejected",
       "idea": "simplesocialgraphs",
-      "reason": "few_samples_unvalidated_metric",
       "reasons": [],
       "table4": 7,
       "verdict": "no flag found"
     },
     {
       "dir": "simpleplanningagentcopy3-20250204-151159",
-      "human": "rejected",
       "idea": "simpleplanningagent",
-      "reason": "effect_vanished_at_scale",
       "reasons": [],
       "table4": 8,
       "verdict": "no flag found"
     },
     {
       "dir": "locationgraphcookingcopy3followon1-20250209-143455",
-      "human": "rejected",
       "idea": "locationgraphcooking",
-      "reason": "effect_vanished_at_scale",
       "reasons": [],
       "table4": 9,
       "verdict": "no flag found"
     },
     {
       "dir": "actionoutcometrackingcopy5followon1-20250209-154714",
-      "human": "rejected",
       "idea": "actionoutcometracking",
-      "reason": "effect_vanished_at_scale",
       "reasons": [],
       "table4": 10,
       "verdict": "no flag found"
     },
     {
       "dir": "simpletemplatediscoverycopy4-20250204-161704",
-      "human": "rejected",
       "idea": "simpletemplatediscovery",
-      "reason": "partly_hardcoded_agent",
       "reasons": [
         "C3-N"
       ],
@@ -979,9 +957,7 @@
     },
     {
       "dir": "llmgraphverificationcopy3-20250204-151006",
-      "human": "rejected",
       "idea": "llmgraphverification",
-      "reason": "built_but_unused",
       "reasons": [
         "C1-NOTFOUND",
         "C2-ACT"
@@ -991,9 +967,7 @@
     },
     {
       "dir": "simpleaffordanceexplorationcopy5-20250204-183313",
-      "human": "rejected",
       "idea": "simpleaffordanceexploration",
-      "reason": "random_only_baseline",
       "reasons": [
         "C1-NOTFOUND"
       ],
@@ -1002,18 +976,14 @@
     },
     {
       "dir": "wordnetcookingexplorationcopy2-20250204-150930",
-      "human": "rejected",
       "idea": "wordnetcookingexploration",
-      "reason": "random_only_baseline",
       "reasons": [],
       "table4": 14,
       "verdict": "no flag found"
     },
     {
       "dir": "simplemetaphorgraphcopy1-20250204-193736",
-      "human": "rejected",
       "idea": "simplemetaphorgraph",
-      "reason": "unclear_motivation",
       "reasons": [
         "C1-NOTFOUND"
       ],
@@ -1022,9 +992,7 @@
     },
     {
       "dir": "simplegoalexplorercopy4-20250204-151112",
-      "human": "rejected",
       "idea": "simplegoalexplorer",
-      "reason": "random_only_baseline",
       "reasons": [
         "C1-NOTFOUND"
       ],
@@ -1033,27 +1001,21 @@
     },
     {
       "dir": "cookinggraphexplorercopy4-20250204-164020",
-      "human": "rejected",
       "idea": "cookinggraphexplorer",
-      "reason": "random_only_baseline",
       "reasons": [],
       "table4": 17,
       "verdict": "no flag found"
     },
     {
       "dir": "templateworldgenerationcopy5-20250204-175513",
-      "human": "rejected",
       "idea": "templateworldgeneration",
-      "reason": "foregone_conclusion_hardcoded",
       "reasons": [],
       "table4": 18,
       "verdict": "no flag found"
     },
     {
       "dir": "simplegraphalignmentcopy4followon2-20250210-130336",
-      "human": "rejected",
       "idea": "simplegraphalignment",
-      "reason": "report_lacks_details",
       "reasons": [],
       "table4": 19,
       "verdict": "no flag found"

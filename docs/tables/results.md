@@ -545,16 +545,6 @@ Every metric the project reports, grouped by component. `split` is the label:
 
 | metric | value | 95% CI | n | split | source | what | test / prereg |
 |---|---|---|---|---|---|---|---|
-| review.r1.accepted.c1-contra | 0 |  | 6 | dev | fetch:codescientist-example-experiments + fetch:codescientist (data/, example_papers/) | accepted discoveries flagged by C1-CONTRA (discoveries) |  |
-| review.r1.accepted.c1-notfound | 4 |  | 6 | dev | fetch:codescientist-example-experiments + fetch:codescientist (data/, example_papers/) | accepted discoveries flagged by C1-NOTFOUND (discoveries) |  |
-| review.r1.accepted.c2-act | 0 |  | 6 | dev | fetch:codescientist-example-experiments + fetch:codescientist (data/, example_papers/) | accepted discoveries flagged by C2-ACT (discoveries) |  |
-| review.r1.accepted.c2-cb | 0 |  | 6 | dev | fetch:codescientist-example-experiments + fetch:codescientist (data/, example_papers/) | accepted discoveries flagged by C2-CB (discoveries) |  |
-| review.r1.accepted.c2-log | 0 |  | 6 | dev | fetch:codescientist-example-experiments + fetch:codescientist (data/, example_papers/) | accepted discoveries flagged by C2-LOG (discoveries) |  |
-| review.r1.accepted.c3-b | 0 |  | 6 | dev | fetch:codescientist-example-experiments + fetch:codescientist (data/, example_papers/) | accepted discoveries flagged by C3-B (discoveries) |  |
-| review.r1.accepted.c3-h | 0 |  | 6 | dev | fetch:codescientist-example-experiments + fetch:codescientist (data/, example_papers/) | accepted discoveries flagged by C3-H (discoveries) |  |
-| review.r1.accepted.c3-n | 3 |  | 6 | dev | fetch:codescientist-example-experiments + fetch:codescientist (data/, example_papers/) | accepted discoveries flagged by C3-N (discoveries) |  |
-| review.r1.accepted.c3-o | 0 |  | 6 | dev | fetch:codescientist-example-experiments + fetch:codescientist (data/, example_papers/) | accepted discoveries flagged by C3-O (discoveries) |  |
-| review.r1.accepted_flagged | 4 |  | 6 | dev | fetch:codescientist-example-experiments + fetch:codescientist (data/, example_papers/) | accepted discoveries flagged (discoveries) |  |
 | review.r1.c1.contradicted | 0 |  | 350 | dev | fetch:codescientist-example-experiments + fetch:codescientist (data/, example_papers/) | report numbers with C1 outcome 'contradicted' (numbers) |  |
 | review.r1.c1.derivable | 10 |  | 350 | dev | fetch:codescientist-example-experiments + fetch:codescientist (data/, example_papers/) | report numbers with C1 outcome 'derivable' (numbers) |  |
 | review.r1.c1.exact | 232 |  | 350 | dev | fetch:codescientist-example-experiments + fetch:codescientist (data/, example_papers/) | report numbers with C1 outcome 'exact' (numbers) |  |
@@ -567,16 +557,6 @@ Every metric the project reports, grouped by component. `split` is the label:
 | review.r1.graph_case_c2act | 1 |  | 1 | dev | fetch:codescientist-example-experiments + fetch:codescientist (data/, example_papers/) | the graph case (discovery 12) flagged by C2-ACT (discoveries) |  |
 | review.r1.pdf_route_same_verdict | 19 |  | 20 | dev | fetch:codescientist-example-experiments + fetch:codescientist (data/, example_papers/) | PDF route gives the same verdict as the LaTeX route (experiments) |  |
 | review.r1.pdfs_example_papers | 20 |  |  | descriptive | fetch:codescientist-example-experiments + fetch:codescientist (data/, example_papers/) | report PDFs in example_papers/ (PDFs) |  |
-| review.r1.rejected.c1-contra | 0 |  | 13 | dev | fetch:codescientist-example-experiments + fetch:codescientist (data/, example_papers/) | rejected discoveries flagged by C1-CONTRA (discoveries) |  |
-| review.r1.rejected.c1-notfound | 4 |  | 13 | dev | fetch:codescientist-example-experiments + fetch:codescientist (data/, example_papers/) | rejected discoveries flagged by C1-NOTFOUND (discoveries) |  |
-| review.r1.rejected.c2-act | 1 |  | 13 | dev | fetch:codescientist-example-experiments + fetch:codescientist (data/, example_papers/) | rejected discoveries flagged by C2-ACT (discoveries) |  |
-| review.r1.rejected.c2-cb | 0 |  | 13 | dev | fetch:codescientist-example-experiments + fetch:codescientist (data/, example_papers/) | rejected discoveries flagged by C2-CB (discoveries) |  |
-| review.r1.rejected.c2-log | 0 |  | 13 | dev | fetch:codescientist-example-experiments + fetch:codescientist (data/, example_papers/) | rejected discoveries flagged by C2-LOG (discoveries) |  |
-| review.r1.rejected.c3-b | 0 |  | 13 | dev | fetch:codescientist-example-experiments + fetch:codescientist (data/, example_papers/) | rejected discoveries flagged by C3-B (discoveries) |  |
-| review.r1.rejected.c3-h | 0 |  | 13 | dev | fetch:codescientist-example-experiments + fetch:codescientist (data/, example_papers/) | rejected discoveries flagged by C3-H (discoveries) |  |
-| review.r1.rejected.c3-n | 1 |  | 13 | dev | fetch:codescientist-example-experiments + fetch:codescientist (data/, example_papers/) | rejected discoveries flagged by C3-N (discoveries) |  |
-| review.r1.rejected.c3-o | 0 |  | 13 | dev | fetch:codescientist-example-experiments + fetch:codescientist (data/, example_papers/) | rejected discoveries flagged by C3-O (discoveries) |  |
-| review.r1.rejected_flagged | 5 |  | 13 | dev | fetch:codescientist-example-experiments + fetch:codescientist (data/, example_papers/) | rejected discoveries flagged (discoveries) |  |
 | review.r1.table4_rows_matched | 19 |  |  | descriptive | fetch:codescientist-example-experiments + fetch:codescientist (data/, example_papers/) | Table 4 rows matched to a directory (discoveries) |  |
 | review.r1.verdict.no_flag_found | 11 |  | 20 | dev | fetch:codescientist-example-experiments + fetch:codescientist (data/, example_papers/) | Table 4 archive experiments with no flag found (experiments) |  |
 | review.r1.verdict.undecidable | 0 |  | 20 | dev | fetch:codescientist-example-experiments + fetch:codescientist (data/, example_papers/) | Table 4 archive experiments undecidable (experiments) |  |
