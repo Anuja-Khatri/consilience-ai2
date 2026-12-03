@@ -1,6 +1,6 @@
 # consilience-ai2
 
-Rule-based checks for the outputs of AI research agents, tried on data that Ai2 and
+Automated checks for the outputs of AI research agents, tried on data that Ai2 and
 its collaborators have openly released.
 
 **Independent work, not affiliated with or endorsed by the Allen Institute for AI (Ai2).**
@@ -28,8 +28,8 @@ its collaborators have openly released.
   its own results files, code and logs. What I found is in
   [docs/codescientist-reviewer/REPORT.md](docs/codescientist-reviewer/REPORT.md).
 
-Part of [The Consilience](https://theconsilience.io), a scientific AI verifier and
-cross-field discovery research platform. All public repos:
+Part of [The Consilience](https://theconsilience.io), an independent research program on
+cross-field scientific discovery. All public repos:
 [github.com/Anuja-Khatri](https://github.com/Anuja-Khatri).
 
 ## What I learned by running it on released data
