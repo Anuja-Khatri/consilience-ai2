@@ -13,8 +13,8 @@ preregistered test is one whose hypothesis and decision rule were committed to g
 before any scoring.
 
 What the three tools measured on data released by Ai2 and its collaborators, and on
-synthetic fixtures. Every number here renders from `results/registry.json`
-(`scripts/numbers_lock.py` checks this in CI). **Every metric**, with its value, 95%
+synthetic fixtures. Every number here renders from `results/registry.json`.
+**Every metric**, with its value, 95%
 interval, n, label and source, is in the generated table
 [docs/tables/results.md](tables/results.md); the caveats and stated tests are in the
 registry itself. This page groups the main ones and says what they mean.
@@ -32,9 +32,7 @@ Intervals are 95%: Wilson for rates unless stated, exact (Clopper–Pearson) for
 preregistered SciArena proportion. A blank interval means none was computed (counts,
 p values, differences reported with a permutation p instead).
 
-To regenerate: `consilience-ai2 fetch all`, then `python analyses/receipts/run.py`,
-`python analyses/audit/run_all.py` and `python analyses/reproduce/run.py`, then
-`make lock`. Reruns on the same data give the same bytes.
+Reruns on the same data give byte-identical results.
 
 ## Preregistered held-out tests
 
@@ -100,7 +98,7 @@ analyses and do not depend on that default.
 Exploratory, Theorizer: within each literature-supported condition, theories above and
 below the median released predictive-accuracy support fraction do not differ detectably
 in T1 (accuracy-focused permutation p 0.6677, n = 317) or W1 (p 0.1476; novelty-focused
-p 0.7906, n = 115). Wide intervals on small groups. Detail: [receipts.md](receipts.md).
+p 0.7906, n = 115). Wide intervals on small groups.
 
 ## C2. Experiment audit
 
@@ -138,8 +136,7 @@ In v0.2, 3 of 6 accepted discoveries still carry an error. Two are small reporti
 details that are easy to miss by eye: discovery 5's SD 15.8% does not appear in the output
 (recomputed from the run it is 16.2% sample / 16.0% population), and discovery 3 says
 "significantly" without a printed test. The third is a new R2 error: discovery 2's idea has 2 supporting and 2 refuting
-reruns. Detail and the per-reason table: [audit.md](audit.md),
-`analyses/audit/dev_table.md`.
+reruns.
 
 ## C3. Reproduction verdict
 
@@ -188,7 +185,7 @@ them as reproducing the hypothesis wording while they contradict the source's fi
 On DiscoveryBench, rank and binned measures move planted detection by about one to one
 and a half points, and Spearman still classes about half the planted pairs
 underpowered: the missing power is weak marginal dependence, not the shape of the
-relation. Detail: [reproduce.md](reproduce.md).
+relation.
 
 ## Determinism check
 
